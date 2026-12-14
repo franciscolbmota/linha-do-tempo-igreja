@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linha do tempo da história da igreja</title>
+<meta name="description" content="Linha do tempo da história da igreja, da criação aos dias atuais, em sete períodos. Clique em cada evento para ler um resumo, ver o que acontecia no mundo na mesma época e consultar as referências.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap topo-in">
+    <div class="titulo">
+      <h1>Linha do tempo da <i>história da igreja</i></h1>
+      <p>Da criação aos dias atuais, em sete períodos. Clique em um evento para ler o resumo, ver o que acontecia no mundo na mesma época e consultar as referências.</p>
+    </div>
+    <ul class="legenda" aria-label="Legenda">
+      <li><span class="amostra ipb"></span>Com fonte de referência</li>
+      <li><span class="amostra lacuna"></span>Fonte ainda não localizada</li>
+      <li><span class="amostra asc"></span>Ascensão da Igreja Romana</li>
+      <li><span class="ponto"></span>Não revisado</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap principal">
+  <section class="diagrama" aria-label="Diagrama dos períodos" id="diagrama">
+    <p class="carregando">Carregando a linha do tempo…</p>
+  </section>
+
+  <aside class="painel" id="painel" aria-live="polite" tabindex="-1">
+    <p class="vazio">Escolha um evento no diagrama.</p>
+  </aside>
+
+  <section class="revisao" aria-labelledby="revisao-titulo">
+    <div class="revisao-topo">
+      <h2 id="revisao-titulo">Lista de <i>revisão</i></h2>
+      <p id="revisao-total"></p>
+    </div>
+    <p class="nota">Cada evento tem cinco itens: data, resumo, ícone, eventos do mundo e referências. Todo item começa como "Não revisado" e só muda depois de estudado e confirmado.</p>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Período</th><th>Evento</th><th>Data</th><th>Resumo</th><th>Ícone</th><th>Mundo</th><th>Referências</th></tr></thead>
+        <tbody id="revisao-linhas"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p class="wrap">Não sou dono da verdade. Qualquer pedido de correção pode ser enviado para <a href="mailto:francisco.lbmota@gmail.com">francisco.lbmota@gmail.com</a> e será considerado e revisado de acordo com minhas possibilidades de atuação.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

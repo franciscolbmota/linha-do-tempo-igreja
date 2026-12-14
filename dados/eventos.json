@@ -1,0 +1,1361 @@
+{
+  "versao": 1,
+  "atualizado": "2026-12-14",
+  "fontes": {
+    "ipb-linha-do-tempo": "ACERVO DA CURADORIA DOS MUSEUS DA IGREJA PRESBITERIANA DO BRASIL. Linha do tempo do cristianismo antigo e medieval. IPB: História e Identidade, 29 fev. 2024. Disponível em: https://ipbhistoriaeidentidade.com.br/materiais/linha-do-tempo-da-historia-do-cristianismo.",
+    "biblia-ara": "BÍBLIA. Português. Bíblia Sagrada: Almeida Revista e Atualizada. 2. ed. Barueri: Sociedade Bíblica do Brasil, 1993.",
+    "calendario-judaico": "Cronologia do calendário judaico (Anno Mundi, AM), a partir das idades em Gênesis 5 e 11 (texto massorético), conforme a tradição do Seder Olam Rabbah. Conversão para a.C. aproximada. Fonte externa à IPB.",
+    "thomas-giulliano": "GIULLIANO, Thomas. Obra a definir (materiais públicos, livros ou posts do autor). Fonte externa à IPB para os eventos do mundo."
+  },
+  "periodos": [
+    {
+      "id": "periodo-1",
+      "numero": 1,
+      "curto": "Criação ao dilúvio",
+      "titulo": "Da criação até o dilúvio",
+      "eventos": [
+        {
+          "id": "criacao",
+          "data": "AM 1 (3761 a.C.)",
+          "titulo": "Criação",
+          "icone": "sun",
+          "resumo": "Deus cria os céus, a terra e o ser humano à sua imagem.",
+          "mundo": [
+            "Sem correspondência datável na história secular."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 1–2",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "queda",
+          "data": "AM 1 (tradição judaica)",
+          "titulo": "Queda",
+          "icone": "tree",
+          "resumo": "A desobediência de Adão e Eva traz o pecado e a morte à humanidade, com a primeira promessa de redenção.",
+          "mundo": [
+            "Sem correspondência datável."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 3",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "caim-e-abel",
+          "data": "Antes de AM 130",
+          "titulo": "Caim e Abel",
+          "icone": "sword",
+          "resumo": "O primeiro homicídio mostra o avanço do pecado na família humana.",
+          "mundo": [
+            "Sem correspondência datável."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 4",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "de-sete-a-noe",
+          "data": "AM 130–1056",
+          "titulo": "De Sete a Noé",
+          "icone": "scroll",
+          "resumo": "A genealogia de Sete preserva a linhagem dos que invocam o nome do Senhor, incluindo Enoque.",
+          "mundo": [
+            "Sem correspondência datável."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 5",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "diluvio",
+          "data": "AM 1656 (c. 2105 a.C.)",
+          "titulo": "Dilúvio",
+          "icone": "wave",
+          "resumo": "Deus julga a corrupção da terra e preserva Noé e sua família na arca.",
+          "mundo": [
+            "Sem correspondência datável."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 6–8",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-2",
+      "numero": 2,
+      "curto": "Dilúvio ao Êxodo",
+      "titulo": "Do dilúvio até a libertação do povo no Egito",
+      "eventos": [
+        {
+          "id": "alianca-com-noe",
+          "data": "AM 1657 (c. 2104 a.C.)",
+          "titulo": "Aliança com Noé",
+          "icone": "ark",
+          "resumo": "Deus estabelece aliança com Noé e toda a criação, com o arco-íris como sinal.",
+          "mundo": [
+            "Sem correspondência datável."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 9",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "torre-de-babel",
+          "data": "AM 1996 (c. 1765 a.C.)",
+          "titulo": "Torre de Babel",
+          "icone": "tower",
+          "resumo": "A tentativa humana de se engrandecer termina com a confusão das línguas e a dispersão dos povos.",
+          "mundo": [
+            "Surgimento das primeiras cidades na Mesopotâmia (aproximação a validar)."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 11",
+            "calendario-judaico"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "chamado-de-abraao",
+          "data": "c. 2000 a.C.",
+          "titulo": "Chamado de Abraão",
+          "icone": "star",
+          "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Na cronologia judaica o chamado cai em AM 2023 (c. 1738 a.C.), bem depois da data usual; a partir daqui o rascunho volta às datas convencionais.",
+          "mundo": [
+            "Ur, na Mesopotâmia, em seu auge (c. 2100–2000 a.C.).",
+            "Médio Império no Egito (c. 2050–1650 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 12"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "isaque-e-jaco",
+          "data": "Séc. XX–XIX a.C.",
+          "titulo": "Isaque e Jacó",
+          "icone": "tent",
+          "resumo": "A promessa passa a Isaque e a Jacó, chamado Israel, pai das doze tribos.",
+          "mundo": [
+            "Expansão do comércio entre Mesopotâmia e Egito."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 21–35"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "jose-no-egito",
+          "data": "Séc. XIX a.C.",
+          "titulo": "José no Egito",
+          "icone": "pyr",
+          "resumo": "Vendido pelos irmãos, José chega a governador do Egito e acolhe a família de Jacó na fome.",
+          "mundo": [
+            "Código de Hamurabi na Babilônia (c. 1754 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 37–50"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "exodo",
+          "data": "c. 1446 a.C.",
+          "titulo": "Êxodo",
+          "icone": "wave",
+          "resumo": "Deus liberta Israel da escravidão no Egito por meio de Moisés e o conduz pelo mar. A data é debatida (outra hipótese: c. 1270 a.C.).",
+          "mundo": [
+            "Novo Império egípcio (c. 1550–1070 a.C.).",
+            "Ramsés II reina de 1279 a 1213 a.C. (na data tardia)."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 12–14"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-3",
+      "numero": 3,
+      "curto": "Êxodo ao Exílio",
+      "titulo": "Da libertação no Egito até o Exílio Babilônico",
+      "eventos": [
+        {
+          "id": "lei-no-sinai",
+          "data": "c. 1446 a.C.",
+          "titulo": "Lei no Sinai",
+          "icone": "law",
+          "resumo": "Deus entrega a Lei e firma aliança com Israel no monte Sinai.",
+          "mundo": [
+            "Novo Império egípcio."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 19–20"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "conquista-de-canaa",
+          "data": "c. 1400 a.C.",
+          "titulo": "Conquista de Canaã",
+          "icone": "sword",
+          "resumo": "Sob Josué, Israel entra na terra prometida e a reparte entre as tribos.",
+          "mundo": [
+            "Cartas de Amarna, correspondência diplomática egípcia (séc. XIV a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Josué 1–24"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "reinado-de-davi",
+          "data": "c. 1010 a.C.",
+          "titulo": "Reinado de Davi",
+          "icone": "crown",
+          "resumo": "Davi unifica as tribos e faz de Jerusalém a capital; Deus promete a ele um trono eterno.",
+          "mundo": [
+            "Fenícios difundem o alfabeto pelo Mediterrâneo."
+          ],
+          "referencias": [
+            "biblia-ara:2 Samuel 5–7"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "templo-de-salomao",
+          "data": "c. 966 a.C.",
+          "titulo": "Templo de Salomão",
+          "icone": "temple",
+          "resumo": "Salomão constrói o templo em Jerusalém como lugar de culto a Deus.",
+          "mundo": [
+            "Dinastia Zhou na China."
+          ],
+          "referencias": [
+            "biblia-ara:1 Reis 6–8"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "reino-dividido",
+          "data": "c. 931 a.C.",
+          "titulo": "Reino dividido",
+          "icone": "split",
+          "resumo": "Após Salomão, o reino se divide em Israel, ao norte, e Judá, ao sul.",
+          "mundo": [
+            "O faraó Sheshonq I invade a região (c. 925 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:1 Reis 12"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "queda-de-samaria",
+          "data": "722 a.C.",
+          "titulo": "Queda de Samaria",
+          "icone": "chain",
+          "resumo": "A Assíria conquista o reino do norte e deporta sua população.",
+          "mundo": [
+            "Fundação tradicional de Roma (753 a.C.).",
+            "Primeiros Jogos Olímpicos (776 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:2 Reis 17"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "exilio-babilonico",
+          "data": "586 a.C.",
+          "titulo": "Exílio babilônico",
+          "icone": "chain",
+          "resumo": "Nabucodonosor destrói Jerusalém e o templo, e leva o povo de Judá para a Babilônia.",
+          "mundo": [
+            "Nabucodonosor II governa a Babilônia (605–562 a.C.).",
+            "Início da filosofia grega com Tales de Mileto."
+          ],
+          "referencias": [
+            "biblia-ara:2 Reis 25"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-4",
+      "numero": 4,
+      "curto": "Exílio a Jesus",
+      "titulo": "Do Exílio Babilônico até o nascimento de Jesus",
+      "eventos": [
+        {
+          "id": "decreto-de-ciro",
+          "data": "538 a.C.",
+          "titulo": "Decreto de Ciro",
+          "icone": "scroll",
+          "resumo": "O rei persa Ciro permite o retorno dos judeus e a reconstrução do templo.",
+          "mundo": [
+            "A Pérsia conquista a Babilônia (539 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Esdras 1"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "segundo-templo",
+          "data": "516 a.C.",
+          "titulo": "Segundo Templo",
+          "icone": "temple",
+          "resumo": "O templo é reconstruído e dedicado em Jerusalém.",
+          "mundo": [
+            "Início da República Romana (509 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Esdras 6"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "esdras-e-neemias",
+          "data": "c. 445 a.C.",
+          "titulo": "Esdras e Neemias",
+          "icone": "book",
+          "resumo": "Esdras ensina a Lei ao povo e Neemias reconstrói os muros de Jerusalém.",
+          "mundo": [
+            "Atenas de Péricles.",
+            "Heródoto escreve suas Histórias."
+          ],
+          "referencias": [
+            "biblia-ara:Neemias 1–8"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "alexandre-o-grande",
+          "data": "332 a.C.",
+          "titulo": "Alexandre, o Grande",
+          "icone": "crown",
+          "resumo": "Alexandre conquista a região e espalha a língua e a cultura gregas.",
+          "mundo": [
+            "Aristóteles em Atenas."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "septuaginta",
+          "data": "Séc. III a.C.",
+          "titulo": "Septuaginta",
+          "icone": "book",
+          "resumo": "O Antigo Testamento é traduzido para o grego em Alexandria.",
+          "mundo": [
+            "Biblioteca de Alexandria em seu auge."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "revolta-dos-macabeus",
+          "data": "167 a.C.",
+          "titulo": "Revolta dos Macabeus",
+          "icone": "sword",
+          "resumo": "Os judeus se levantam contra Antíoco IV e reconsagram o templo.",
+          "mundo": [
+            "Roma derrota Cartago (146 a.C.)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "roma-toma-jerusalem",
+          "data": "63 a.C.",
+          "titulo": "Roma toma Jerusalém",
+          "icone": "sword",
+          "resumo": "O general Pompeu conquista Jerusalém e a Judeia passa ao domínio romano.",
+          "mundo": [
+            "Júlio César em ascensão em Roma."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-5",
+      "numero": 5,
+      "curto": "Jesus a Constantino",
+      "titulo": "Do nascimento de Jesus até a ascensão da Igreja Romana (312)",
+      "eventos": [
+        {
+          "id": "nascimento-de-jesus",
+          "data": "c. 6–4 a.C.",
+          "titulo": "Nascimento de Jesus",
+          "icone": "star",
+          "resumo": "Jesus nasce em Belém, no tempo do rei Herodes.",
+          "mundo": [
+            "Augusto, primeiro imperador romano (27 a.C.–14 d.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Mateus 2; Lucas 2"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "cruz-e-pentecostes",
+          "data": "30",
+          "titulo": "Cruz e Pentecostes",
+          "icone": "flame",
+          "resumo": "Jesus morre e ressuscita; no Pentecostes nasce a igreja em Jerusalém.",
+          "mundo": [
+            "Tibério é imperador romano (14–37)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "concilio-de-jerusalem",
+          "data": "48",
+          "titulo": "Concílio de Jerusalém",
+          "icone": "council",
+          "resumo": "Os apóstolos decidem que os gentios não precisam seguir a lei cerimonial judaica.",
+          "mundo": [
+            "O imperador Cláudio expulsa judeus de Roma (c. 49)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "perseguicao-de-nero",
+          "data": "64",
+          "titulo": "Perseguição de Nero",
+          "icone": "flame",
+          "resumo": "Após o incêndio de Roma, Nero culpa e persegue os cristãos.",
+          "mundo": [
+            "Grande incêndio de Roma (64)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "queda-de-jerusalem",
+          "data": "70",
+          "titulo": "Queda de Jerusalém",
+          "icone": "temple",
+          "resumo": "Tito destrói Jerusalém e o templo.",
+          "mundo": [
+            "Início da construção do Coliseu (c. 72)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "perseguicao-de-decio",
+          "data": "250",
+          "titulo": "Perseguição de Décio",
+          "icone": "sword",
+          "resumo": "O imperador Décio exige sacrifícios aos deuses e persegue quem recusa.",
+          "mundo": [
+            "Crise do século III no Império Romano."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "grande-perseguicao",
+          "data": "303",
+          "titulo": "Grande Perseguição",
+          "icone": "sword",
+          "resumo": "Diocleciano promove a perseguição mais dura contra a igreja.",
+          "mundo": [
+            "Tetrarquia: o Império governado por quatro imperadores."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-6",
+      "numero": 6,
+      "curto": "Igreja Romana à Reforma",
+      "titulo": "Da ascensão da Igreja Romana (Constantino a Gregório Magno, 312–590) até a Reforma",
+      "eventos": [
+        {
+          "id": "conversao-de-constantino",
+          "data": "312",
+          "titulo": "Conversão de Constantino",
+          "icone": "cross",
+          "resumo": "Constantino adota a fé cristã, abrindo o caminho para a aliança entre igreja e império.",
+          "mundo": [
+            "Batalha da Ponte Mílvia (312)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "edito-de-milao",
+          "data": "313",
+          "titulo": "Édito de Milão",
+          "icone": "scroll",
+          "resumo": "Constantino e Licínio concedem liberdade de culto aos cristãos.",
+          "mundo": [
+            "O Império Romano é governado por mais de um imperador."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "concilio-de-niceia",
+          "data": "325",
+          "titulo": "Concílio de Niceia",
+          "icone": "council",
+          "resumo": "O primeiro concílio ecumênico afirma a plena divindade de Cristo contra o arianismo.",
+          "mundo": [
+            "Fundação de Constantinopla (330)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "fe-oficial-do-imperio",
+          "data": "381",
+          "titulo": "Fé oficial do Império",
+          "icone": "crown",
+          "resumo": "O cristianismo torna-se religião oficial e o Concílio de Constantinopla confirma Niceia.",
+          "mundo": [
+            "Divisão definitiva do Império Romano (395)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "leao-magno",
+          "data": "440",
+          "titulo": "Leão Magno",
+          "icone": "church",
+          "resumo": "Leão I torna-se bispo de Roma e defende a primazia romana.",
+          "mundo": [
+            "Os vândalos tomam Cartago (439)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "concilio-de-calcedonia",
+          "data": "451",
+          "titulo": "Concílio de Calcedônia",
+          "icone": "council",
+          "resumo": "O concílio define Cristo como verdadeiro Deus e verdadeiro homem em uma só pessoa.",
+          "mundo": [
+            "Átila e os hunos invadem a Gália (451).",
+            "Queda do Império Romano do Ocidente (476)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "gregorio-magno",
+          "data": "590",
+          "titulo": "Gregório Magno",
+          "icone": "church",
+          "resumo": "Gregório I torna-se papa e consolida a autoridade do bispo de Roma no Ocidente. Fecha o intervalo da ascensão da Igreja Romana.",
+          "mundo": [
+            "Nascimento de Maomé (c. 570)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "carlos-magno",
+          "data": "800",
+          "titulo": "Carlos Magno",
+          "icone": "crown",
+          "resumo": "O papa coroa Carlos Magno imperador do Ocidente.",
+          "mundo": [
+            "Califado abássida, com Bagdá como centro."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "cisma-oriente-ocidente",
+          "data": "1054",
+          "titulo": "Cisma Oriente-Ocidente",
+          "icone": "split",
+          "resumo": "A igreja se divide entre católicos romanos e ortodoxos.",
+          "mundo": [
+            "Conquista normanda da Inglaterra (1066)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "primeira-cruzada",
+          "data": "1095",
+          "titulo": "Primeira Cruzada",
+          "icone": "sword",
+          "resumo": "O papa Urbano II convoca a primeira cruzada.",
+          "mundo": [
+            "Dinastia Song na China."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "execucao-de-hus",
+          "data": "1415",
+          "titulo": "Execução de Hus",
+          "icone": "flame",
+          "resumo": "João Hus é condenado no Concílio de Constança e queimado.",
+          "mundo": [
+            "Portugal conquista Ceuta (1415)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "primeira-biblia-impressa",
+          "data": "1456",
+          "titulo": "Primeira Bíblia impressa",
+          "icone": "press",
+          "resumo": "A Bíblia de Gutenberg é o primeiro grande livro impresso com tipos móveis.",
+          "mundo": [
+            "Guerra das Rosas na Inglaterra (1455–1487)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "novo-testamento-de-erasmo",
+          "data": "1516",
+          "titulo": "Novo Testamento de Erasmo",
+          "icone": "book",
+          "resumo": "Erasmo publica o Novo Testamento em grego e latim.",
+          "mundo": [
+            "Chegada dos portugueses ao Brasil (1500).",
+            "Utopia, de Thomas More (1516)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    },
+    {
+      "id": "periodo-7",
+      "numero": 7,
+      "curto": "Reforma aos dias atuais",
+      "titulo": "Da Reforma Protestante até os dias atuais",
+      "eventos": [
+        {
+          "id": "95-teses",
+          "data": "1517",
+          "titulo": "95 Teses",
+          "icone": "hammer",
+          "resumo": "Lutero publica as 95 Teses contra as indulgências.",
+          "mundo": [
+            "Os otomanos conquistam o Egito (1517)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "institutas-de-calvino",
+          "data": "1536",
+          "titulo": "Institutas de Calvino",
+          "icone": "book",
+          "resumo": "Calvino publica a Instituição da Religião Cristã.",
+          "mundo": [
+            "Início das capitanias hereditárias no Brasil (1534)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "confissao-de-westminster",
+          "data": "1646",
+          "titulo": "Confissão de Westminster",
+          "icone": "scroll",
+          "resumo": "A Assembleia de Westminster conclui a confissão de fé adotada pelas igrejas presbiterianas.",
+          "mundo": [
+            "Guerra Civil Inglesa (1642–1651).",
+            "Paz de Vestfália (1648)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "simonton-no-brasil",
+          "data": "1859",
+          "titulo": "Simonton no Brasil",
+          "icone": "ship",
+          "resumo": "O missionário Ashbel Green Simonton chega ao Rio de Janeiro.",
+          "mundo": [
+            "Darwin publica A Origem das Espécies (1859)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "primeira-igreja",
+          "data": "1862",
+          "titulo": "Primeira igreja",
+          "icone": "church",
+          "resumo": "É organizada a Igreja Presbiteriana do Rio de Janeiro, a primeira do país.",
+          "mundo": [
+            "Guerra Civil Americana (1861–1865)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sinodo-do-brasil",
+          "data": "1888",
+          "titulo": "Sínodo do Brasil",
+          "icone": "council",
+          "resumo": "A igreja brasileira se organiza em sínodo próprio.",
+          "mundo": [
+            "Abolição da escravatura no Brasil (1888)."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "dias-atuais",
+          "data": "Hoje",
+          "titulo": "Dias atuais",
+          "icone": "globe",
+          "resumo": "Eventos recentes a definir.",
+          "mundo": [
+            "A definir."
+          ],
+          "referencias": [],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        }
+      ]
+    }
+  ]
+}
