@@ -1,11 +1,91 @@
 {
-  "versao": 1,
+  "versao": 2,
   "atualizado": "2026-12-14",
   "fontes": {
-    "ipb-linha-do-tempo": "ACERVO DA CURADORIA DOS MUSEUS DA IGREJA PRESBITERIANA DO BRASIL. Linha do tempo do cristianismo antigo e medieval. IPB: História e Identidade, 29 fev. 2024. Disponível em: https://ipbhistoriaeidentidade.com.br/materiais/linha-do-tempo-da-historia-do-cristianismo.",
-    "biblia-ara": "BÍBLIA. Português. Bíblia Sagrada: Almeida Revista e Atualizada. 2. ed. Barueri: Sociedade Bíblica do Brasil, 1993.",
-    "calendario-judaico": "Cronologia do calendário judaico (Anno Mundi, AM), a partir das idades em Gênesis 5 e 11 (texto massorético), conforme a tradição do Seder Olam Rabbah. Conversão para a.C. aproximada. Fonte externa à IPB.",
-    "thomas-giulliano": "GIULLIANO, Thomas. Obra a definir (materiais públicos, livros ou posts do autor). Fonte externa à IPB para os eventos do mundo."
+    "ipb-linha-do-tempo": {
+      "texto": "ACERVO DA CURADORIA DOS MUSEUS DA IGREJA PRESBITERIANA DO BRASIL. Linha do tempo do cristianismo antigo e medieval. IPB: História e Identidade, 29 fev. 2024. Disponível em: https://ipbhistoriaeidentidade.com.br/materiais/linha-do-tempo-da-historia-do-cristianismo.",
+      "url": "https://ipbhistoriaeidentidade.com.br/materiais/linha-do-tempo-da-historia-do-cristianismo"
+    },
+    "biblia-ara": {
+      "texto": "BÍBLIA. Português. Bíblia Sagrada: Almeida Revista e Atualizada. 2. ed. Barueri: Sociedade Bíblica do Brasil, 1993.",
+      "url": "https://www.bibliaonline.com.br/ara"
+    },
+    "calendario-judaico": {
+      "texto": "Cronologia do calendário judaico (Anno Mundi, AM), a partir das idades em Gênesis 5 e 11 (texto massorético), conforme a tradição do Seder Olam Rabbah. Conversão para a.C. aproximada. Fonte externa à IPB.",
+      "url": "https://pt.wikipedia.org/wiki/Calend%C3%A1rio_judaico"
+    },
+    "thomas-giulliano": {
+      "texto": "GIULLIANO, Thomas. Obra a definir (materiais públicos, livros ou posts do autor). Fonte externa à IPB para os eventos do mundo.",
+      "url": ""
+    },
+    "wikipedia-reforma": {
+      "texto": "REFORMA Protestante. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 2 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Reforma_Protestante. Acesso em: 14 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante"
+    },
+    "wp-3": {
+      "texto": "FAHLBUSCH, Erwin; BROMILEY, Geoffrey William. The Encyclopedia of Christianity. v. 3. Grand Rapids: Eerdmans, 2003. p. 362. (Citado na Wikipédia, nota 3.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-3"
+    },
+    "wp-62": {
+      "texto": "BECKER, Sascha O.; HSIAO, Yuan; PFAFF, Steven; RUBIN, Jared. Multiplex Network Ties and the Spatial Diffusion of Radical Innovations: Martin Luther’s Leadership in the Early Reformation. American Sociological Review, v. 85, p. 857–894, 2020. DOI: 10.1177/0003122420948059. (Citado na Wikipédia, nota 62.)",
+      "url": "https://doi.org/10.1177/0003122420948059"
+    },
+    "wp-63": {
+      "texto": "MONERGISMO. As 95 teses de Lutero. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 63.)",
+      "url": "https://web.archive.org/web/20251123060540/http://www.monergismo.com/textos/credos/lutero_teses.htm"
+    },
+    "wp-64": {
+      "texto": "FOLHA ONLINE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 64.)",
+      "url": "https://web.archive.org/web/20250808191717/http://www1.folha.uol.com.br/folha/dw/ult1908u446354.shtml"
+    },
+    "wp-66": {
+      "texto": "ÁGUAS VIVAS. Martinho Lutero. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 66.)",
+      "url": "https://web.archive.org/web/20120918094346/http://www.musicaeadoracao.com.br/diversos/martinho_lutero.htm"
+    },
+    "wp-71": {
+      "texto": "DW-WORLD. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 71.)",
+      "url": "https://web.archive.org/web/20090315112055/http://www.dw-world.de/dw/article/0,2144,542971,00.html"
+    },
+    "wp-88": {
+      "texto": "PORTAL MACKENZIE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 88.)",
+      "url": "https://web.archive.org/web/20090315055411/http://www.mackenzie.br/7058.98.html"
+    },
+    "wp-100": {
+      "texto": "ELDR BARRY. Eastern European Reformation sources. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 100.)",
+      "url": "http://www.eldrbarry.net/heidel/eeurorsc.htm"
+    },
+    "wp-101": {
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Notícia. Acesso em: 13 out. 2008 (arquivado). (Citado na Wikipédia, nota 101.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-101"
+    },
+    "wp-105": {
+      "texto": "WILLS, Garry. Changing the ‘Changeless’ Church. New York Review of Books, 7 nov. 2019. ISSN 0028-7504. (Citado na Wikipédia, nota 105.)",
+      "url": "https://www.nybooks.com/articles/2019/11/07/changeless-catholic-church/"
+    },
+    "wp-109": {
+      "texto": "HEUSSI, Karl. Kompendium der Kirchengeschichte. 11. ed. Tübingen, 1956. p. 317–319, 325–326. (Citado na Wikipédia, nota 109.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-109"
+    },
+    "wp-110": {
+      "texto": "ENCYCLOPÆDIA BRITANNICA. History of Europe: Demographics. (Citado na Wikipédia, nota 110.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-110"
+    },
+    "wp-113": {
+      "texto": "ENCICLOPÉDIA CATÓLICA POPULAR. Ortodoxos. Acesso em: 3 jun. 2009 (cópia arquivada). (Citado na Wikipédia, nota 113.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-113"
+    },
+    "wp-121": {
+      "texto": "ÁGUAS VIVAS. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 121.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-121"
+    },
+    "wp-123": {
+      "texto": "ARMSTRONG, Alastair. France 1500–1715. Heinemann, 2003. p. 70–71. ISBN 0-435-32751-8. (Citado na Wikipédia, nota 123.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-123"
+    },
+    "wp-124": {
+      "texto": "ENCYCLOPAEDIA BRITANNICA. Saint Bartholomew’s Day, Massacre of. Deluxe Edition. Chicago, 2008. (Citado na Wikipédia, nota 124.)",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-124"
+    }
   },
   "periodos": [
     {
@@ -1198,11 +1278,121 @@
           "data": "1517",
           "titulo": "95 Teses",
           "icone": "hammer",
-          "resumo": "Lutero publica as 95 Teses contra as indulgências.",
+          "resumo": "Em 31 de outubro de 1517, Lutero publica em Wittenberg as 95 Teses contra a venda de indulgências, marco inicial da Reforma.",
           "mundo": [
             "Os otomanos conquistam o Egito (1517)."
           ],
-          "referencias": [],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-62",
+            "wp-63",
+            "wp-64"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "dieta-de-worms",
+          "data": "1521",
+          "titulo": "Dieta de Worms",
+          "icone": "council",
+          "resumo": "Lutero é excomungado pela bula Decet Romanum Pontificem e, em maio, o Édito de Worms o condena.",
+          "mundo": [
+            "Hernán Cortés conquista Tenochtitlán (1521)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-3",
+            "wp-66"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "novo-testamento-de-lutero",
+          "data": "1522",
+          "titulo": "Novo Testamento de Lutero",
+          "icone": "book",
+          "resumo": "Lutero publica sua tradução do Novo Testamento para o alemão.",
+          "mundo": [
+            "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-66"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "dieta-de-speyer",
+          "data": "1529",
+          "titulo": "Dieta de Speyer",
+          "icone": "scroll",
+          "resumo": "Príncipes luteranos protestam contra a decisão da Dieta, e daí surge o nome \"protestantes\".",
+          "mundo": [
+            "Cerco otomano de Viena (1529)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-105"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "confissao-de-augsburgo",
+          "data": "1530",
+          "titulo": "Confissão de Augsburgo",
+          "icone": "scroll",
+          "resumo": "Os luteranos apresentam ao imperador a Confissão de Augsburgo, sua declaração de fé.",
+          "mundo": [
+            "Expedição de Martim Afonso de Sousa ao Brasil (1530–1532)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-71"
+          ],
           "referenciasMundo": [
             "thomas-giulliano"
           ],
@@ -1240,6 +1430,139 @@
           "notasRevisao": ""
         },
         {
+          "id": "concilio-de-trento",
+          "data": "1545–1563",
+          "titulo": "Contrarreforma e Concílio de Trento",
+          "icone": "council",
+          "resumo": "A Igreja Católica organiza sua reforma interna, reafirma doutrinas e sacramentos, proíbe a venda de indulgências, cria seminários e apoia ordens como os jesuítas.",
+          "mundo": [
+            "Fundação de Salvador, primeira capital do Brasil, e chegada dos jesuítas (1549)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-113"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": "Resumo escrito por Francisco (14/12/2026)."
+        },
+        {
+          "id": "calvinistas-na-guanabara",
+          "data": "1557",
+          "titulo": "Calvinistas na Guanabara",
+          "icone": "ship",
+          "resumo": "Uma missão calvinista enviada de Genebra chega à baía de Guanabara, na França Antártica.",
+          "mundo": [
+            "Fundação da França Antártica no Rio de Janeiro (1555)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-100"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "reforma-na-escocia",
+          "data": "1560",
+          "titulo": "Reforma na Escócia",
+          "icone": "church",
+          "resumo": "O Parlamento escocês adota a Reforma, base da Igreja presbiteriana da Escócia.",
+          "mundo": [
+            "Mem de Sá ataca a França Antártica (1560)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-88"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "noite-de-sao-bartolomeu",
+          "data": "1572",
+          "titulo": "Noite de São Bartolomeu",
+          "icone": "sword",
+          "resumo": "Em 24 de agosto de 1572, milhares de huguenotes (protestantes franceses) são massacrados na França.",
+          "mundo": [
+            "Batalha de Lepanto (1571)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-121",
+            "wp-123",
+            "wp-124"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "holandeses-em-pernambuco",
+          "data": "1630",
+          "titulo": "Holandeses em Pernambuco",
+          "icone": "church",
+          "resumo": "Com o domínio holandês em Pernambuco, igrejas reformadas se organizam no Brasil.",
+          "mundo": [
+            "Guerra dos Trinta Anos na Europa (1618–1648)."
+          ],
+          "referencias": [
+            "wikipedia-reforma",
+            "wp-101"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano",
+            "wp-109"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "confissao-de-westminster",
           "data": "1646",
           "titulo": "Confissão de Westminster",
@@ -1251,7 +1574,9 @@
           ],
           "referencias": [],
           "referenciasMundo": [
-            "thomas-giulliano"
+            "thomas-giulliano",
+            "wp-109",
+            "wp-110"
           ],
           "ascensaoIgrejaRomana": false,
           "revisao": {

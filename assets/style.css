@@ -116,3 +116,5 @@ td.ok { color: var(--verde); font-weight: 600; }
 .rodape a { color: #e9d9a6; font-weight: 600; overflow-wrap: anywhere; }
 @media (max-width: 600px) { .rodape { font-size: 13px; padding-block: 8px; } .painel { padding: 20px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+.p-refs a { font-weight: 600; white-space: nowrap; }
+.p-refs em { color: var(--suave); }

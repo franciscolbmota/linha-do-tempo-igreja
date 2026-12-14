@@ -40,10 +40,36 @@
 
   const revisado = (ev) => ITENS.every(([k]) => ev.revisao[k] === 'revisado');
   const temFonte = (ev) => ev.referencias.some((r) => !r.startsWith('calendario-judaico'));
+  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc' };
+  const linkBiblia = (trecho) => {
+    const m = /^(\d? ?[^\d]+?) (\d+)/.exec(trecho.split(';')[0].trim());
+    return m && LIVROS[m[1]] ? 'https://www.bibliaonline.com.br/ara/' + LIVROS[m[1]] + '/' + m[2] : '';
+  };
   const referencia = (chave) => {
     const [base, trecho] = chave.split(':');
-    const texto = dados.fontes[base] || chave;
-    return trecho ? texto + ' ' + trecho + '.' : texto;
+    const f = dados.fontes[base];
+    if (!f) return { texto: chave, url: '' };
+    const texto = typeof f === 'string' ? f : f.texto;
+    let url = typeof f === 'string' ? '' : f.url;
+    if (trecho) {
+      if (base === 'biblia-ara') url = linkBiblia(trecho) || url;
+      return { texto: texto + ' ' + trecho + '.', url };
+    }
+    return { texto, url };
+  };
+  const itemReferencia = (chave) => {
+    const r = referencia(chave);
+    const li = el('li', null, r.texto + ' ');
+    if (r.url && /^https?:\/\//.test(r.url)) {
+      const a = el('a', null, 'Abrir fonte');
+      a.href = r.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      li.append(a);
+    } else {
+      li.append(el('em', null, '(link a definir)'));
+    }
+    return li;
   };
 
   function montarDiagrama() {
@@ -100,7 +126,7 @@
 
     p.append(el('h3', null, 'Referências'));
     const ol = el('ol', 'p-refs');
-    ev.referencias.concat(ev.referenciasMundo || []).forEach((r) => ol.append(el('li', null, referencia(r))));
+    ev.referencias.concat(ev.referenciasMundo || []).forEach((r) => ol.append(itemReferencia(r)));
     if (!ol.children.length) ol.append(el('li', null, 'Fonte a localizar.'));
     p.append(ol);
 
