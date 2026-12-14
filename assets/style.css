@@ -120,3 +120,24 @@ td.ok { color: var(--verde); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 .p-refs a { font-weight: 600; white-space: nowrap; }
 .p-refs em { color: var(--suave); }
+
+/* Caixas escuras com letras claras */
+.caixa { background: var(--verde); color: #fafaf7; border-color: #013520; box-shadow: 0 3px 0 rgba(0, 0, 0, .25); }
+.caixa:hover { background: #035c32; }
+.caixa .caixa-topo { color: var(--dourado); }
+.caixa .caixa-data { color: #d8e6dc; }
+.caixa .etq-asc { background: #e1ebe3; color: var(--verde); }
+.caixa .status { color: #e9d9a6; }
+.caixa .status::before { background: var(--dourado); }
+.caixa.lacuna { background: #3a4037; border-color: #c9b77a; }
+.caixa.lacuna:hover { background: #474e43; }
+.caixa[aria-pressed="true"] { background: var(--dourado); border-color: #6e5620; color: #13261b; }
+.caixa[aria-pressed="true"] .caixa-topo, .caixa[aria-pressed="true"] .caixa-data, .caixa[aria-pressed="true"] .status { color: #13261b; }
+.caixa[aria-pressed="true"] .status::before { background: #13261b; }
+
+/* Fundo do diagrama mais escuro */
+body { background: #e9eee8; }
+.diagrama { background: #dfe7e0; }
+.raia:nth-child(even) { background: #d3ddd5; }
+.raia-cab { background: #c5d3c8; }
+.revisao th { background: #c5d3c8; }
