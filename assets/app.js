@@ -123,6 +123,8 @@
     const ul = el('ul');
     ev.mundo.forEach((m) => ul.append(el('li', null, m)));
     p.append(h3m, ul);
+    const semData = ev.mundo.every((m) => /^Sem correspondência/.test(m));
+    if (!semData && !(ev.referenciasMundo || []).length) p.append(el('p', 'p-notas', 'Fonte destes eventos do mundo: a localizar.'));
 
     p.append(el('h3', null, 'Referências'));
     const ol = el('ol', 'p-refs');
