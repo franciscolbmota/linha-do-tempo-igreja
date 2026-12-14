@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "atualizado": "2026-12-14",
   "fontes": {
     "ipb-linha-do-tempo": {
@@ -13,10 +13,6 @@
     "calendario-judaico": {
       "texto": "Cronologia do calendário judaico (Anno Mundi, AM), a partir das idades em Gênesis 5 e 11 (texto massorético), conforme a tradição do Seder Olam Rabbah. Conversão para a.C. aproximada. Fonte externa à IPB.",
       "url": "https://pt.wikipedia.org/wiki/Calend%C3%A1rio_judaico"
-    },
-    "thomas-giulliano": {
-      "texto": "GIULLIANO, Thomas. Perfil público no Instagram (@thomasgiulliano). Fonte externa à IPB para os eventos do mundo; publicação específica a localizar. Acesso em: 14 dez. 2026.",
-      "url": "https://www.instagram.com/thomasgiulliano/"
     },
     "wikipedia-reforma": {
       "texto": "REFORMA Protestante. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 2 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Reforma_Protestante. Acesso em: 14 dez. 2026.",
@@ -38,10 +34,6 @@
       "texto": "FOLHA ONLINE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 64.)",
       "url": "https://web.archive.org/web/20250808191717/http://www1.folha.uol.com.br/folha/dw/ult1908u446354.shtml"
     },
-    "wp-66": {
-      "texto": "ÁGUAS VIVAS. Martinho Lutero. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 66.)",
-      "url": "https://web.archive.org/web/20120918094346/http://www.musicaeadoracao.com.br/diversos/martinho_lutero.htm"
-    },
     "wp-71": {
       "texto": "DW-WORLD. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 71.)",
       "url": "https://web.archive.org/web/20090315112055/http://www.dw-world.de/dw/article/0,2144,542971,00.html"
@@ -50,33 +42,9 @@
       "texto": "PORTAL MACKENZIE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 88.)",
       "url": "https://web.archive.org/web/20090315055411/http://www.mackenzie.br/7058.98.html"
     },
-    "wp-100": {
-      "texto": "ELDR BARRY. Eastern European Reformation sources. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 100.)",
-      "url": "http://www.eldrbarry.net/heidel/eeurorsc.htm"
-    },
-    "wp-101": {
-      "texto": "IGREJA PRESBITERIANA DO BRASIL. Notícia. Acesso em: 13 out. 2008 (arquivado). (Citado na Wikipédia, nota 101.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-101"
-    },
-    "wp-105": {
-      "texto": "WILLS, Garry. Changing the ‘Changeless’ Church. New York Review of Books, 7 nov. 2019. ISSN 0028-7504. (Citado na Wikipédia, nota 105.)",
-      "url": "https://www.nybooks.com/articles/2019/11/07/changeless-catholic-church/"
-    },
     "wp-109": {
       "texto": "HEUSSI, Karl. Kompendium der Kirchengeschichte. 11. ed. Tübingen, 1956. p. 317–319, 325–326. (Citado na Wikipédia, nota 109.)",
       "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-109"
-    },
-    "wp-110": {
-      "texto": "ENCYCLOPÆDIA BRITANNICA. History of Europe: Demographics. (Citado na Wikipédia, nota 110.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-110"
-    },
-    "wp-113": {
-      "texto": "ENCICLOPÉDIA CATÓLICA POPULAR. Ortodoxos. Acesso em: 3 jun. 2009 (cópia arquivada). (Citado na Wikipédia, nota 113.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-113"
-    },
-    "wp-121": {
-      "texto": "ÁGUAS VIVAS. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 121.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-121"
     },
     "wp-123": {
       "texto": "ARMSTRONG, Alastair. France 1500–1715. Heinemann, 2003. p. 70–71. ISBN 0-435-32751-8. (Citado na Wikipédia, nota 123.)",
@@ -85,22 +53,6 @@
     "wp-124": {
       "texto": "ENCYCLOPAEDIA BRITANNICA. Saint Bartholomew’s Day, Massacre of. Deluxe Edition. Chicago, 2008. (Citado na Wikipédia, nota 124.)",
       "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-124"
-    },
-    "adauto-instagram": {
-      "texto": "LOURENÇO, Adauto. Perfil público no Instagram (@prof.adautolourenco). Material relacionado; publicação específica a localizar. Acesso em: 14 dez. 2026.",
-      "url": "https://www.instagram.com/prof.adautolourenco/"
-    },
-    "adauto-youtube": {
-      "texto": "LOURENÇO, Adauto. Canal no YouTube (@AdautoLourenco). Material relacionado; vídeo específico a localizar. Acesso em: 14 dez. 2026.",
-      "url": "https://www.youtube.com/@AdautoLourenco"
-    },
-    "eberlin-instagram": {
-      "texto": "EBERLIN, Marcos. Perfil público no Instagram (@marcoseberlin). Material relacionado; publicação específica a localizar. Acesso em: 14 dez. 2026.",
-      "url": "https://www.instagram.com/marcoseberlin/"
-    },
-    "eberlin-youtube": {
-      "texto": "EBERLIN, Marcos. Canal no YouTube (@eberlinmarcos). Material relacionado; vídeo específico a localizar. Acesso em: 14 dez. 2026.",
-      "url": "https://www.youtube.com/@eberlinmarcos"
     },
     "matos-historia-ipb": {
       "texto": "MATOS, Alderi Souza de. História da Igreja Presbiteriana do Brasil: o que é IPB. Rio de Janeiro: Catedral Presbiteriana do Rio de Janeiro, [s.d.]. PDF. Acesso em: 14 dez. 2026.",
@@ -125,10 +77,6 @@
     "wikipedia-presbiterianismo": {
       "texto": "PRESBITERIANISMO. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 5 dez. 2026. Disponível em: https://pt.wikipedia.org/wiki/Presbiterianismo. Acesso em: 14 dez. 2026.",
       "url": "https://pt.wikipedia.org/wiki/Presbiterianismo"
-    },
-    "wpp-6": {
-      "texto": "UM SISTEMA de governo presbiteriano (PDF). Monergismo. Acesso em: 9 nov. 2016 (cópia arquivada). (Citado na Wikipédia, Presbiterianismo, nota 6.)",
-      "url": "http://www.monergismo.com/textos/igreja/governo-presbiteriano_tulio.pdf"
     }
   },
   "periodos": [
@@ -149,11 +97,7 @@
           ],
           "referencias": [
             "biblia-ara:Gênesis 1–2",
-            "calendario-judaico",
-            "adauto-youtube",
-            "adauto-instagram",
-            "eberlin-youtube",
-            "eberlin-instagram"
+            "calendario-judaico"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -523,13 +467,14 @@
           "data": "c. 1446 a.C.",
           "titulo": "Êxodo e travessia do mar",
           "icone": "wave",
-          "resumo": "Deus liberta Israel e o conduz pelo mar. A data é debatida (outra hipótese: c. 1270 a.C.).",
+          "resumo": "Deus liberta Israel e o conduz pelo mar. A data c. 1446 a.C. se apoia nos 480 anos de 1 Reis 6.1; outra hipótese, debatida, é c. 1270 a.C.",
           "mundo": [
             "Novo Império egípcio (c. 1550–1070 a.C.).",
             "Ramsés II reina de 1279 a 1213 a.C. (na data tardia)."
           ],
           "referencias": [
-            "biblia-ara:Êxodo 14"
+            "biblia-ara:Êxodo 14",
+            "biblia-ara:1 Reis 6"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1698,8 +1643,7 @@
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-3",
-            "wp-66"
+            "wp-3"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1722,8 +1666,7 @@
             "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
           ],
           "referencias": [
-            "wikipedia-reforma",
-            "wp-66"
+            "wikipedia-reforma"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1747,7 +1690,7 @@
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-105"
+            "ipjg-historia"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1841,8 +1784,7 @@
             "Fundação de Salvador, primeira capital do Brasil, e chegada dos jesuítas (1549)."
           ],
           "referencias": [
-            "wikipedia-reforma",
-            "wp-113"
+            "wikipedia-reforma"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1853,7 +1795,7 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": "Resumo escrito por Francisco (14/12/2026)."
+          "notasRevisao": "Resumo escrito por Francisco (14/12/2026). Data sustentada pelo artigo da Wikipédia; a nota que a Wikipédia usa neste trecho trata de outro assunto e foi retirada."
         },
         {
           "id": "calvinistas-na-guanabara",
@@ -1866,7 +1808,6 @@
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-100",
             "ipjg-historia"
           ],
           "referenciasMundo": [],
@@ -1885,7 +1826,7 @@
           "data": "1558",
           "titulo": "Confissão de Fé da Guanabara",
           "icone": "scroll",
-          "resumo": "Os calvinistas presos na Guanabara escrevem uma confissão de fé, a primeira confissão reformada das Américas.",
+          "resumo": "Os calvinistas presos na Guanabara escrevem a Confissão de Fé da Guanabara.",
           "mundo": [
             "Isabel I torna-se rainha da Inglaterra (1558)."
           ],
@@ -1965,7 +1906,6 @@
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-121",
             "wp-123",
             "wp-124",
             "ipjg-historia",
@@ -2035,13 +1975,12 @@
           "data": "1630–1654",
           "titulo": "Holandeses em Pernambuco",
           "icone": "church",
-          "resumo": "Com o domínio holandês em Pernambuco, igrejas reformadas se organizam no Brasil.",
+          "resumo": "Os holandeses dominam o Nordeste do Brasil entre 1630 e 1654, período em que há presença reformada no país.",
           "mundo": [
             "Guerra dos Trinta Anos na Europa (1618–1648)."
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-101",
             "ipjg-historia"
           ],
           "referenciasMundo": [
@@ -2071,12 +2010,10 @@
             "matos-historia-ipb",
             "ipjg-historia",
             "ipjg-origens",
-            "wikipedia-presbiterianismo",
-            "wpp-6"
+            "wikipedia-presbiterianismo"
           ],
           "referenciasMundo": [
-            "wp-109",
-            "wp-110"
+            "wp-109"
           ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -2334,7 +2271,7 @@
           "data": "1929–1936",
           "titulo": "Machen e o Seminário Westminster",
           "icone": "book",
-          "resumo": "Contra o liberalismo teológico, J. Gresham Machen deixa Princeton, funda o Seminário Westminster e, em 1936, a Igreja Presbiteriana Ortodoxa.",
+          "resumo": "Contra o liberalismo teológico, professores liderados por J. Gresham Machen deixam Princeton em 1929 e fundam o Seminário Westminster; em 1936 Machen deixa a igreja e funda a denominação que em 1939 passa a se chamar Igreja Presbiteriana Ortodoxa.",
           "mundo": [
             "Quebra da Bolsa de Nova York (1929)."
           ],
