@@ -40,7 +40,7 @@
 
   const revisado = (ev) => ITENS.every(([k]) => ev.revisao[k] === 'revisado');
   const temFonte = (ev) => ev.referencias.some((r) => !r.startsWith('calendario-judaico'));
-  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc' };
+  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc', 'Números': 'nm', 'Juízes': 'jz', '1 Samuel': '1sm', 'Isaías': 'is', 'Jeremias': 'jr', 'Ezequiel': 'ez', 'Daniel': 'dn', 'Ester': 'et', 'Malaquias': 'ml' };
   const linkBiblia = (trecho) => {
     const m = /^(\d? ?[^\d]+?) (\d+)/.exec(trecho.split(';')[0].trim());
     return m && LIVROS[m[1]] ? 'https://www.bibliaonline.com.br/ara/' + LIVROS[m[1]] + '/' + m[2] : '';
@@ -178,8 +178,8 @@
     montarPainel(achado.ev, achado.per);
     if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
     const caixa = document.querySelector('.caixa[data-id="' + CSS.escape(id) + '"]');
-    const diag0 = document.getElementById('diagrama');
-    if (caixa) diag0.scrollLeft = Math.max(0, caixa.offsetLeft - diag0.clientWidth / 2 + caixa.offsetWidth / 2);
+    const corpo = caixa && caixa.closest('.raia-corpo');
+    if (corpo) corpo.scrollLeft = Math.max(0, caixa.offsetLeft - corpo.clientWidth / 2 + caixa.offsetWidth / 2);
     if (rolar) {
       const painel = document.getElementById('painel');
       const diag = document.getElementById('diagrama');

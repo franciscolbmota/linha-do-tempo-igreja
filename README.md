@@ -1,6 +1,6 @@
 # Linha do tempo da história da igreja
 
-Site estático com a linha do tempo da história da igreja, da criação aos dias atuais, em sete períodos. Cada evento abre um resumo, uma lista do que acontecia no mundo em datas próximas e as referências bibliográficas.
+Site estático com a linha do tempo da história da igreja, da criação aos dias atuais, em seis períodos. Cada evento abre um resumo, uma lista do que acontecia no mundo em datas próximas e as referências bibliográficas.
 
 O site é publicado pelo GitHub Pages a partir da branch `main`. Este repositório também é o backup de todo o conteúdo e guarda o histórico de cada correção.
 

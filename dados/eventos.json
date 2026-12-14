@@ -1,5 +1,5 @@
 {
-  "versao": 2,
+  "versao": 3,
   "atualizado": "2026-12-14",
   "fontes": {
     "ipb-linha-do-tempo": {
@@ -15,8 +15,8 @@
       "url": "https://pt.wikipedia.org/wiki/Calend%C3%A1rio_judaico"
     },
     "thomas-giulliano": {
-      "texto": "GIULLIANO, Thomas. Obra a definir (materiais públicos, livros ou posts do autor). Fonte externa à IPB para os eventos do mundo.",
-      "url": ""
+      "texto": "GIULLIANO, Thomas. Perfil público no Instagram (@thomasgiulliano). Fonte externa à IPB para os eventos do mundo; publicação específica a localizar. Acesso em: 14 dez. 2026.",
+      "url": "https://www.instagram.com/thomasgiulliano/"
     },
     "wikipedia-reforma": {
       "texto": "REFORMA Protestante. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 2 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Reforma_Protestante. Acesso em: 14 dez. 2026.",
@@ -85,14 +85,58 @@
     "wp-124": {
       "texto": "ENCYCLOPAEDIA BRITANNICA. Saint Bartholomew’s Day, Massacre of. Deluxe Edition. Chicago, 2008. (Citado na Wikipédia, nota 124.)",
       "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-124"
+    },
+    "adauto-instagram": {
+      "texto": "LOURENÇO, Adauto. Perfil público no Instagram (@prof.adautolourenco). Material relacionado; publicação específica a localizar. Acesso em: 14 dez. 2026.",
+      "url": "https://www.instagram.com/prof.adautolourenco/"
+    },
+    "adauto-youtube": {
+      "texto": "LOURENÇO, Adauto. Canal no YouTube (@AdautoLourenco). Material relacionado; vídeo específico a localizar. Acesso em: 14 dez. 2026.",
+      "url": "https://www.youtube.com/@AdautoLourenco"
+    },
+    "eberlin-instagram": {
+      "texto": "EBERLIN, Marcos. Perfil público no Instagram (@marcoseberlin). Material relacionado; publicação específica a localizar. Acesso em: 14 dez. 2026.",
+      "url": "https://www.instagram.com/marcoseberlin/"
+    },
+    "eberlin-youtube": {
+      "texto": "EBERLIN, Marcos. Canal no YouTube (@eberlinmarcos). Material relacionado; vídeo específico a localizar. Acesso em: 14 dez. 2026.",
+      "url": "https://www.youtube.com/@eberlinmarcos"
+    },
+    "matos-historia-ipb": {
+      "texto": "MATOS, Alderi Souza de. História da Igreja Presbiteriana do Brasil: o que é IPB. Rio de Janeiro: Catedral Presbiteriana do Rio de Janeiro, [s.d.]. PDF. Acesso em: 14 dez. 2026.",
+      "url": "https://www.catedralrio.org.br/wp-content/uploads/2019/08/Hist%C3%B3ria-da-IPB1.pdf"
+    },
+    "ipjg-historia": {
+      "texto": "MATOS, Alderi Souza de. História do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 14 dez. 2026.",
+      "url": "https://ipjardimguanabara.org/historia-do-presbiterianismo/"
+    },
+    "ipjg-origens": {
+      "texto": "MATOS, Alderi Souza de. Origens históricas do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 14 dez. 2026.",
+      "url": "https://ipjardimguanabara.org/origens-historicas-do-presbiterianismo/"
+    },
+    "cpaj-norte-americano": {
+      "texto": "CENTRO PRESBITERIANO DE PÓS-GRADUAÇÃO ANDREW JUMPER. O presbiterianismo norte-americano. São Paulo: Mackenzie, [s.d.]. Acesso em: 14 dez. 2026.",
+      "url": "https://cpaj.mackenzie.br/recursos/historia-de-igreja/artigo?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=24323&cHash=b975e600e180bcc28e74acf2c4c2d42c"
+    },
+    "gerber-twopathways": {
+      "texto": "GERBER, Jacob. A Brief History of Presbyterianism. Two Pathways, 18 jan. 2022. Acesso em: 14 dez. 2026.",
+      "url": "https://www.twopathways.org/p/a-brief-history-of-presbyterianism"
+    },
+    "wikipedia-presbiterianismo": {
+      "texto": "PRESBITERIANISMO. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 5 dez. 2026. Disponível em: https://pt.wikipedia.org/wiki/Presbiterianismo. Acesso em: 14 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Presbiterianismo"
+    },
+    "wpp-6": {
+      "texto": "UM SISTEMA de governo presbiteriano (PDF). Monergismo. Acesso em: 9 nov. 2016 (cópia arquivada). (Citado na Wikipédia, Presbiterianismo, nota 6.)",
+      "url": "http://www.monergismo.com/textos/igreja/governo-presbiteriano_tulio.pdf"
     }
   },
   "periodos": [
     {
       "id": "periodo-1",
       "numero": 1,
-      "curto": "Criação ao dilúvio",
-      "titulo": "Da criação até o dilúvio",
+      "curto": "Criação ao Êxodo",
+      "titulo": "Da criação até a libertação do povo no Egito",
       "eventos": [
         {
           "id": "criacao",
@@ -105,7 +149,11 @@
           ],
           "referencias": [
             "biblia-ara:Gênesis 1–2",
-            "calendario-judaico"
+            "calendario-judaico",
+            "adauto-youtube",
+            "adauto-instagram",
+            "eberlin-youtube",
+            "eberlin-instagram"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -127,7 +175,7 @@
           "icone": "tree",
           "resumo": "A desobediência de Adão e Eva traz o pecado e a morte à humanidade, com a primeira promessa de redenção.",
           "mundo": [
-            "Sem correspondência datável."
+            "Sem correspondência datável na história secular."
           ],
           "referencias": [
             "biblia-ara:Gênesis 3",
@@ -153,7 +201,7 @@
           "icone": "sword",
           "resumo": "O primeiro homicídio mostra o avanço do pecado na família humana.",
           "mundo": [
-            "Sem correspondência datável."
+            "Sem correspondência datável na história secular."
           ],
           "referencias": [
             "biblia-ara:Gênesis 4",
@@ -177,9 +225,9 @@
           "data": "AM 130–1056",
           "titulo": "De Sete a Noé",
           "icone": "scroll",
-          "resumo": "A genealogia de Sete preserva a linhagem dos que invocam o nome do Senhor, incluindo Enoque.",
+          "resumo": "A genealogia de Sete preserva a linhagem dos que invocam o nome do Senhor; Enoque anda com Deus e é tomado por ele.",
           "mundo": [
-            "Sem correspondência datável."
+            "Sem correspondência datável na história secular."
           ],
           "referencias": [
             "biblia-ara:Gênesis 5",
@@ -205,7 +253,7 @@
           "icone": "wave",
           "resumo": "Deus julga a corrupção da terra e preserva Noé e sua família na arca.",
           "mundo": [
-            "Sem correspondência datável."
+            "Sem correspondência datável na história secular."
           ],
           "referencias": [
             "biblia-ara:Gênesis 6–8",
@@ -223,15 +271,7 @@
             "referencias": "nao_revisado"
           },
           "notasRevisao": ""
-        }
-      ]
-    },
-    {
-      "id": "periodo-2",
-      "numero": 2,
-      "curto": "Dilúvio ao Êxodo",
-      "titulo": "Do dilúvio até a libertação do povo no Egito",
-      "eventos": [
+        },
         {
           "id": "alianca-com-noe",
           "data": "AM 1657 (c. 2104 a.C.)",
@@ -239,7 +279,7 @@
           "icone": "ark",
           "resumo": "Deus estabelece aliança com Noé e toda a criação, com o arco-íris como sinal.",
           "mundo": [
-            "Sem correspondência datável."
+            "Sem correspondência datável na história secular."
           ],
           "referencias": [
             "biblia-ara:Gênesis 9",
@@ -289,7 +329,7 @@
           "data": "c. 2000 a.C.",
           "titulo": "Chamado de Abraão",
           "icone": "star",
-          "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Na cronologia judaica o chamado cai em AM 2023 (c. 1738 a.C.), bem depois da data usual; a partir daqui o rascunho volta às datas convencionais.",
+          "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Na cronologia judaica o chamado cai em AM 2023 (c. 1738 a.C.); a partir daqui o site usa as datas convencionais.",
           "mundo": [
             "Ur, na Mesopotâmia, em seu auge (c. 2100–2000 a.C.).",
             "Médio Império no Egito (c. 2050–1650 a.C.)."
@@ -311,16 +351,91 @@
           "notasRevisao": ""
         },
         {
+          "id": "alianca-com-abraao",
+          "data": "c. 2000 a.C.",
+          "titulo": "Aliança com Abraão",
+          "icone": "star",
+          "resumo": "Deus firma aliança com Abraão, promete-lhe descendência e terra, e Abraão crê no Senhor.",
+          "mundo": [
+            "Médio Império no Egito."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 15"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sodoma-e-gomorra",
+          "data": "c. 2000 a.C.",
+          "titulo": "Sodoma e Gomorra",
+          "icone": "flame",
+          "resumo": "Deus destrói as cidades da planície por causa de sua maldade e livra Ló.",
+          "mundo": [
+            "Cidades-estado na Mesopotâmia e em Canaã."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 19"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sacrificio-de-isaque",
+          "data": "c. 1950 a.C.",
+          "titulo": "Sacrifício de Isaque",
+          "icone": "tent",
+          "resumo": "Abraão é provado ao oferecer Isaque, e Deus provê um cordeiro em seu lugar.",
+          "mundo": [
+            "Médio Império no Egito."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 22"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "isaque-e-jaco",
           "data": "Séc. XX–XIX a.C.",
-          "titulo": "Isaque e Jacó",
+          "titulo": "Jacó, chamado Israel",
           "icone": "tent",
-          "resumo": "A promessa passa a Isaque e a Jacó, chamado Israel, pai das doze tribos.",
+          "resumo": "A promessa passa a Isaque e a Jacó, que recebe o nome de Israel e é pai das doze tribos.",
           "mundo": [
             "Expansão do comércio entre Mesopotâmia e Egito."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 21–35"
+            "biblia-ara:Gênesis 32"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -361,17 +476,92 @@
           "notasRevisao": ""
         },
         {
+          "id": "escravidao-no-egito",
+          "data": "Séc. XVI–XV a.C.",
+          "titulo": "Escravidão no Egito",
+          "icone": "chain",
+          "resumo": "Um novo faraó oprime os israelitas, que se multiplicam apesar da escravidão.",
+          "mundo": [
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 1"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "chamado-de-moises",
+          "data": "c. 1446 a.C.",
+          "titulo": "Chamado de Moisés",
+          "icone": "flame",
+          "resumo": "Deus se revela a Moisés na sarça ardente e o envia para libertar Israel.",
+          "mundo": [
+            "Novo Império egípcio."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 3"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "pragas-e-pascoa",
+          "data": "c. 1446 a.C.",
+          "titulo": "Pragas e Páscoa",
+          "icone": "law",
+          "resumo": "Deus envia as pragas sobre o Egito e institui a Páscoa na noite da libertação.",
+          "mundo": [
+            "Novo Império egípcio."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 12"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "exodo",
           "data": "c. 1446 a.C.",
-          "titulo": "Êxodo",
+          "titulo": "Êxodo e travessia do mar",
           "icone": "wave",
-          "resumo": "Deus liberta Israel da escravidão no Egito por meio de Moisés e o conduz pelo mar. A data é debatida (outra hipótese: c. 1270 a.C.).",
+          "resumo": "Deus liberta Israel e o conduz pelo mar. A data é debatida (outra hipótese: c. 1270 a.C.).",
           "mundo": [
             "Novo Império egípcio (c. 1550–1070 a.C.).",
             "Ramsés II reina de 1279 a 1213 a.C. (na data tardia)."
           ],
           "referencias": [
-            "biblia-ara:Êxodo 12–14"
+            "biblia-ara:Êxodo 14"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -389,8 +579,8 @@
       ]
     },
     {
-      "id": "periodo-3",
-      "numero": 3,
+      "id": "periodo-2",
+      "numero": 2,
       "curto": "Êxodo ao Exílio",
       "titulo": "Da libertação no Egito até o Exílio Babilônico",
       "eventos": [
@@ -420,8 +610,58 @@
           "notasRevisao": ""
         },
         {
+          "id": "tabernaculo",
+          "data": "c. 1445 a.C.",
+          "titulo": "Tabernáculo",
+          "icone": "temple",
+          "resumo": "O tabernáculo é erguido e a glória do Senhor enche a tenda.",
+          "mundo": [
+            "Novo Império egípcio."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 40"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "quarenta-anos-no-deserto",
+          "data": "c. 1445–1406 a.C.",
+          "titulo": "Quarenta anos no deserto",
+          "icone": "tent",
+          "resumo": "Por causa da incredulidade, Israel peregrina quarenta anos no deserto.",
+          "mundo": [
+            "Novo Império egípcio."
+          ],
+          "referencias": [
+            "biblia-ara:Números 14"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "conquista-de-canaa",
-          "data": "c. 1400 a.C.",
+          "data": "c. 1406 a.C.",
           "titulo": "Conquista de Canaã",
           "icone": "sword",
           "resumo": "Sob Josué, Israel entra na terra prometida e a reparte entre as tribos.",
@@ -430,6 +670,81 @@
           ],
           "referencias": [
             "biblia-ara:Josué 1–24"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "juizes",
+          "data": "c. 1380–1050 a.C.",
+          "titulo": "Período dos juízes",
+          "icone": "scroll",
+          "resumo": "Israel alterna entre infidelidade e livramento por meio de juízes levantados por Deus.",
+          "mundo": [
+            "Colapso da Idade do Bronze no Mediterrâneo (c. 1200–1150 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Juízes 2"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "samuel",
+          "data": "c. 1100 a.C.",
+          "titulo": "Samuel, profeta e juiz",
+          "icone": "book",
+          "resumo": "Deus chama o menino Samuel, último juiz e profeta que unge os primeiros reis.",
+          "mundo": [
+            "Chegada dos filisteus à costa de Canaã."
+          ],
+          "referencias": [
+            "biblia-ara:1 Samuel 3"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "saul",
+          "data": "c. 1050 a.C.",
+          "titulo": "Saul, primeiro rei",
+          "icone": "crown",
+          "resumo": "Israel pede um rei, e Saul é ungido como o primeiro.",
+          "mundo": [
+            "Fenícios difundem o alfabeto pelo Mediterrâneo."
+          ],
+          "referencias": [
+            "biblia-ara:1 Samuel 10"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -520,17 +835,92 @@
           "notasRevisao": ""
         },
         {
+          "id": "elias-no-carmelo",
+          "data": "c. 860 a.C.",
+          "titulo": "Elias no Carmelo",
+          "icone": "flame",
+          "resumo": "O profeta Elias enfrenta os profetas de Baal, e o Senhor responde com fogo.",
+          "mundo": [
+            "Expansão do Império Assírio."
+          ],
+          "referencias": [
+            "biblia-ara:1 Reis 18"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "chamado-de-isaias",
+          "data": "c. 740 a.C.",
+          "titulo": "Chamado de Isaías",
+          "icone": "book",
+          "resumo": "Isaías vê a glória do Senhor no templo e é enviado como profeta a Judá.",
+          "mundo": [
+            "Fundação tradicional de Roma (753 a.C.).",
+            "Primeiros Jogos Olímpicos (776 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Isaías 6"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "queda-de-samaria",
           "data": "722 a.C.",
           "titulo": "Queda de Samaria",
           "icone": "chain",
           "resumo": "A Assíria conquista o reino do norte e deporta sua população.",
           "mundo": [
-            "Fundação tradicional de Roma (753 a.C.).",
-            "Primeiros Jogos Olímpicos (776 a.C.)."
+            "Sargão II reina na Assíria."
           ],
           "referencias": [
             "biblia-ara:2 Reis 17"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "reforma-de-josias",
+          "data": "622 a.C.",
+          "titulo": "Reforma de Josias",
+          "icone": "scroll",
+          "resumo": "O livro da Lei é achado no templo, e o rei Josias renova a aliança e purifica o culto.",
+          "mundo": [
+            "Queda de Nínive e do Império Assírio (612 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:2 Reis 22–23"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -550,13 +940,14 @@
           "data": "586 a.C.",
           "titulo": "Exílio babilônico",
           "icone": "chain",
-          "resumo": "Nabucodonosor destrói Jerusalém e o templo, e leva o povo de Judá para a Babilônia.",
+          "resumo": "Nabucodonosor destrói Jerusalém e o templo, e leva o povo de Judá para a Babilônia, como Jeremias havia anunciado.",
           "mundo": [
             "Nabucodonosor II governa a Babilônia (605–562 a.C.).",
             "Início da filosofia grega com Tales de Mileto."
           ],
           "referencias": [
-            "biblia-ara:2 Reis 25"
+            "biblia-ara:2 Reis 25",
+            "biblia-ara:Jeremias 25"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -574,11 +965,86 @@
       ]
     },
     {
-      "id": "periodo-4",
-      "numero": 4,
+      "id": "periodo-3",
+      "numero": 3,
       "curto": "Exílio a Jesus",
       "titulo": "Do Exílio Babilônico até o nascimento de Jesus",
       "eventos": [
+        {
+          "id": "daniel-na-babilonia",
+          "data": "605 a.C.",
+          "titulo": "Daniel na Babilônia",
+          "icone": "crown",
+          "resumo": "Daniel e seus amigos são levados para a corte da Babilônia e permanecem fiéis a Deus.",
+          "mundo": [
+            "Batalha de Carquemis: a Babilônia vence o Egito (605 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Daniel 1"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "ezequiel",
+          "data": "593 a.C.",
+          "titulo": "Visão de Ezequiel",
+          "icone": "sun",
+          "resumo": "No exílio, o sacerdote Ezequiel recebe visões da glória de Deus e é chamado profeta.",
+          "mundo": [
+            "Reinado de Nabucodonosor II."
+          ],
+          "referencias": [
+            "biblia-ara:Ezequiel 1"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "queda-da-babilonia",
+          "data": "539 a.C.",
+          "titulo": "Queda da Babilônia",
+          "icone": "split",
+          "resumo": "A Babilônia cai diante dos medos e persas na noite do banquete de Belsazar.",
+          "mundo": [
+            "Ciro, o Grande, funda o Império Persa."
+          ],
+          "referencias": [
+            "biblia-ara:Daniel 5"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
         {
           "id": "decreto-de-ciro",
           "data": "538 a.C.",
@@ -630,6 +1096,31 @@
           "notasRevisao": ""
         },
         {
+          "id": "ester",
+          "data": "c. 480 a.C.",
+          "titulo": "Ester na Pérsia",
+          "icone": "crown",
+          "resumo": "A rainha Ester intercede junto ao rei Xerxes e livra os judeus da destruição.",
+          "mundo": [
+            "Guerras Médicas: Batalha de Salamina (480 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Ester 4"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "esdras-e-neemias",
           "data": "c. 445 a.C.",
           "titulo": "Esdras e Neemias",
@@ -641,6 +1132,31 @@
           ],
           "referencias": [
             "biblia-ara:Neemias 1–8"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "malaquias",
+          "data": "c. 430 a.C.",
+          "titulo": "Malaquias",
+          "icone": "book",
+          "resumo": "Malaquias é o último profeta do Antigo Testamento; seguem-se cerca de quatro séculos sem novos livros proféticos.",
+          "mundo": [
+            "Guerra do Peloponeso (431–404 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Malaquias 3"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -750,8 +1266,8 @@
       ]
     },
     {
-      "id": "periodo-5",
-      "numero": 5,
+      "id": "periodo-4",
+      "numero": 4,
       "curto": "Jesus a Constantino",
       "titulo": "Do nascimento de Jesus até a ascensão da Igreja Romana (312)",
       "eventos": [
@@ -933,8 +1449,8 @@
       ]
     },
     {
-      "id": "periodo-6",
-      "numero": 6,
+      "id": "periodo-5",
+      "numero": 5,
       "curto": "Igreja Romana à Reforma",
       "titulo": "Da ascensão da Igreja Romana (Constantino a Gregório Magno, 312–590) até a Reforma",
       "eventos": [
@@ -1268,8 +1784,8 @@
       ]
     },
     {
-      "id": "periodo-7",
-      "numero": 7,
+      "id": "periodo-6",
+      "numero": 6,
       "curto": "Reforma aos dias atuais",
       "titulo": "Da Reforma Protestante até os dias atuais",
       "eventos": [
@@ -1411,11 +1927,39 @@
           "data": "1536",
           "titulo": "Institutas de Calvino",
           "icone": "book",
-          "resumo": "Calvino publica a Instituição da Religião Cristã.",
+          "resumo": "Calvino publica a primeira edição da Instituição da Religião Cristã e é chamado a Genebra.",
           "mundo": [
             "Início das capitanias hereditárias no Brasil (1534)."
           ],
-          "referencias": [],
+          "referencias": [
+            "ipjg-historia",
+            "ipjg-origens"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "calvino-em-genebra",
+          "data": "1541",
+          "titulo": "Calvino organiza a igreja em Genebra",
+          "icone": "church",
+          "resumo": "De volta a Genebra após o período em Estrasburgo, Calvino organiza a igreja da cidade.",
+          "mundo": [
+            "Francisco de Orellana navega o rio Amazonas (1541–1542)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
           "referenciasMundo": [
             "thomas-giulliano"
           ],
@@ -1460,13 +2004,65 @@
           "data": "1557",
           "titulo": "Calvinistas na Guanabara",
           "icone": "ship",
-          "resumo": "Uma missão calvinista enviada de Genebra chega à baía de Guanabara, na França Antártica.",
+          "resumo": "Uma missão calvinista enviada de Genebra chega à baía de Guanabara, na França Antártica, e realiza o primeiro culto reformado no Brasil.",
           "mundo": [
             "Fundação da França Antártica no Rio de Janeiro (1555)."
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-100"
+            "wp-100",
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "confissao-da-guanabara",
+          "data": "1558",
+          "titulo": "Confissão de Fé da Guanabara",
+          "icone": "scroll",
+          "resumo": "Os calvinistas presos na Guanabara escrevem uma confissão de fé, a primeira confissão reformada das Américas.",
+          "mundo": [
+            "Isabel I torna-se rainha da Inglaterra (1558)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "academia-de-genebra",
+          "data": "1559",
+          "titulo": "Academia de Genebra",
+          "icone": "book",
+          "resumo": "Calvino funda a Academia de Genebra; no mesmo ano, John Knox volta à Escócia.",
+          "mundo": [
+            "Paz de Cateau-Cambrésis entre França e Espanha (1559)."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "ipjg-origens"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -1486,13 +2082,16 @@
           "data": "1560",
           "titulo": "Reforma na Escócia",
           "icone": "church",
-          "resumo": "O Parlamento escocês adota a Reforma, base da Igreja presbiteriana da Escócia.",
+          "resumo": "O Parlamento escocês adota a Reforma; em dezembro reúne-se a primeira assembleia da Igreja da Escócia, que publica o Primeiro Livro de Disciplina sob John Knox.",
           "mundo": [
             "Mem de Sá ataca a França Antártica (1560)."
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-88"
+            "wp-88",
+            "ipjg-origens",
+            "gerber-twopathways",
+            "wikipedia-presbiterianismo"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -1520,7 +2119,61 @@
             "wikipedia-reforma",
             "wp-121",
             "wp-123",
-            "wp-124"
+            "wp-124",
+            "ipjg-historia",
+            "ipjg-origens"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "edito-de-nantes",
+          "data": "1598",
+          "titulo": "Édito de Nantes",
+          "icone": "scroll",
+          "resumo": "O rei Henrique IV concede liberdade religiosa aos reformados franceses.",
+          "mundo": [
+            "Morte de Filipe II da Espanha (1598)."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "ipjg-origens"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sinodo-de-dort",
+          "data": "1618–1619",
+          "titulo": "Sínodo de Dort",
+          "icone": "council",
+          "resumo": "O sínodo reformado reunido na Holanda responde ao arminianismo e define os Cânones de Dort.",
+          "mundo": [
+            "Início da Guerra dos Trinta Anos (1618)."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "ipjg-origens"
           ],
           "referenciasMundo": [
             "thomas-giulliano"
@@ -1537,7 +2190,7 @@
         },
         {
           "id": "holandeses-em-pernambuco",
-          "data": "1630",
+          "data": "1630–1654",
           "titulo": "Holandeses em Pernambuco",
           "icone": "church",
           "resumo": "Com o domínio holandês em Pernambuco, igrejas reformadas se organizam no Brasil.",
@@ -1546,7 +2199,8 @@
           ],
           "referencias": [
             "wikipedia-reforma",
-            "wp-101"
+            "wp-101",
+            "ipjg-historia"
           ],
           "referenciasMundo": [
             "thomas-giulliano",
@@ -1564,15 +2218,21 @@
         },
         {
           "id": "confissao-de-westminster",
-          "data": "1646",
-          "titulo": "Confissão de Westminster",
+          "data": "1643–1649",
+          "titulo": "Assembleia de Westminster",
           "icone": "scroll",
-          "resumo": "A Assembleia de Westminster conclui a confissão de fé adotada pelas igrejas presbiterianas.",
+          "resumo": "A Assembleia de Westminster, reunida em Londres, produz a Confissão de Fé e os Catecismos que a IPB adota como padrões doutrinários.",
           "mundo": [
             "Guerra Civil Inglesa (1642–1651).",
             "Paz de Vestfália (1648)."
           ],
-          "referencias": [],
+          "referencias": [
+            "matos-historia-ipb",
+            "ipjg-historia",
+            "ipjg-origens",
+            "wikipedia-presbiterianismo",
+            "wpp-6"
+          ],
           "referenciasMundo": [
             "thomas-giulliano",
             "wp-109",
@@ -1589,15 +2249,126 @@
           "notasRevisao": ""
         },
         {
+          "id": "presbiterio-de-filadelfia",
+          "data": "1706",
+          "titulo": "Presbitério de Filadélfia",
+          "icone": "council",
+          "resumo": "Sob a liderança de Francis Makemie, organiza-se o primeiro presbitério dos Estados Unidos.",
+          "mundo": [
+            "Atos de União entre Inglaterra e Escócia (1707)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "ipjg-origens",
+            "gerber-twopathways"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "ato-de-adocao",
+          "data": "1729",
+          "titulo": "Ato de Adoção",
+          "icone": "scroll",
+          "resumo": "O Sínodo de Filadélfia adota a Confissão de Fé e os Catecismos de Westminster como padrões doutrinários.",
+          "mundo": [
+            "Descoberta oficial de diamantes em Minas Gerais (c. 1729)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "ipjg-origens"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "assembleia-geral-eua",
+          "data": "1789",
+          "titulo": "Primeira Assembleia Geral nos EUA",
+          "icone": "council",
+          "resumo": "Em 21 de maio de 1789 reúne-se a primeira Assembleia Geral da Igreja Presbiteriana dos EUA.",
+          "mundo": [
+            "Revolução Francesa (1789).",
+            "Inconfidência Mineira (1789)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "ipjg-origens",
+            "gerber-twopathways"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "junta-de-missoes",
+          "data": "1837",
+          "titulo": "Junta de Missões Estrangeiras",
+          "icone": "ship",
+          "resumo": "Cria-se a Junta de Missões Estrangeiras da igreja presbiteriana americana, que enviará Simonton ao Brasil.",
+          "mundo": [
+            "Início do reinado da rainha Vitória (1837)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "ipjg-origens"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "simonton-no-brasil",
           "data": "1859",
           "titulo": "Simonton no Brasil",
           "icone": "ship",
-          "resumo": "O missionário Ashbel Green Simonton chega ao Rio de Janeiro.",
+          "resumo": "Enviado pela Junta de Missões Estrangeiras da Igreja Presbiteriana dos EUA, Ashbel Green Simonton chega ao Rio de Janeiro em 12 de agosto de 1859 e inicia o trabalho que dá origem à IPB.",
           "mundo": [
             "Darwin publica A Origem das Espécies (1859)."
           ],
-          "referencias": [],
+          "referencias": [
+            "matos-historia-ipb",
+            "ipjg-historia",
+            "cpaj-norte-americano"
+          ],
           "referenciasMundo": [
             "thomas-giulliano"
           ],
@@ -1614,13 +2385,41 @@
         {
           "id": "primeira-igreja",
           "data": "1862",
-          "titulo": "Primeira igreja",
+          "titulo": "Primeira igreja presbiteriana",
           "icone": "church",
           "resumo": "É organizada a Igreja Presbiteriana do Rio de Janeiro, a primeira do país.",
           "mundo": [
             "Guerra Civil Americana (1861–1865)."
           ],
-          "referencias": [],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "lane-e-morton",
+          "data": "1869",
+          "titulo": "Lane e Morton no Brasil",
+          "icone": "ship",
+          "resumo": "Os missionários Edward Lane e George Morton, da Igreja Presbiteriana do Sul dos EUA, chegam ao Brasil.",
+          "mundo": [
+            "Abertura do Canal de Suez (1869)."
+          ],
+          "referencias": [
+            "ipjg-origens",
+            "cpaj-norte-americano"
+          ],
           "referenciasMundo": [
             "thomas-giulliano"
           ],
@@ -1643,7 +2442,137 @@
           "mundo": [
             "Abolição da escravatura no Brasil (1888)."
           ],
-          "referencias": [],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "igreja-independente",
+          "data": "1903",
+          "titulo": "Igreja Presbiteriana Independente",
+          "icone": "split",
+          "resumo": "Um grupo deixa a IPB e organiza a Igreja Presbiteriana Independente do Brasil, em São Paulo.",
+          "mundo": [
+            "Primeiro voo dos irmãos Wright (1903)."
+          ],
+          "referencias": [
+            "matos-historia-ipb",
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "assembleia-geral-ipb",
+          "data": "1910",
+          "titulo": "Assembleia Geral da IPB",
+          "icone": "council",
+          "resumo": "É instalada a Assembleia Geral da Igreja Presbiteriana do Brasil.",
+          "mundo": [
+            "Revolta da Chibata no Rio de Janeiro (1910)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "machen-e-westminster",
+          "data": "1929–1936",
+          "titulo": "Machen e o Seminário Westminster",
+          "icone": "book",
+          "resumo": "Contra o liberalismo teológico, J. Gresham Machen deixa Princeton, funda o Seminário Westminster e, em 1936, a Igreja Presbiteriana Ortodoxa.",
+          "mundo": [
+            "Quebra da Bolsa de Nova York (1929)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "gerber-twopathways"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "alianca-presbiteriana-sp",
+          "data": "1959",
+          "titulo": "Aliança Presbiteriana Mundial em São Paulo",
+          "icone": "council",
+          "resumo": "São Paulo recebe a 18ª Assembleia da Aliança Presbiteriana Mundial.",
+          "mundo": [
+            "Revolução Cubana (1959)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [
+            "thomas-giulliano"
+          ],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "pca",
+          "data": "1973",
+          "titulo": "Igreja Presbiteriana na América",
+          "icone": "church",
+          "resumo": "Conservadores da Igreja do Sul dos EUA formam a Igreja Presbiteriana na América (PCA).",
+          "mundo": [
+            "Crise do petróleo (1973)."
+          ],
+          "referencias": [
+            "cpaj-norte-americano",
+            "gerber-twopathways"
+          ],
           "referenciasMundo": [
             "thomas-giulliano"
           ],
