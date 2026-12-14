@@ -198,8 +198,8 @@
     window.addEventListener('resize', ajustarRodape);
     try {
       const [d, i] = await Promise.all([
-        fetch('dados/eventos.json').then((r) => r.json()),
-        fetch('dados/icones.json').then((r) => r.json())
+        fetch('dados/eventos.json', { cache: 'no-cache' }).then((r) => r.json()),
+        fetch('dados/icones.json', { cache: 'no-cache' }).then((r) => r.json())
       ]);
       dados = d;
       icones = i;
