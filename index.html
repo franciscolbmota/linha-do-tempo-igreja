@@ -8,38 +8,49 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
+<a class="pular" href="#diagrama">Pular para o diagrama</a>
 <header class="topo">
   <div class="wrap topo-in">
     <div class="titulo">
       <h1>Linha do tempo da <i>história da igreja</i></h1>
       <p>Da criação aos dias atuais, em seis períodos. Clique em um evento para ler o resumo, ver o que acontecia no mundo na mesma época e consultar as referências.</p>
     </div>
-    <ul class="legenda" aria-label="Legenda">
-      <li><span class="amostra ipb"></span>Com fonte de referência</li>
-      <li><span class="amostra lacuna"></span>Fonte ainda não localizada</li>
-      <li><span class="amostra asc"></span>Ascensão da Igreja Romana</li>
-      <li><span class="ponto"></span>Não revisado</li>
-    </ul>
+    <ul class="legenda" id="legenda" aria-label="Legenda"></ul>
   </div>
 </header>
 
+<nav class="periodos" aria-label="Ir para o período">
+  <div class="wrap periodos-in">
+    <ul id="nav-periodos"></ul>
+    <div class="periodos-acoes">
+      <a href="#revisao" id="ir-revisao">Lista de revisão</a>
+      <button type="button" id="imprimir">Imprimir ou salvar PDF</button>
+    </div>
+  </div>
+</nav>
+
 <main class="wrap principal">
-  <section class="diagrama" aria-label="Diagrama dos períodos" id="diagrama">
+  <div class="linha">
+  <section class="diagrama" aria-label="Diagrama dos períodos" id="diagrama" tabindex="-1">
     <p class="carregando">Carregando a linha do tempo…</p>
   </section>
 
-  <aside class="painel" id="painel" aria-live="polite" tabindex="-1">
+  <aside class="painel" id="painel" aria-label="Detalhes do evento" aria-live="polite" tabindex="-1">
     <p class="vazio">Escolha um evento no diagrama.</p>
   </aside>
+  </div>
 
-  <section class="revisao" aria-labelledby="revisao-titulo">
-    <div class="revisao-topo">
-      <h2 id="revisao-titulo">Lista de <i>revisão</i></h2>
-      <p id="revisao-total"></p>
-    </div>
+  <details class="revisao" id="revisao">
+    <summary>
+      <span class="revisao-topo">
+        <span class="revisao-h2" role="heading" aria-level="2">Lista de <i>revisão</i></span>
+        <span id="revisao-total"></span>
+        <span class="abrir-fechar" aria-hidden="true"></span>
+      </span>
+    </summary>
     <p class="nota">Cada evento tem cinco itens: data, resumo, ícone, eventos do mundo e referências. Todo item começa como "Não revisado" e só muda depois de estudado e confirmado.</p>
     <div class="tabela">
       <table>
@@ -47,13 +58,15 @@
         <tbody id="revisao-linhas"></tbody>
       </table>
     </div>
-  </section>
+  </details>
 </main>
+
+<section class="impressao" id="impressao" aria-hidden="true"></section>
 
 <footer class="rodape">
   <p class="wrap">Não sou dono da verdade. Qualquer pedido de correção pode ser enviado para <a href="mailto:francisco.lbmota@gmail.com">francisco.lbmota@gmail.com</a> e será considerado e revisado de acordo com minhas possibilidades de atuação.</p>
 </footer>
 
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>
