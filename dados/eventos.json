@@ -1,5 +1,5 @@
 {
-  "versao": 4,
+  "versao": 5,
   "atualizado": "2026-12-14",
   "fontes": {
     "ipb-linha-do-tempo": {
@@ -77,6 +77,58 @@
     "wikipedia-presbiterianismo": {
       "texto": "PRESBITERIANISMO. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 5 dez. 2026. Disponível em: https://pt.wikipedia.org/wiki/Presbiterianismo. Acesso em: 14 dez. 2026.",
       "url": "https://pt.wikipedia.org/wiki/Presbiterianismo"
+    },
+    "wikipedia-alexandre": {
+      "texto": "ALEXANDRE, O GRANDE. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 16 ago. 2026. Disponível em: https://pt.wikipedia.org/wiki/Alexandre,_o_Grande. Acesso em: 15 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande"
+    },
+    "wpa-72": {
+      "texto": "ARRIANO. Anábase de Alexandre, II.16–24. Edição de 1976. (Citado na Wikipédia, Alexandre, o Grande, nota 72.)",
+      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande#cite_note-72"
+    },
+    "wpa-75": {
+      "texto": "FLÁVIO JOSEFO. Antiguidades Judaicas, XI, 8, 5 (§ 337). (Citado na Wikipédia, Alexandre, o Grande, nota 75.)",
+      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande#cite_note-75"
+    },
+    "wikipedia-septuaginta": {
+      "texto": "SEPTUAGINTA. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 9 nov. 2026. Disponível em: https://pt.wikipedia.org/wiki/Septuaginta. Acesso em: 15 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
+    },
+    "wps-8": {
+      "texto": "GREENSPOON, Leonard J. Septuagint. Oxford Bibliographies in Biblical Studies, 13 set. 2010. DOI: 10.1093/obo/9780195393361-0097. (Citado na Wikipédia, Septuaginta.)",
+      "url": "https://doi.org/10.1093/obo/9780195393361-0097"
+    },
+    "wps-4": {
+      "texto": "PETRUZZELLO, Melissa. Septuagint. Encyclopædia Britannica. Chicago, 3 nov. 2022. (Citado na Wikipédia, Septuaginta.)",
+      "url": "https://www.britannica.com/topic/Septuagint"
+    },
+    "wps-10": {
+      "texto": "TOV, Emanuel. The Septuagint. In: MULDER, Martin Jan; SYSLING, Harry (org.). Mikra: text, translation, reading, and interpretation of the Hebrew Bible in ancient Judaism and early Christianity. 1988. (Citado na Wikipédia, Septuaginta.)",
+      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
+    },
+    "wikipedia-hasmoniana": {
+      "texto": "REVOLTA HASMONIANA. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 11 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Revolta_Hasmoniana. Acesso em: 15 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Revolta_Hasmoniana"
+    },
+    "wikipedia-cerco-63": {
+      "texto": "CERCO DE JERUSALÉM (63 A.C.). In: WIKIPÉDIA: a enciclopédia livre. Última edição em 7 set. 2025. Disponível em: https://pt.wikipedia.org/wiki/Cerco_de_Jerusalém_(63_a.C.). Acesso em: 15 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+    },
+    "wpc-1": {
+      "texto": "SARTRE, Maurice. The Middle East under Rome. 2005. p. 40–42. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 1.)",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+    },
+    "wpc-2": {
+      "texto": "MALAMAT, Abraham; BEN-SASSON, Haim Hillel. A History of the Jewish People. 1976. p. 222–224. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 2.)",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+    },
+    "wpc-5": {
+      "texto": "ROCCA, Samuel. The Forts of Judaea 168 BC–AD 73. 2008. p. 44–46. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 5.)",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+    },
+    "ipb-sobre": {
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Dados de 2022. Disponível em: https://www.ipb.org.br/sobre-a-ipb.php. Acesso em: 15 dez. 2026.",
+      "url": "https://www.ipb.org.br/sobre-a-ipb.php"
     }
   },
   "periodos": [
@@ -1041,11 +1093,16 @@
           "data": "332 a.C.",
           "titulo": "Alexandre, o Grande",
           "icone": "crown",
-          "resumo": "Alexandre conquista a região e espalha a língua e a cultura gregas.",
+          "resumo": "Alexandre cerca e toma Tiro em 332 a.C. e avança pela costa do Levante até o Egito; segundo Flávio Josefo, passa por Jerusalém. Daniel 8 descreve o rei da Grécia como um bode com um grande chifre.",
           "mundo": [
             "Aristóteles em Atenas."
           ],
-          "referencias": [],
+          "referencias": [
+            "wikipedia-alexandre",
+            "wpa-72",
+            "wpa-75",
+            "biblia-ara:Daniel 8"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -1062,11 +1119,16 @@
           "data": "Séc. III a.C.",
           "titulo": "Septuaginta",
           "icone": "book",
-          "resumo": "O Antigo Testamento é traduzido para o grego em Alexandria.",
+          "resumo": "Judeus de Alexandria traduzem a Torá do hebraico para o grego em meados ou no fim do século III a.C.; os demais livros do Antigo Testamento seguem no século II a.C.",
           "mundo": [
             "Biblioteca de Alexandria em seu auge."
           ],
-          "referencias": [],
+          "referencias": [
+            "wikipedia-septuaginta",
+            "wps-8",
+            "wps-4",
+            "wps-10"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -1080,14 +1142,18 @@
         },
         {
           "id": "revolta-dos-macabeus",
-          "data": "167 a.C.",
+          "data": "167–160 a.C.",
           "titulo": "Revolta dos Macabeus",
           "icone": "sword",
-          "resumo": "Os judeus se levantam contra Antíoco IV e reconsagram o templo.",
+          "resumo": "Contra a repressão de Antíoco IV à fé judaica, os Macabeus se revoltam; em 164 a.C. tomam Jerusalém e purificam o templo, origem da Festa da Dedicação citada em João 10.22.",
           "mundo": [
             "Roma derrota Cartago (146 a.C.)."
           ],
-          "referencias": [],
+          "referencias": [
+            "wikipedia-hasmoniana",
+            "biblia-ara:Daniel 11",
+            "biblia-ara:João 10"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -1104,11 +1170,16 @@
           "data": "63 a.C.",
           "titulo": "Roma toma Jerusalém",
           "icone": "sword",
-          "resumo": "O general Pompeu conquista Jerusalém e a Judeia passa ao domínio romano.",
+          "resumo": "O general Pompeu toma Jerusalém depois de cerca de três meses de cerco; a Judeia perde a independência e passa a pagar tributo a Roma.",
           "mundo": [
             "Júlio César em ascensão em Roma."
           ],
-          "referencias": [],
+          "referencias": [
+            "wikipedia-cerco-63",
+            "wpc-1",
+            "wpc-2",
+            "wpc-5"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -2339,14 +2410,14 @@
         },
         {
           "id": "dias-atuais",
-          "data": "Hoje",
-          "titulo": "Dias atuais",
-          "icone": "globe",
-          "resumo": "Eventos recentes a definir.",
-          "mundo": [
-            "A definir."
+          "data": "2022",
+          "titulo": "IPB hoje",
+          "icone": "church",
+          "resumo": "Segundo a própria IPB, em 2022 a igreja tinha cerca de 703 mil membros e 4.915 pastores, em 6.360 igrejas, congregações e pontos de pregação.",
+          "mundo": [],
+          "referencias": [
+            "ipb-sobre"
           ],
-          "referencias": [],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
