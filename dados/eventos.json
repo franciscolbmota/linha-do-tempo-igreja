@@ -1,6 +1,6 @@
 {
-  "versao": 5,
-  "atualizado": "2026-12-14",
+  "versao": 6,
+  "atualizado": "2026-12-19",
   "tipos": {
     "biblia": {
       "nome": "Bíblia",
@@ -151,6 +151,134 @@
     "ipb-sobre": {
       "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Dados de 2022. Disponível em: https://www.ipb.org.br/sobre-a-ipb.php. Acesso em: 15 dez. 2026.",
       "url": "https://www.ipb.org.br/sobre-a-ipb.php"
+    },
+    "wiki-agostinho": {
+      "texto": "AGOSTINHO DE HIPONA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Agostinho_de_Hipona. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Agostinho_de_Hipona"
+    },
+    "wiki-avinhao": {
+      "texto": "PAPADO DE AVINHÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papado_de_Avinhão. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Papado_de_Avinh%C3%A3o"
+    },
+    "wiki-wycliffe": {
+      "texto": "JOHN WYCLIFFE. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/John_Wycliffe. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/John_Wycliffe"
+    },
+    "wiki-constanca": {
+      "texto": "CONCÍLIO DE CONSTANÇA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Concílio_de_Constança. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_de_Constan%C3%A7a"
+    },
+    "wiki-conceicao": {
+      "texto": "JOSÉ MANUEL DA CONCEIÇÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/José_Manuel_da_Conceição. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Manuel_da_Concei%C3%A7%C3%A3o"
+    },
+    "wiki-abraao": {
+      "texto": "ABRAÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Abraão. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Abra%C3%A3o"
+    },
+    "wiki-moises": {
+      "texto": "MOISÉS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Moisés. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Mois%C3%A9s"
+    },
+    "wiki-davi": {
+      "texto": "DAVID. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/David. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/David"
+    },
+    "wiki-paulo": {
+      "texto": "PAULO DE TARSO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Paulo_de_Tarso. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Paulo_de_Tarso"
+    },
+    "wiki-constantino": {
+      "texto": "CONSTANTINO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Constantino. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Constantino"
+    },
+    "wiki-gregorio": {
+      "texto": "PAPA GREGÓRIO I. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papa_Gregório_I. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Papa_Greg%C3%B3rio_I"
+    },
+    "wiki-hus": {
+      "texto": "JAN HUS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Jan_Hus. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Jan_Hus"
+    },
+    "wiki-lutero": {
+      "texto": "MARTINHO LUTERO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Martinho_Lutero. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Martinho_Lutero"
+    },
+    "wiki-calvino": {
+      "texto": "JOÃO CALVINO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/João_Calvino. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Calvino"
+    },
+    "wiki-knox": {
+      "texto": "JOHN KNOX. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/John_Knox. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/John_Knox"
+    },
+    "wiki-simonton": {
+      "texto": "ASHBEL GREEN SIMONTON. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Ashbel_Green_Simonton. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Ashbel_Green_Simonton"
+    },
+    "wiki-presbiterio": {
+      "texto": "PRESBITÉRIO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Presbitério. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Presbit%C3%A9rio"
+    },
+    "wiki-sinodo": {
+      "texto": "SÍNODO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Sínodo. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%ADnodo"
+    },
+    "wiki-concilio": {
+      "texto": "CONCÍLIO ECUMÉNICO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Concílio_ecuménico. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_ecum%C3%A9nico"
+    },
+    "wiki-confissao": {
+      "texto": "CONFISSÃO DE FÉ. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Confissão_de_fé. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Confiss%C3%A3o_de_f%C3%A9"
+    },
+    "wiki-catecismo": {
+      "texto": "CATECISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Catecismo. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Catecismo"
+    },
+    "wiki-contrarreforma": {
+      "texto": "CONTRARREFORMA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Contrarreforma. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Contrarreforma"
+    },
+    "wiki-indulgencia": {
+      "texto": "INDULGÊNCIA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Indulgência. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Indulg%C3%AAncia"
+    },
+    "wiki-cisma": {
+      "texto": "CISMA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cisma. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Cisma"
+    },
+    "wiki-papado": {
+      "texto": "PAPADO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papado. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Papado"
+    },
+    "wiki-septuaginta-g": {
+      "texto": "SEPTUAGINTA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Septuaginta. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
+    },
+    "wiki-reformado": {
+      "texto": "CRISTIANISMO REFORMADO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cristianismo_Reformado. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Cristianismo_Reformado"
+    },
+    "wiki-lollardismo": {
+      "texto": "LOLLARDISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Lollardismo. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Lollardismo"
+    },
+    "wiki-huguenotes": {
+      "texto": "HUGUENOTES. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Huguenotes. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Huguenotes"
+    },
+    "wiki-anno-mundi": {
+      "texto": "ANNO MUNDI. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Anno_Mundi. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Anno_Mundi"
+    },
+    "wiki-cinco-solas": {
+      "texto": "CINCO SOLAS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cinco_solas. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Cinco_solas"
+    },
+    "wiki-puritanismo": {
+      "texto": "PURITANISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Puritanismo. Acesso em: 19 dez. 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Puritanismo"
     }
   },
   "periodos": [
@@ -166,6 +294,11 @@
           "titulo": "Criação",
           "icone": "sun",
           "tipo": "biblia",
+          "local": {
+            "nome": "Mesopotâmia (tradição do Éden)",
+            "lat": 33.0,
+            "lon": 44.5
+          },
           "resumo": "Deus cria os céus, a terra e o ser humano à sua imagem.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -191,6 +324,15 @@
           "titulo": "Queda",
           "icone": "tree",
           "tipo": "biblia",
+          "local": {
+            "nome": "Mesopotâmia (tradição do Éden)",
+            "lat": 33.0,
+            "lon": 44.5
+          },
+          "imagem": {
+            "arquivo": "Temptation_Adam_Eva.jpg",
+            "credito": "Jebulon (foto), domínio público (CC0). Domínio público, via Wikimedia Commons."
+          },
           "resumo": "A desobediência de Adão e Eva traz o pecado e a morte à humanidade, com a primeira promessa de redenção.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -216,6 +358,15 @@
           "titulo": "Caim e Abel",
           "icone": "sword",
           "tipo": "biblia",
+          "local": {
+            "nome": "Mesopotâmia (tradição do Éden)",
+            "lat": 33.0,
+            "lon": 44.5
+          },
+          "imagem": {
+            "arquivo": "Cain_leadeth_abel_to_death_tissot.jpg",
+            "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O primeiro homicídio mostra o avanço do pecado na família humana.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -241,6 +392,11 @@
           "titulo": "De Sete a Noé",
           "icone": "scroll",
           "tipo": "biblia",
+          "local": {
+            "nome": "Mesopotâmia (tradição do Éden)",
+            "lat": 33.0,
+            "lon": 44.5
+          },
           "resumo": "A genealogia de Sete preserva a linhagem dos que invocam o nome do Senhor; Enoque anda com Deus e é tomado por ele.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -266,6 +422,15 @@
           "titulo": "Dilúvio",
           "icone": "wave",
           "tipo": "biblia",
+          "local": {
+            "nome": "Montes Ararate",
+            "lat": 39.7,
+            "lon": 44.3
+          },
+          "imagem": {
+            "arquivo": "Le_déluge_-_musée_de_beaux_arts_de_Nantes_20091017.jpg",
+            "credito": "Léon Comerre. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus julga a corrupção da terra e preserva Noé e sua família na arca.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -291,6 +456,15 @@
           "titulo": "Aliança com Noé",
           "icone": "ark",
           "tipo": "biblia",
+          "local": {
+            "nome": "Montes Ararate",
+            "lat": 39.7,
+            "lon": 44.3
+          },
+          "imagem": {
+            "arquivo": "Noahs_Ark.jpg",
+            "credito": "Edward Hicks. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus estabelece aliança com Noé e toda a criação, com o arco-íris como sinal.",
           "mundo": [
             "Sem correspondência datável na história secular."
@@ -316,6 +490,15 @@
           "titulo": "Torre de Babel",
           "icone": "tower",
           "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia, Mesopotâmia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
+          "imagem": {
+            "arquivo": "Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg",
+            "credito": "Pieter Bruegel, o Velho. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "A tentativa humana de se engrandecer termina com a confusão das línguas e a dispersão dos povos.",
           "mundo": [
             "Surgimento das primeiras cidades na Mesopotâmia (aproximação a validar)."
@@ -341,6 +524,11 @@
           "titulo": "Chamado de Abraão",
           "icone": "star",
           "tipo": "biblia",
+          "local": {
+            "nome": "Ur dos caldeus",
+            "lat": 30.96,
+            "lon": 46.1
+          },
           "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Na cronologia judaica o chamado cai em AM 2023 (c. 1738 a.C.); a partir daqui o site usa as datas convencionais.",
           "mundo": [
             "Ur, na Mesopotâmia, em seu auge (c. 2100–2000 a.C.).",
@@ -366,6 +554,11 @@
           "titulo": "Aliança com Abraão",
           "icone": "star",
           "tipo": "biblia",
+          "local": {
+            "nome": "Hebrom, Canaã",
+            "lat": 31.53,
+            "lon": 35.1
+          },
           "resumo": "Deus firma aliança com Abraão, promete-lhe descendência e terra, e Abraão crê no Senhor.",
           "mundo": [
             "Médio Império no Egito."
@@ -390,6 +583,15 @@
           "titulo": "Sodoma e Gomorra",
           "icone": "flame",
           "tipo": "biblia",
+          "local": {
+            "nome": "Planície do mar Morto",
+            "lat": 31.2,
+            "lon": 35.45
+          },
+          "imagem": {
+            "arquivo": "Daniel_van_Heil_(attr)_Brennende_Stadt.jpg",
+            "credito": "Atribuída a Daniel van Heil. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus destrói as cidades da planície por causa de sua maldade e livra Ló.",
           "mundo": [
             "Cidades-estado na Mesopotâmia e em Canaã."
@@ -414,6 +616,11 @@
           "titulo": "Sacrifício de Isaque",
           "icone": "tent",
           "tipo": "biblia",
+          "local": {
+            "nome": "Monte Moriá",
+            "lat": 31.778,
+            "lon": 35.235
+          },
           "resumo": "Abraão é provado ao oferecer Isaque, e Deus provê um cordeiro em seu lugar.",
           "mundo": [
             "Médio Império no Egito."
@@ -438,6 +645,15 @@
           "titulo": "Jacó, chamado Israel",
           "icone": "tent",
           "tipo": "biblia",
+          "local": {
+            "nome": "Canaã",
+            "lat": 31.9,
+            "lon": 35.2
+          },
+          "imagem": {
+            "arquivo": "Jacob_and_Rebekah.jpg",
+            "credito": "Providence Lithograph Company. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "A promessa passa a Isaque e a Jacó, que recebe o nome de Israel e é pai das doze tribos.",
           "mundo": [
             "Expansão do comércio entre Mesopotâmia e Egito."
@@ -462,6 +678,15 @@
           "titulo": "José no Egito",
           "icone": "pyr",
           "tipo": "biblia",
+          "local": {
+            "nome": "Egito (Gósen)",
+            "lat": 30.8,
+            "lon": 31.8
+          },
+          "imagem": {
+            "arquivo": "Peter_von_Cornelius_002.jpg",
+            "credito": "Peter von Cornelius. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Vendido pelos irmãos, José chega a governador do Egito e acolhe a família de Jacó na fome.",
           "mundo": [
             "Código de Hamurabi na Babilônia (c. 1754 a.C.)."
@@ -486,6 +711,11 @@
           "titulo": "Escravidão no Egito",
           "icone": "chain",
           "tipo": "biblia",
+          "local": {
+            "nome": "Egito (Gósen)",
+            "lat": 30.8,
+            "lon": 31.8
+          },
           "resumo": "Um novo faraó oprime os israelitas, que se multiplicam apesar da escravidão.",
           "mundo": [
             "Novo Império egípcio (c. 1550–1070 a.C.)."
@@ -510,6 +740,15 @@
           "titulo": "Chamado de Moisés",
           "icone": "flame",
           "tipo": "biblia",
+          "local": {
+            "nome": "Monte Horebe, Midiã",
+            "lat": 28.54,
+            "lon": 33.97
+          },
+          "imagem": {
+            "arquivo": "Bourdon,_Sébastien_-_Burning_bush.jpg",
+            "credito": "Sébastien Bourdon. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus se revela a Moisés na sarça ardente e o envia para libertar Israel.",
           "mundo": [
             "Novo Império egípcio."
@@ -534,6 +773,15 @@
           "titulo": "Pragas e Páscoa",
           "icone": "law",
           "tipo": "biblia",
+          "local": {
+            "nome": "Egito (Gósen)",
+            "lat": 30.8,
+            "lon": 31.8
+          },
+          "imagem": {
+            "arquivo": "Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+            "credito": "John Martin. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus envia as pragas sobre o Egito e institui a Páscoa na noite da libertação.",
           "mundo": [
             "Novo Império egípcio."
@@ -558,6 +806,15 @@
           "titulo": "Êxodo e travessia do mar",
           "icone": "wave",
           "tipo": "biblia",
+          "local": {
+            "nome": "Mar Vermelho",
+            "lat": 29.5,
+            "lon": 32.8
+          },
+          "imagem": {
+            "arquivo": "The_Crossing_of_The_Red_Sea.jpg",
+            "credito": "Nicolas Poussin. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus liberta Israel e o conduz pelo mar. A data c. 1446 a.C. se apoia nos 480 anos de 1 Reis 6.1; outra hipótese, debatida, é c. 1270 a.C.",
           "mundo": [
             "Novo Império egípcio (c. 1550–1070 a.C.).",
@@ -592,6 +849,15 @@
           "titulo": "Lei no Sinai",
           "icone": "law",
           "tipo": "biblia",
+          "local": {
+            "nome": "Monte Sinai",
+            "lat": 28.54,
+            "lon": 33.97
+          },
+          "imagem": {
+            "arquivo": "Decalogue_parchment_by_Jekuthiel_Sofer_1768.jpg",
+            "credito": "Jekuthiel Sofer. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus entrega a Lei e firma aliança com Israel no monte Sinai.",
           "mundo": [
             "Novo Império egípcio."
@@ -616,6 +882,11 @@
           "titulo": "Tabernáculo",
           "icone": "temple",
           "tipo": "biblia",
+          "local": {
+            "nome": "Monte Sinai",
+            "lat": 28.54,
+            "lon": 33.97
+          },
           "resumo": "O tabernáculo é erguido e a glória do Senhor enche a tenda.",
           "mundo": [
             "Novo Império egípcio."
@@ -640,6 +911,15 @@
           "titulo": "Quarenta anos no deserto",
           "icone": "tent",
           "tipo": "biblia",
+          "local": {
+            "nome": "Deserto do Sinai e Neguebe",
+            "lat": 30.0,
+            "lon": 34.5
+          },
+          "imagem": {
+            "arquivo": "David_Roberts-IsraelitesLeavingEgypt_1828.jpg",
+            "credito": "David Roberts. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Por causa da incredulidade, Israel peregrina quarenta anos no deserto.",
           "mundo": [
             "Novo Império egípcio."
@@ -664,6 +944,15 @@
           "titulo": "Conquista de Canaã",
           "icone": "sword",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jericó",
+            "lat": 31.87,
+            "lon": 35.44
+          },
+          "imagem": {
+            "arquivo": "Prise_de_Jéricho.jpg",
+            "credito": "Jean Fouquet. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Sob Josué, Israel entra na terra prometida e a reparte entre as tribos.",
           "mundo": [
             "Cartas de Amarna, correspondência diplomática egípcia (séc. XIV a.C.)."
@@ -688,6 +977,11 @@
           "titulo": "Período dos juízes",
           "icone": "scroll",
           "tipo": "biblia",
+          "local": {
+            "nome": "Canaã",
+            "lat": 31.9,
+            "lon": 35.2
+          },
           "resumo": "Israel alterna entre infidelidade e livramento por meio de juízes levantados por Deus.",
           "mundo": [
             "Colapso da Idade do Bronze no Mediterrâneo (c. 1200–1150 a.C.)."
@@ -712,6 +1006,15 @@
           "titulo": "Samuel, profeta e juiz",
           "icone": "book",
           "tipo": "biblia",
+          "local": {
+            "nome": "Siló, Israel",
+            "lat": 32.05,
+            "lon": 35.29
+          },
+          "imagem": {
+            "arquivo": "Samuel_reproving_Saul.jpg",
+            "credito": "John Singleton Copley. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Deus chama o menino Samuel, último juiz e profeta que unge os primeiros reis.",
           "mundo": [
             "Chegada dos filisteus à costa de Canaã."
@@ -736,6 +1039,15 @@
           "titulo": "Saul, primeiro rei",
           "icone": "crown",
           "tipo": "biblia",
+          "local": {
+            "nome": "Gibeá, Israel",
+            "lat": 31.82,
+            "lon": 35.23
+          },
+          "imagem": {
+            "arquivo": "Saul_Throws_Spear_at_David_by_George_Tinworth.png",
+            "credito": "George Tinworth. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Israel pede um rei, e Saul é ungido como o primeiro.",
           "mundo": [
             "Fenícios difundem o alfabeto pelo Mediterrâneo."
@@ -760,6 +1072,15 @@
           "titulo": "Reinado de Davi",
           "icone": "crown",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "David_SM_Maggiore.jpg",
+            "credito": "Basílica de Santa Maria Maior, Roma. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Davi unifica as tribos e faz de Jerusalém a capital; Deus promete a ele um trono eterno.",
           "mundo": [
             "Fenícios difundem o alfabeto pelo Mediterrâneo."
@@ -784,6 +1105,15 @@
           "titulo": "Templo de Salomão",
           "icone": "temple",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "Francois_Vatable,_reconstructie_van_de_tempel_van_Salomo_(detail).jpg",
+            "credito": "François Vatable. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Salomão constrói o templo em Jerusalém como lugar de culto a Deus.",
           "mundo": [
             "Dinastia Zhou na China."
@@ -808,6 +1138,11 @@
           "titulo": "Reino dividido",
           "icone": "split",
           "tipo": "biblia",
+          "local": {
+            "nome": "Siquém, Israel",
+            "lat": 32.21,
+            "lon": 35.28
+          },
           "resumo": "Após Salomão, o reino se divide em Israel, ao norte, e Judá, ao sul.",
           "mundo": [
             "O faraó Sheshonq I invade a região (c. 925 a.C.)."
@@ -832,6 +1167,15 @@
           "titulo": "Elias no Carmelo",
           "icone": "flame",
           "tipo": "biblia",
+          "local": {
+            "nome": "Monte Carmelo",
+            "lat": 32.73,
+            "lon": 35.05
+          },
+          "imagem": {
+            "arquivo": "Dieric_Bouts_-_Prophet_Elijah_in_the_Desert_-_WGA03015.jpg",
+            "credito": "Dirck Bouts. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O profeta Elias enfrenta os profetas de Baal, e o Senhor responde com fogo.",
           "mundo": [
             "Expansão do Império Assírio."
@@ -856,6 +1200,11 @@
           "titulo": "Chamado de Isaías",
           "icone": "book",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
           "resumo": "Isaías vê a glória do Senhor no templo e é enviado como profeta a Judá.",
           "mundo": [
             "Fundação tradicional de Roma (753 a.C.).",
@@ -881,6 +1230,11 @@
           "titulo": "Queda de Samaria",
           "icone": "chain",
           "tipo": "biblia",
+          "local": {
+            "nome": "Samaria",
+            "lat": 32.28,
+            "lon": 35.2
+          },
           "resumo": "A Assíria conquista o reino do norte e deporta sua população.",
           "mundo": [
             "Sargão II reina na Assíria."
@@ -905,6 +1259,15 @@
           "titulo": "Reforma de Josias",
           "icone": "scroll",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "Josias_rex.png",
+            "credito": "Guillaume Rouillé. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O livro da Lei é achado no templo, e o rei Josias renova a aliança e purifica o culto.",
           "mundo": [
             "Queda de Nínive e do Império Assírio (612 a.C.)."
@@ -929,6 +1292,11 @@
           "titulo": "Exílio babilônico",
           "icone": "chain",
           "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
           "resumo": "Nabucodonosor destrói Jerusalém e o templo, e leva o povo de Judá para a Babilônia, como Jeremias havia anunciado.",
           "mundo": [
             "Nabucodonosor II governa a Babilônia (605–562 a.C.).",
@@ -963,6 +1331,15 @@
           "titulo": "Daniel na Babilônia",
           "icone": "crown",
           "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
+          "imagem": {
+            "arquivo": "Daniel's_Answer_to_the_King,_by_Briton_Riviere,_GMIII_MCAG_1937_123-001.jpg",
+            "credito": "Briton Rivière. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Daniel e seus amigos são levados para a corte da Babilônia e permanecem fiéis a Deus.",
           "mundo": [
             "Batalha de Carquemis: a Babilônia vence o Egito (605 a.C.)."
@@ -987,6 +1364,15 @@
           "titulo": "Visão de Ezequiel",
           "icone": "sun",
           "tipo": "biblia",
+          "local": {
+            "nome": "Rio Quebar, Babilônia",
+            "lat": 32.2,
+            "lon": 45.0
+          },
+          "imagem": {
+            "arquivo": "Ezekiel.jpg",
+            "credito": "Michelangelo. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "No exílio, o sacerdote Ezequiel recebe visões da glória de Deus e é chamado profeta.",
           "mundo": [
             "Reinado de Nabucodonosor II."
@@ -1011,6 +1397,11 @@
           "titulo": "Queda da Babilônia",
           "icone": "split",
           "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
           "resumo": "A Babilônia cai diante dos medos e persas na noite do banquete de Belsazar.",
           "mundo": [
             "Ciro, o Grande, funda o Império Persa."
@@ -1035,6 +1426,11 @@
           "titulo": "Decreto de Ciro",
           "icone": "scroll",
           "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
           "resumo": "O rei persa Ciro permite o retorno dos judeus e a reconstrução do templo.",
           "mundo": [
             "A Pérsia conquista a Babilônia (539 a.C.)."
@@ -1059,6 +1455,11 @@
           "titulo": "Segundo Templo",
           "icone": "temple",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
           "resumo": "O templo é reconstruído e dedicado em Jerusalém.",
           "mundo": [
             "Início da República Romana (509 a.C.)."
@@ -1083,6 +1484,15 @@
           "titulo": "Ester na Pérsia",
           "icone": "crown",
           "tipo": "biblia",
+          "local": {
+            "nome": "Susã, Pérsia",
+            "lat": 32.19,
+            "lon": 48.25
+          },
+          "imagem": {
+            "arquivo": "Edwin_Long_-_Queen_Esther_-_Google_Art_Project.jpg",
+            "credito": "Edwin Long. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "A rainha Ester intercede junto ao rei Xerxes e livra os judeus da destruição.",
           "mundo": [
             "Guerras Médicas: Batalha de Salamina (480 a.C.)."
@@ -1107,6 +1517,15 @@
           "titulo": "Esdras e Neemias",
           "icone": "book",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "Prophet_nehemiah.jpg",
+            "credito": "Ícone russo. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Esdras ensina a Lei ao povo e Neemias reconstrói os muros de Jerusalém.",
           "mundo": [
             "Atenas de Péricles.",
@@ -1132,6 +1551,11 @@
           "titulo": "Malaquias",
           "icone": "book",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
           "resumo": "Malaquias é o último profeta do Antigo Testamento; seguem-se cerca de quatro séculos sem novos livros proféticos.",
           "mundo": [
             "Guerra do Peloponeso (431–404 a.C.)."
@@ -1156,6 +1580,15 @@
           "titulo": "Alexandre, o Grande",
           "icone": "crown",
           "tipo": "biblia",
+          "local": {
+            "nome": "Macedônia e Oriente",
+            "lat": 40.6,
+            "lon": 22.9
+          },
+          "imagem": {
+            "arquivo": "Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg",
+            "credito": "Mosaico de Pompeia. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Alexandre cerca e toma Tiro em 332 a.C. e avança pela costa do Levante até o Egito; segundo Flávio Josefo, passa por Jerusalém. Daniel 8 descreve o rei da Grécia como um bode com um grande chifre.",
           "mundo": [
             "Aristóteles em Atenas."
@@ -1183,6 +1616,15 @@
           "titulo": "Septuaginta",
           "icone": "book",
           "tipo": "biblia",
+          "local": {
+            "nome": "Alexandria, Egito",
+            "lat": 31.2,
+            "lon": 29.92
+          },
+          "imagem": {
+            "arquivo": "Codex_Vaticanus_(1_Esdras_1-55_to_2-5)_(The_S.S._Teacher's_Edition-The_Holy_Bible).jpg",
+            "credito": "Códice Vaticano. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Judeus de Alexandria traduzem a Torá do hebraico para o grego em meados ou no fim do século III a.C.; os demais livros do Antigo Testamento seguem no século II a.C.",
           "mundo": [
             "Biblioteca de Alexandria em seu auge."
@@ -1210,6 +1652,11 @@
           "titulo": "Revolta dos Macabeus",
           "icone": "sword",
           "tipo": "biblia",
+          "local": {
+            "nome": "Modin, Judeia",
+            "lat": 31.93,
+            "lon": 35.0
+          },
           "resumo": "Contra a repressão de Antíoco IV à fé judaica, os Macabeus se revoltam; em 164 a.C. tomam Jerusalém e purificam o templo, origem da Festa da Dedicação citada em João 10.22.",
           "mundo": [
             "Roma derrota Cartago (146 a.C.)."
@@ -1236,6 +1683,15 @@
           "titulo": "Roma toma Jerusalém",
           "icone": "sword",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "(Venice)_Pompey_the_Great,_Museo_Archeologico_Nazionale.jpg",
+            "credito": "Busto de Pompeu, Veneza. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O general Pompeu toma Jerusalém depois de cerca de três meses de cerco; a Judeia perde a independência e passa a pagar tributo a Roma.",
           "mundo": [
             "Júlio César em ascensão em Roma."
@@ -1271,6 +1727,15 @@
           "titulo": "Nascimento de Jesus",
           "icone": "star",
           "tipo": "biblia",
+          "local": {
+            "nome": "Belém, Judeia",
+            "lat": 31.7,
+            "lon": 35.2
+          },
+          "imagem": {
+            "arquivo": "Bernardo_Daddi_001.jpg",
+            "credito": "Bernardo Daddi. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Jesus nasce em Belém, no tempo do rei Herodes.",
           "mundo": [
             "Augusto, primeiro imperador romano (27 a.C.–14 d.C.)."
@@ -1295,6 +1760,15 @@
           "titulo": "Cruz e Pentecostes",
           "icone": "flame",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "Peter_Paul_Rubens_-_Christ_on_the_Cross_between_the_Two_Thieves_-_WGA20235.jpg",
+            "credito": "Oficina de Rubens. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Jesus morre e ressuscita; no Pentecostes nasce a igreja em Jerusalém.",
           "mundo": [
             "Tibério é imperador romano (14–37)."
@@ -1319,6 +1793,15 @@
           "titulo": "Concílio de Jerusalém",
           "icone": "council",
           "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "Petersinai.jpg",
+            "credito": "Ícone do Mosteiro do Sinai. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Os apóstolos decidem que os gentios não precisam seguir a lei cerimonial judaica.",
           "mundo": [
             "O imperador Cláudio expulsa judeus de Roma (c. 49)."
@@ -1343,6 +1826,15 @@
           "titulo": "Perseguição de Nero",
           "icone": "flame",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma",
+            "lat": 41.9,
+            "lon": 12.5
+          },
+          "imagem": {
+            "arquivo": "Robert,_Hubert_-_Incendie_à_Rome_-.jpg",
+            "credito": "Hubert Robert. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Após o incêndio de Roma, Nero culpa e persegue os cristãos.",
           "mundo": [
             "Grande incêndio de Roma (64)."
@@ -1367,6 +1859,15 @@
           "titulo": "Queda de Jerusalém",
           "icone": "temple",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "imagem": {
+            "arquivo": "(Venice)_La_distruzione_del_tempio_di_Gerusalemme_-Francesco_Hayez_-_gallerie_Accademia_Venice.jpg",
+            "credito": "Francesco Hayez. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Tito destrói Jerusalém e o templo.",
           "mundo": [
             "Início da construção do Coliseu (c. 72)."
@@ -1391,6 +1892,11 @@
           "titulo": "Perseguição de Décio",
           "icone": "sword",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma",
+            "lat": 41.9,
+            "lon": 12.5
+          },
           "resumo": "O imperador Décio exige sacrifícios aos deuses e persegue quem recusa.",
           "mundo": [
             "Crise do século III no Império Romano."
@@ -1415,6 +1921,15 @@
           "titulo": "Grande Perseguição",
           "icone": "sword",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Nicomédia, Império Romano",
+            "lat": 40.77,
+            "lon": 29.92
+          },
+          "imagem": {
+            "arquivo": "The_Christian_Martyrs'_Last_Prayer_GA&C.jpg",
+            "credito": "Jean-Léon Gérôme. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Diocleciano promove a perseguição mais dura contra a igreja.",
           "mundo": [
             "Tetrarquia: o Império governado por quatro imperadores."
@@ -1447,6 +1962,15 @@
           "titulo": "Conversão de Constantino",
           "icone": "cross",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Ponte Mílvia, Roma",
+            "lat": 41.93,
+            "lon": 12.47
+          },
+          "imagem": {
+            "arquivo": "Milvbruck.jpg",
+            "credito": "Pieter Lastman. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Constantino adota a fé cristã, abrindo o caminho para a aliança entre igreja e império.",
           "mundo": [
             "Batalha da Ponte Mílvia (312)."
@@ -1471,6 +1995,11 @@
           "titulo": "Édito de Milão",
           "icone": "scroll",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Milão",
+            "lat": 45.46,
+            "lon": 9.19
+          },
           "resumo": "Constantino e Licínio concedem liberdade de culto aos cristãos.",
           "mundo": [
             "O Império Romano é governado por mais de um imperador."
@@ -1495,6 +2024,15 @@
           "titulo": "Concílio de Niceia",
           "icone": "council",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Niceia (İznik)",
+            "lat": 40.43,
+            "lon": 29.72
+          },
+          "imagem": {
+            "arquivo": "Nicea.jpg",
+            "credito": "Giovanni Guerra. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O primeiro concílio ecumênico afirma a plena divindade de Cristo contra o arianismo.",
           "mundo": [
             "Fundação de Constantinopla (330)."
@@ -1519,6 +2057,11 @@
           "titulo": "Fé oficial do Império",
           "icone": "crown",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Tessalônica e Constantinopla",
+            "lat": 40.64,
+            "lon": 22.94
+          },
           "resumo": "O cristianismo torna-se religião oficial e o Concílio de Constantinopla confirma Niceia.",
           "mundo": [
             "Divisão definitiva do Império Romano (395)."
@@ -1538,11 +2081,54 @@
           "notasRevisao": ""
         },
         {
+          "id": "conversao-de-agostinho",
+          "data": "386",
+          "titulo": "Conversão de Agostinho",
+          "icone": "book",
+          "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Milão (conversão) e Hipona",
+            "lat": 45.46,
+            "lon": 9.19
+          },
+          "imagem": {
+            "arquivo": "Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+            "credito": "Philippe de Champaigne. Domínio público, via Wikimedia Commons."
+          },
+          "resumo": "Em Milão, Agostinho se converte ao cristianismo. Depois, como bispo de Hipona, torna-se o teólogo mais influente do Ocidente, com obras como Confissões e A Cidade de Deus.",
+          "mundo": [
+            "Teodósio I governa o Império Romano (379–395).",
+            "Jerônimo trabalha na Vulgata Latina, concluída em 405."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo",
+            "wiki-agostinho"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": true,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
           "id": "leao-magno",
           "data": "440",
           "titulo": "Leão Magno",
           "icone": "church",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma",
+            "lat": 41.9,
+            "lon": 12.5
+          },
+          "imagem": {
+            "arquivo": "Herrera_mozo_San_León_magno_Lienzo._Óvalo._164_x_105_cm._Museo_del_Prado.png",
+            "credito": "Francisco Herrera, o Moço. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Leão I torna-se bispo de Roma e defende a primazia romana.",
           "mundo": [
             "Os vândalos tomam Cartago (439)."
@@ -1567,6 +2153,15 @@
           "titulo": "Concílio de Calcedônia",
           "icone": "council",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Calcedônia",
+            "lat": 40.99,
+            "lon": 29.03
+          },
+          "imagem": {
+            "arquivo": "Четвертый_Вселенский_Собор.jpg",
+            "credito": "Dionísio (ícone). Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O concílio define Cristo como verdadeiro Deus e verdadeiro homem em uma só pessoa.",
           "mundo": [
             "Átila e os hunos invadem a Gália (451).",
@@ -1592,6 +2187,15 @@
           "titulo": "Gregório Magno",
           "icone": "church",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma",
+            "lat": 41.9,
+            "lon": 12.5
+          },
+          "imagem": {
+            "arquivo": "Gregorius_I.png",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Gregório I torna-se papa e consolida a autoridade do bispo de Roma no Ocidente. Fecha o intervalo da ascensão da Igreja Romana.",
           "mundo": [
             "Nascimento de Maomé (c. 570)."
@@ -1616,6 +2220,15 @@
           "titulo": "Carlos Magno",
           "icone": "crown",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma e Aachen",
+            "lat": 41.9,
+            "lon": 12.5
+          },
+          "imagem": {
+            "arquivo": "Charlemagne_denier_Mayence_812_814.jpg",
+            "credito": "Moeda de Carlos Magno. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O papa coroa Carlos Magno imperador do Ocidente.",
           "mundo": [
             "Califado abássida, com Bagdá como centro."
@@ -1640,6 +2253,11 @@
           "titulo": "Cisma Oriente-Ocidente",
           "icone": "split",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Roma e Constantinopla",
+            "lat": 41.01,
+            "lon": 28.98
+          },
           "resumo": "A igreja se divide entre católicos romanos e ortodoxos.",
           "mundo": [
             "Conquista normanda da Inglaterra (1066)."
@@ -1664,6 +2282,15 @@
           "titulo": "Primeira Cruzada",
           "icone": "sword",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Clermont, França",
+            "lat": 45.78,
+            "lon": 3.08
+          },
+          "imagem": {
+            "arquivo": "1099jerusalem.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O papa Urbano II convoca a primeira cruzada.",
           "mundo": [
             "Dinastia Song na China."
@@ -1683,11 +2310,118 @@
           "notasRevisao": ""
         },
         {
+          "id": "papado-em-avinhao",
+          "data": "1309",
+          "titulo": "Papado em Avinhão",
+          "icone": "church",
+          "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Avinhão, França",
+            "lat": 43.95,
+            "lon": 4.81
+          },
+          "resumo": "O papado deixa Roma e se instala em Avinhão, na França, onde fica até 1377, sob forte influência dos reis franceses. Logo depois vem o Grande Cisma Papal (1378), com papas rivais.",
+          "mundo": [
+            "Dante escreve a Divina Comédia, concluída em 1321.",
+            "Começa a Guerra dos Cem Anos entre Inglaterra e França (1337)."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo",
+            "wiki-avinhao"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
+          "id": "wyclif-e-os-lolardos",
+          "data": "1380",
+          "titulo": "Wyclif e os lolardos",
+          "icone": "book",
+          "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Oxford e Lutterworth, Inglaterra",
+            "lat": 51.75,
+            "lon": -1.25
+          },
+          "imagem": {
+            "arquivo": "Wycliffe_by_Kirby.jpg",
+            "credito": "Thomas Kirkby. Domínio público, via Wikimedia Commons."
+          },
+          "resumo": "Na Inglaterra, John Wyclif critica os abusos do papado, defende a autoridade da Bíblia e inspira a primeira tradução completa da Bíblia para o inglês (Bíblia de Oxford, 1384). Seus seguidores ficam conhecidos como lolardos.",
+          "mundo": [
+            "Revolta camponesa na Inglaterra (1381).",
+            "A peste negra continua a atingir a Europa desde 1347."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo",
+            "wiki-wycliffe"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
+          "id": "concilio-de-constanca",
+          "data": "1414–1418",
+          "titulo": "Concílio de Constança",
+          "icone": "council",
+          "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Constança, Alemanha",
+            "lat": 47.66,
+            "lon": 9.18
+          },
+          "imagem": {
+            "arquivo": "Vaclav_Brozik_-_Hus.jpg",
+            "credito": "Václav Brožík. Domínio público, via Wikimedia Commons."
+          },
+          "resumo": "O concílio reunido em Constança põe fim ao Grande Cisma Papal, condena Wyclif depois de morto e manda João Hus para a fogueira.",
+          "mundo": [
+            "Portugal conquista Ceuta (1415), início da expansão marítima.",
+            "Batalha de Azincourt (1415), na Guerra dos Cem Anos."
+          ],
+          "referencias": [
+            "ipb-linha-do-tempo",
+            "wiki-constanca"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
           "id": "execucao-de-hus",
           "data": "1415",
           "titulo": "Execução de Hus",
           "icone": "flame",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Constança, Alemanha",
+            "lat": 47.66,
+            "lon": 9.18
+          },
+          "imagem": {
+            "arquivo": "Jan_Hus_2.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "João Hus é condenado no Concílio de Constança e queimado.",
           "mundo": [
             "Portugal conquista Ceuta (1415)."
@@ -1712,6 +2446,11 @@
           "titulo": "Primeira Bíblia impressa",
           "icone": "press",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Mainz, Alemanha",
+            "lat": 50.0,
+            "lon": 8.27
+          },
           "resumo": "A Bíblia de Gutenberg é o primeiro grande livro impresso com tipos móveis.",
           "mundo": [
             "Guerra das Rosas na Inglaterra (1455–1487)."
@@ -1736,6 +2475,15 @@
           "titulo": "Novo Testamento de Erasmo",
           "icone": "book",
           "tipo": "igreja-antiga",
+          "local": {
+            "nome": "Basileia, Suíça",
+            "lat": 47.56,
+            "lon": 7.59
+          },
+          "imagem": {
+            "arquivo": "Holbein-erasmus.jpg",
+            "credito": "Hans Holbein, o Jovem. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Erasmo publica o Novo Testamento em grego e latim.",
           "mundo": [
             "Chegada dos portugueses ao Brasil (1500).",
@@ -1769,6 +2517,15 @@
           "titulo": "95 Teses",
           "icone": "hammer",
           "tipo": "reforma",
+          "local": {
+            "nome": "Wittenberg, Alemanha",
+            "lat": 51.87,
+            "lon": 12.65
+          },
+          "imagem": {
+            "arquivo": "Lucas_Cranach_d.Ä._(Werkst.)_-_Porträt_des_Martin_Luther_(Lutherhaus_Wittenberg).jpg",
+            "credito": "Oficina de Lucas Cranach. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Em 31 de outubro de 1517, Lutero publica em Wittenberg as 95 Teses contra a venda de indulgências, marco inicial da Reforma.",
           "mundo": [
             "Os otomanos conquistam o Egito (1517)."
@@ -1796,6 +2553,15 @@
           "titulo": "Dieta de Worms",
           "icone": "council",
           "tipo": "reforma",
+          "local": {
+            "nome": "Worms, Alemanha",
+            "lat": 49.63,
+            "lon": 8.36
+          },
+          "imagem": {
+            "arquivo": "Zentralbibliothek_Solothurn_-_Luther_in_Worms_-_aa0470.tif",
+            "credito": "Martin Disteli. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Lutero é excomungado pela bula Decet Romanum Pontificem e, em maio, o Édito de Worms o condena.",
           "mundo": [
             "Hernán Cortés conquista Tenochtitlán (1521)."
@@ -1821,6 +2587,15 @@
           "titulo": "Novo Testamento de Lutero",
           "icone": "book",
           "tipo": "reforma",
+          "local": {
+            "nome": "Castelo de Wartburg, Alemanha",
+            "lat": 50.97,
+            "lon": 10.31
+          },
+          "imagem": {
+            "arquivo": "Lutherbibel.jpg",
+            "credito": "Torsten Schleese (foto). Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Lutero publica sua tradução do Novo Testamento para o alemão.",
           "mundo": [
             "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
@@ -1845,6 +2620,15 @@
           "titulo": "Dieta de Speyer",
           "icone": "scroll",
           "tipo": "reforma",
+          "local": {
+            "nome": "Speyer, Alemanha",
+            "lat": 49.32,
+            "lon": 8.43
+          },
+          "imagem": {
+            "arquivo": "Speyer_Ratshof_1789.jpg",
+            "credito": "Franz Stöber. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Príncipes luteranos protestam contra a decisão da Dieta, e daí surge o nome \"protestantes\".",
           "mundo": [
             "Cerco otomano de Viena (1529)."
@@ -1870,6 +2654,11 @@
           "titulo": "Confissão de Augsburgo",
           "icone": "scroll",
           "tipo": "reforma",
+          "local": {
+            "nome": "Augsburgo, Alemanha",
+            "lat": 48.37,
+            "lon": 10.9
+          },
           "resumo": "Os luteranos apresentam ao imperador a Confissão de Augsburgo, sua declaração de fé.",
           "mundo": [
             "Expedição de Martim Afonso de Sousa ao Brasil (1530–1532)."
@@ -1895,6 +2684,11 @@
           "titulo": "Institutas de Calvino",
           "icone": "book",
           "tipo": "reforma",
+          "local": {
+            "nome": "Basileia, Suíça",
+            "lat": 47.56,
+            "lon": 7.59
+          },
           "resumo": "Calvino publica a primeira edição da Instituição da Religião Cristã e é chamado a Genebra.",
           "mundo": [
             "Início das capitanias hereditárias no Brasil (1534)."
@@ -1920,6 +2714,15 @@
           "titulo": "Calvino organiza a igreja em Genebra",
           "icone": "church",
           "tipo": "reforma",
+          "local": {
+            "nome": "Genebra, Suíça",
+            "lat": 46.2,
+            "lon": 6.15
+          },
+          "imagem": {
+            "arquivo": "John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png",
+            "credito": "Autor anônimo francês. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "De volta a Genebra após o período em Estrasburgo, Calvino organiza a igreja da cidade.",
           "mundo": [
             "Francisco de Orellana navega o rio Amazonas (1541–1542)."
@@ -1944,6 +2747,15 @@
           "titulo": "Contrarreforma e Concílio de Trento",
           "icone": "council",
           "tipo": "reforma",
+          "local": {
+            "nome": "Trento, Itália",
+            "lat": 46.07,
+            "lon": 11.12
+          },
+          "imagem": {
+            "arquivo": "Tridentinum.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "A Igreja Católica organiza sua reforma interna, reafirma doutrinas e sacramentos, proíbe a venda de indulgências, cria seminários e apoia ordens como os jesuítas.",
           "mundo": [
             "Fundação de Salvador, primeira capital do Brasil, e chegada dos jesuítas (1549)."
@@ -1968,6 +2780,11 @@
           "titulo": "Calvinistas na Guanabara",
           "icone": "ship",
           "tipo": "brasil",
+          "local": {
+            "nome": "Baía de Guanabara, Rio de Janeiro",
+            "lat": -22.87,
+            "lon": -43.17
+          },
           "resumo": "Uma missão calvinista enviada de Genebra chega à baía de Guanabara, na França Antártica, e realiza o primeiro culto reformado no Brasil.",
           "mundo": [
             "Fundação da França Antártica no Rio de Janeiro (1555)."
@@ -1993,6 +2810,11 @@
           "titulo": "Confissão de Fé da Guanabara",
           "icone": "scroll",
           "tipo": "brasil",
+          "local": {
+            "nome": "Baía de Guanabara, Rio de Janeiro",
+            "lat": -22.87,
+            "lon": -43.17
+          },
           "resumo": "Os calvinistas presos na Guanabara escrevem a Confissão de Fé da Guanabara.",
           "mundo": [
             "Isabel I torna-se rainha da Inglaterra (1558)."
@@ -2017,6 +2839,11 @@
           "titulo": "Academia de Genebra",
           "icone": "book",
           "tipo": "reforma",
+          "local": {
+            "nome": "Genebra, Suíça",
+            "lat": 46.2,
+            "lon": 6.15
+          },
           "resumo": "Calvino funda a Academia de Genebra; no mesmo ano, John Knox volta à Escócia.",
           "mundo": [
             "Paz de Cateau-Cambrésis entre França e Espanha (1559)."
@@ -2042,6 +2869,15 @@
           "titulo": "Reforma na Escócia",
           "icone": "church",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Edimburgo, Escócia",
+            "lat": 55.95,
+            "lon": -3.19
+          },
+          "imagem": {
+            "arquivo": "Portrait_of_John_Knox_(4671577).jpg",
+            "credito": "William Holl, o Jovem. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O Parlamento escocês adota a Reforma; em dezembro reúne-se a primeira assembleia da Igreja da Escócia, que publica o Primeiro Livro de Disciplina sob John Knox.",
           "mundo": [
             "Mem de Sá ataca a França Antártica (1560)."
@@ -2070,6 +2906,15 @@
           "titulo": "Noite de São Bartolomeu",
           "icone": "sword",
           "tipo": "reforma",
+          "local": {
+            "nome": "Paris, França",
+            "lat": 48.86,
+            "lon": 2.35
+          },
+          "imagem": {
+            "arquivo": "La_masacre_de_San_Bartolomé,_por_François_Dubois.jpg",
+            "credito": "François Dubois. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Em 24 de agosto de 1572, milhares de huguenotes (protestantes franceses) são massacrados na França.",
           "mundo": [
             "Batalha de Lepanto (1571)."
@@ -2098,6 +2943,15 @@
           "titulo": "Édito de Nantes",
           "icone": "scroll",
           "tipo": "reforma",
+          "local": {
+            "nome": "Nantes, França",
+            "lat": 47.22,
+            "lon": -1.55
+          },
+          "imagem": {
+            "arquivo": "Edit_de_nantes.jpg",
+            "credito": "Arquivos Nacionais da França. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O rei Henrique IV concede liberdade religiosa aos reformados franceses.",
           "mundo": [
             "Morte de Filipe II da Espanha (1598)."
@@ -2123,6 +2977,15 @@
           "titulo": "Sínodo de Dort",
           "icone": "council",
           "tipo": "reforma",
+          "local": {
+            "nome": "Dordrecht, Países Baixos",
+            "lat": 51.81,
+            "lon": 4.67
+          },
+          "imagem": {
+            "arquivo": "Synode_te_Dordtrecht.jpg",
+            "credito": "G. van Hove. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "O sínodo reformado reunido na Holanda responde ao arminianismo e define os Cânones de Dort.",
           "mundo": [
             "Início da Guerra dos Trinta Anos (1618)."
@@ -2148,6 +3011,11 @@
           "titulo": "Holandeses em Pernambuco",
           "icone": "church",
           "tipo": "brasil",
+          "local": {
+            "nome": "Recife, Pernambuco",
+            "lat": -8.05,
+            "lon": -34.88
+          },
           "resumo": "Os holandeses dominam o Nordeste do Brasil entre 1630 e 1654, período em que há presença reformada no país.",
           "mundo": [
             "Guerra dos Trinta Anos na Europa (1618–1648)."
@@ -2175,6 +3043,11 @@
           "titulo": "Assembleia de Westminster",
           "icone": "scroll",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Abadia de Westminster, Londres",
+            "lat": 51.5,
+            "lon": -0.13
+          },
           "resumo": "A Assembleia de Westminster, reunida em Londres, produz a Confissão de Fé e os Catecismos que a IPB adota como padrões doutrinários.",
           "mundo": [
             "Guerra Civil Inglesa (1642–1651).",
@@ -2205,6 +3078,11 @@
           "titulo": "Presbitério de Filadélfia",
           "icone": "council",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Filadélfia, EUA",
+            "lat": 39.95,
+            "lon": -75.17
+          },
           "resumo": "Sob a liderança de Francis Makemie, organiza-se o primeiro presbitério dos Estados Unidos.",
           "mundo": [
             "Atos de União entre Inglaterra e Escócia (1707)."
@@ -2231,6 +3109,11 @@
           "titulo": "Ato de Adoção",
           "icone": "scroll",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Filadélfia, EUA",
+            "lat": 39.95,
+            "lon": -75.17
+          },
           "resumo": "O Sínodo de Filadélfia adota a Confissão de Fé e os Catecismos de Westminster como padrões doutrinários.",
           "mundo": [
             "Descoberta oficial de diamantes em Minas Gerais (c. 1729)."
@@ -2256,6 +3139,11 @@
           "titulo": "Primeira Assembleia Geral nos EUA",
           "icone": "council",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Filadélfia, EUA",
+            "lat": 39.95,
+            "lon": -75.17
+          },
           "resumo": "Em 21 de maio de 1789 reúne-se a primeira Assembleia Geral da Igreja Presbiteriana dos EUA.",
           "mundo": [
             "Revolução Francesa (1789).",
@@ -2283,6 +3171,11 @@
           "titulo": "Junta de Missões Estrangeiras",
           "icone": "ship",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Nova York, EUA",
+            "lat": 40.71,
+            "lon": -74.01
+          },
           "resumo": "Cria-se a Junta de Missões Estrangeiras da igreja presbiteriana americana, que enviará Simonton ao Brasil.",
           "mundo": [
             "Início do reinado da rainha Vitória (1837)."
@@ -2308,6 +3201,15 @@
           "titulo": "Simonton no Brasil",
           "icone": "ship",
           "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
+          "imagem": {
+            "arquivo": "AshbelGSimonton.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          },
           "resumo": "Enviado pela Junta de Missões Estrangeiras da Igreja Presbiteriana dos EUA, Ashbel Green Simonton chega ao Rio de Janeiro em 12 de agosto de 1859 e inicia o trabalho que dá origem à IPB.",
           "mundo": [
             "Darwin publica A Origem das Espécies (1859)."
@@ -2334,6 +3236,11 @@
           "titulo": "Primeira igreja presbiteriana",
           "icone": "church",
           "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
           "resumo": "É organizada a Igreja Presbiteriana do Rio de Janeiro, a primeira do país.",
           "mundo": [
             "Guerra Civil Americana (1861–1865)."
@@ -2353,11 +3260,134 @@
           "notasRevisao": ""
         },
         {
+          "id": "imprensa-evangelica",
+          "data": "1864",
+          "titulo": "Imprensa Evangélica",
+          "icone": "press",
+          "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
+          "resumo": "Simonton funda a Imprensa Evangélica, o primeiro jornal evangélico do Brasil.",
+          "mundo": [
+            "Começa a Guerra do Paraguai (1864–1870).",
+            "Guerra Civil nos Estados Unidos (1861–1865)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
+          "id": "primeiro-presbiterio",
+          "data": "1865",
+          "titulo": "Primeiro presbitério",
+          "icone": "council",
+          "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
+          "resumo": "Simonton organiza o primeiro presbitério no Brasil, que ordena o ex-padre José Manoel da Conceição, o primeiro brasileiro ordenado ministro do evangelho.",
+          "mundo": [
+            "Fim da Guerra Civil americana e abolição da escravidão nos EUA (1865).",
+            "O Brasil está em guerra contra o Paraguai."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "wiki-conceicao"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
+          "id": "seminario-primitivo",
+          "data": "1867",
+          "titulo": "Primeiro seminário",
+          "icone": "book",
+          "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
+          "resumo": "Simonton organiza um seminário no Rio de Janeiro, que forma os primeiros quatro pastores da IPB.",
+          "mundo": [
+            "Karl Marx publica O Capital (1867).",
+            "O Canadá se torna um domínio britânico autônomo (1867)."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "matos-historia-ipb"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
+          "id": "morte-de-simonton",
+          "data": "1867",
+          "titulo": "Morte de Simonton",
+          "icone": "cross",
+          "tipo": "brasil",
+          "local": {
+            "nome": "São Paulo",
+            "lat": -23.55,
+            "lon": -46.63
+          },
+          "resumo": "Simonton morre de febre amarela aos 34 anos, oito anos depois de chegar ao Brasil.",
+          "mundo": [
+            "Os Estados Unidos compram o Alasca da Rússia (1867)."
+          ],
+          "referencias": [
+            "ipjg-historia",
+            "matos-historia-ipb"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
           "id": "lane-e-morton",
           "data": "1869",
           "titulo": "Lane e Morton no Brasil",
           "icone": "ship",
           "tipo": "brasil",
+          "local": {
+            "nome": "Campinas, São Paulo",
+            "lat": -22.91,
+            "lon": -47.06
+          },
           "resumo": "Os missionários Edward Lane e George Morton, da Igreja Presbiteriana do Sul dos EUA, chegam ao Brasil.",
           "mundo": [
             "Abertura do Canal de Suez (1869)."
@@ -2378,11 +3408,45 @@
           "notasRevisao": ""
         },
         {
+          "id": "escola-americana",
+          "data": "1870",
+          "titulo": "Escola Americana",
+          "icone": "book",
+          "tipo": "brasil",
+          "local": {
+            "nome": "São Paulo",
+            "lat": -23.55,
+            "lon": -46.63
+          },
+          "resumo": "O casal Chamberlain funda em São Paulo a Escola Americana, que mais tarde dará origem ao Mackenzie College.",
+          "mundo": [
+            "Fim da Guerra do Paraguai (1870).",
+            "O Concílio Vaticano I proclama a infalibilidade papal (1870)."
+          ],
+          "referencias": [
+            "ipjg-historia"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          }
+        },
+        {
           "id": "sinodo-do-brasil",
           "data": "1888",
           "titulo": "Sínodo do Brasil",
           "icone": "council",
           "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
           "resumo": "A igreja brasileira se organiza em sínodo próprio.",
           "mundo": [
             "Abolição da escravatura no Brasil (1888)."
@@ -2407,6 +3471,11 @@
           "titulo": "Igreja Presbiteriana Independente",
           "icone": "split",
           "tipo": "brasil",
+          "local": {
+            "nome": "São Paulo",
+            "lat": -23.55,
+            "lon": -46.63
+          },
           "resumo": "Um grupo deixa a IPB e organiza a Igreja Presbiteriana Independente do Brasil, em São Paulo.",
           "mundo": [
             "Primeiro voo dos irmãos Wright (1903)."
@@ -2432,6 +3501,11 @@
           "titulo": "Assembleia Geral da IPB",
           "icone": "council",
           "tipo": "brasil",
+          "local": {
+            "nome": "Rio de Janeiro",
+            "lat": -22.91,
+            "lon": -43.17
+          },
           "resumo": "É instalada a Assembleia Geral da Igreja Presbiteriana do Brasil.",
           "mundo": [
             "Revolta da Chibata no Rio de Janeiro (1910)."
@@ -2456,6 +3530,11 @@
           "titulo": "Machen e o Seminário Westminster",
           "icone": "book",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Filadélfia, EUA (Seminário Westminster)",
+            "lat": 39.95,
+            "lon": -75.17
+          },
           "resumo": "Contra o liberalismo teológico, professores liderados por J. Gresham Machen deixam Princeton em 1929 e fundam o Seminário Westminster; em 1936 Machen deixa a igreja e funda a denominação que em 1939 passa a se chamar Igreja Presbiteriana Ortodoxa.",
           "mundo": [
             "Quebra da Bolsa de Nova York (1929)."
@@ -2481,6 +3560,11 @@
           "titulo": "Aliança Presbiteriana Mundial em São Paulo",
           "icone": "council",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "São Paulo",
+            "lat": -23.55,
+            "lon": -46.63
+          },
           "resumo": "São Paulo recebe a 18ª Assembleia da Aliança Presbiteriana Mundial.",
           "mundo": [
             "Revolução Cubana (1959)."
@@ -2505,6 +3589,11 @@
           "titulo": "Igreja Presbiteriana na América",
           "icone": "church",
           "tipo": "presbiterianismo",
+          "local": {
+            "nome": "Birmingham, Alabama, EUA",
+            "lat": 33.52,
+            "lon": -86.8
+          },
           "resumo": "Conservadores da Igreja do Sul dos EUA formam a Igreja Presbiteriana na América (PCA).",
           "mundo": [
             "Crise do petróleo (1973)."
@@ -2530,6 +3619,11 @@
           "titulo": "IPB hoje",
           "icone": "church",
           "tipo": "brasil",
+          "local": {
+            "nome": "Brasil",
+            "lat": -15.8,
+            "lon": -47.9
+          },
           "resumo": "Segundo a própria IPB, em 2022 a igreja tinha cerca de 703 mil membros e 4.915 pastores, em 6.360 igrejas, congregações e pontos de pregação.",
           "mundo": [],
           "referencias": [
@@ -2546,6 +3640,387 @@
           },
           "notasRevisao": ""
         }
+      ]
+    }
+  ],
+  "personagens": [
+    {
+      "id": "abraao",
+      "nome": "Abraão",
+      "datas": "Patriarca (Gênesis 11–25)",
+      "resumo": "Chamado por Deus em Ur dos caldeus, recebe a promessa de uma descendência e de uma terra, e de que nele seriam benditas todas as famílias da terra. É chamado pai de todos os que creem.",
+      "eventos": [
+        "chamado-de-abraao",
+        "alianca-com-abraao",
+        "sodoma-e-gomorra",
+        "sacrificio-de-isaque"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 12–25",
+        "wiki-abraao"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "moises",
+      "nome": "Moisés",
+      "datas": "Líder e legislador de Israel (Êxodo a Deuteronômio)",
+      "resumo": "Criado na corte do faraó, é chamado por Deus na sarça ardente para tirar Israel do Egito. Recebe a Lei no Sinai e conduz o povo pelo deserto durante quarenta anos.",
+      "imagem": {
+        "arquivo": "Rembrandt_Harmensz._van_Rijn_079.jpg",
+        "credito": "Rembrandt. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "chamado-de-moises",
+        "pragas-e-pascoa",
+        "exodo",
+        "lei-no-sinai",
+        "tabernaculo",
+        "quarenta-anos-no-deserto"
+      ],
+      "referencias": [
+        "biblia-ara:Êxodo 3",
+        "wiki-moises"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "davi",
+      "nome": "Davi",
+      "datas": "Rei de Israel, c. 1010–970 a.C.",
+      "resumo": "Pastor ungido por Samuel, vence Golias e se torna rei de todo Israel, com capital em Jerusalém. Deus promete que de sua descendência viria um reino eterno. Autor de muitos salmos.",
+      "imagem": {
+        "arquivo": "David_SM_Maggiore.jpg",
+        "credito": "Basílica de Santa Maria Maior, Roma. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "saul",
+        "reinado-de-davi"
+      ],
+      "referencias": [
+        "biblia-ara:2 Samuel 7",
+        "wiki-davi"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "paulo",
+      "nome": "Paulo de Tarso",
+      "datas": "Apóstolo, c. 5 – c. 65 d.C.",
+      "resumo": "Perseguidor da igreja convertido no caminho de Damasco, torna-se o apóstolo dos gentios. Faz viagens missionárias e escreve boa parte das cartas do Novo Testamento.",
+      "imagem": {
+        "arquivo": "Giovanni_Francesco_Barbieri_-_Saint_Paul.jpg",
+        "credito": "Guercino. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "concilio-de-jerusalem",
+        "perseguicao-de-nero"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 9",
+        "wiki-paulo"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "constantino",
+      "nome": "Constantino",
+      "datas": "Imperador romano, 306–337",
+      "resumo": "Atribui ao Deus dos cristãos sua vitória na Ponte Mílvia (312), põe fim às perseguições com o Edito de Milão e convoca o Concílio de Niceia.",
+      "eventos": [
+        "conversao-de-constantino",
+        "edito-de-milao",
+        "concilio-de-niceia"
+      ],
+      "referencias": [
+        "ipb-linha-do-tempo",
+        "wiki-constantino"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "agostinho",
+      "nome": "Agostinho de Hipona",
+      "datas": "354–430",
+      "resumo": "Convertido em Milão em 386, torna-se bispo de Hipona, no norte da África. Sua teologia da graça marcou toda a igreja ocidental e foi muito lida pelos reformadores.",
+      "imagem": {
+        "arquivo": "Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+        "credito": "Philippe de Champaigne. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "conversao-de-agostinho"
+      ],
+      "referencias": [
+        "ipb-linha-do-tempo",
+        "wiki-agostinho"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "gregorio",
+      "nome": "Gregório Magno",
+      "datas": "Papa de 590 a 604",
+      "resumo": "Bispo de Roma que organiza a administração da igreja ocidental e envia missionários à Inglaterra. Marca a passagem da igreja antiga para a medieval.",
+      "imagem": {
+        "arquivo": "Gregorius_I.png",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "gregorio-magno"
+      ],
+      "referencias": [
+        "ipb-linha-do-tempo",
+        "wiki-gregorio"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "wyclif",
+      "nome": "John Wyclif",
+      "datas": "c. 1328–1384",
+      "resumo": "Professor em Oxford que defende a Bíblia como autoridade suprema e critica o poder do papado. Inspira a primeira tradução completa da Bíblia para o inglês. É chamado de \"estrela d'alva da Reforma\".",
+      "imagem": {
+        "arquivo": "Wycliffe_by_Kirby.jpg",
+        "credito": "Thomas Kirkby. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "wyclif-e-os-lolardos",
+        "concilio-de-constanca"
+      ],
+      "referencias": [
+        "ipb-linha-do-tempo",
+        "wiki-wycliffe"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "hus",
+      "nome": "João Hus",
+      "datas": "c. 1369–1415",
+      "resumo": "Pregador em Praga influenciado por Wyclif. Condenado pelo Concílio de Constança, é queimado na fogueira em 1415.",
+      "imagem": {
+        "arquivo": "Jan_Hus_2.jpg",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "concilio-de-constanca",
+        "execucao-de-hus"
+      ],
+      "referencias": [
+        "ipb-linha-do-tempo",
+        "wiki-hus"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "lutero",
+      "nome": "Martinho Lutero",
+      "datas": "1483–1546",
+      "resumo": "Monge e professor em Wittenberg. Suas 95 teses de 1517 dão início à Reforma Protestante. Defende a justificação somente pela fé e traduz a Bíblia para o alemão.",
+      "imagem": {
+        "arquivo": "Lucas_Cranach_d.Ä._(Werkst.)_-_Porträt_des_Martin_Luther_(Lutherhaus_Wittenberg).jpg",
+        "credito": "Oficina de Lucas Cranach. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "95-teses",
+        "dieta-de-worms",
+        "novo-testamento-de-lutero"
+      ],
+      "referencias": [
+        "wikipedia-reforma",
+        "wiki-lutero"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "calvino",
+      "nome": "João Calvino",
+      "datas": "1509–1564",
+      "resumo": "Reformador francês que atua em Genebra. Escreve as Institutas da Religião Cristã e funda a Academia de Genebra. Sua teologia e seu modelo de governo da igreja estão na raiz do presbiterianismo.",
+      "imagem": {
+        "arquivo": "John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png",
+        "credito": "Autor anônimo francês. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "institutas-de-calvino",
+        "calvino-em-genebra",
+        "calvinistas-na-guanabara",
+        "academia-de-genebra"
+      ],
+      "referencias": [
+        "ipjg-origens",
+        "wiki-calvino"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "knox",
+      "nome": "John Knox",
+      "datas": "c. 1514–1572",
+      "resumo": "Depois de conviver com Calvino em Genebra, lidera a Reforma na Escócia, berço da Igreja Presbiteriana.",
+      "imagem": {
+        "arquivo": "Portrait_of_John_Knox_(4671577).jpg",
+        "credito": "William Holl, o Jovem. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "reforma-na-escocia"
+      ],
+      "referencias": [
+        "ipjg-origens",
+        "wiki-knox"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "simonton",
+      "nome": "Ashbel Green Simonton",
+      "datas": "1833–1867",
+      "resumo": "Missionário norte-americano que chega ao Rio de Janeiro em 1859. Funda a primeira igreja presbiteriana do Brasil, a Imprensa Evangélica, o primeiro presbitério e um seminário. Morre de febre amarela aos 34 anos.",
+      "imagem": {
+        "arquivo": "AshbelGSimonton.jpg",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "simonton-no-brasil",
+        "primeira-igreja",
+        "imprensa-evangelica",
+        "primeiro-presbiterio",
+        "seminario-primitivo",
+        "morte-de-simonton"
+      ],
+      "referencias": [
+        "ipjg-historia",
+        "wiki-simonton"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "conceicao",
+      "nome": "José Manoel da Conceição",
+      "datas": "1822–1873",
+      "resumo": "Ex-padre católico que se torna presbiteriano e, em 1865, o primeiro brasileiro ordenado ministro do evangelho. Dedica-se à evangelização no interior de São Paulo.",
+      "eventos": [
+        "primeiro-presbiterio"
+      ],
+      "referencias": [
+        "ipjg-historia",
+        "wiki-conceicao"
+      ],
+      "revisao": "nao_revisado"
+    }
+  ],
+  "glossario": [
+    {
+      "termo": "Anno Mundi (AM)",
+      "definicao": "\"Ano do mundo\": contagem de anos a partir da criação, usada no calendário judaico. O site usa essa contagem antes de Abraão.",
+      "referencias": [
+        "calendario-judaico",
+        "wiki-anno-mundi"
+      ]
+    },
+    {
+      "termo": "Catecismo",
+      "definicao": "Resumo da fé em perguntas e respostas, para ensino. A IPB adota o Catecismo Maior e o Breve Catecismo de Westminster.",
+      "referencias": [
+        "wiki-catecismo"
+      ]
+    },
+    {
+      "termo": "Cinco solas",
+      "definicao": "Lemas da Reforma: somente a Escritura, somente a graça, somente a fé, somente Cristo e somente a Deus a glória.",
+      "referencias": [
+        "wiki-cinco-solas"
+      ]
+    },
+    {
+      "termo": "Cisma",
+      "definicao": "Divisão dentro da igreja, quando um grupo rompe a comunhão com outro. Exemplos: o Cisma de 1054 e o Grande Cisma Papal (1378–1417).",
+      "referencias": [
+        "wiki-cisma"
+      ]
+    },
+    {
+      "termo": "Concílio",
+      "definicao": "Reunião de líderes da igreja para decidir questões de doutrina e disciplina. Os concílios ecumênicos, como Niceia e Calcedônia, reuniam a igreja de todo o império.",
+      "referencias": [
+        "wiki-concilio"
+      ]
+    },
+    {
+      "termo": "Confissão de fé",
+      "definicao": "Declaração escrita e organizada daquilo que uma igreja crê. A IPB adota a Confissão de Fé de Westminster.",
+      "referencias": [
+        "wiki-confissao"
+      ]
+    },
+    {
+      "termo": "Contrarreforma",
+      "definicao": "Reação da Igreja Católica à Reforma Protestante, com o Concílio de Trento e novas ordens religiosas, como os jesuítas.",
+      "referencias": [
+        "wiki-contrarreforma"
+      ]
+    },
+    {
+      "termo": "Huguenotes",
+      "definicao": "Nome dado aos protestantes calvinistas franceses. Foram perseguidos na Noite de São Bartolomeu e protegidos por um tempo pelo Edito de Nantes.",
+      "referencias": [
+        "wiki-huguenotes"
+      ]
+    },
+    {
+      "termo": "Indulgência",
+      "definicao": "Na doutrina católica, perdão de penas temporais pelos pecados. A venda de indulgências foi o estopim das 95 teses de Lutero.",
+      "referencias": [
+        "wiki-indulgencia"
+      ]
+    },
+    {
+      "termo": "Lolardos",
+      "definicao": "Seguidores de John Wyclif na Inglaterra, que pregavam a Bíblia na língua do povo.",
+      "referencias": [
+        "wiki-lollardismo"
+      ]
+    },
+    {
+      "termo": "Papado",
+      "definicao": "O governo da Igreja Católica Romana pelo bispo de Roma, o papa.",
+      "referencias": [
+        "wiki-papado"
+      ]
+    },
+    {
+      "termo": "Presbitério",
+      "definicao": "No governo presbiteriano, o concílio formado por pastores e presbíteros de uma região, que supervisiona as igrejas locais.",
+      "referencias": [
+        "wiki-presbiterio"
+      ]
+    },
+    {
+      "termo": "Puritanismo",
+      "definicao": "Movimento inglês dos séculos XVI e XVII que buscava purificar a Igreja da Inglaterra segundo as Escrituras. Os puritanos tiveram papel central na Assembleia de Westminster.",
+      "referencias": [
+        "wiki-puritanismo"
+      ]
+    },
+    {
+      "termo": "Reformado",
+      "definicao": "Tradição protestante ligada a Zuínglio, Calvino e seus sucessores, à qual pertencem as igrejas presbiterianas.",
+      "referencias": [
+        "wiki-reformado"
+      ]
+    },
+    {
+      "termo": "Septuaginta",
+      "definicao": "Tradução grega do Antigo Testamento feita em Alexandria a partir do século III a.C., muito usada pelos primeiros cristãos.",
+      "referencias": [
+        "wiki-septuaginta-g"
+      ]
+    },
+    {
+      "termo": "Sínodo",
+      "definicao": "Concílio que reúne vários presbitérios. Na IPB, acima dos sínodos está o Supremo Concílio.",
+      "referencias": [
+        "wiki-sinodo"
       ]
     }
   ]

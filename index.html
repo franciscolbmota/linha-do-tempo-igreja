@@ -5,10 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linha do tempo da história da igreja</title>
 <meta name="description" content="Linha do tempo da história da igreja, da criação aos dias atuais, em seis períodos. Clique em cada evento para ler um resumo, ver o que acontecia no mundo na mesma época e consultar as referências.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Linha do tempo da história da igreja">
+<meta property="og:description" content="Da criação aos dias atuais, em seis períodos: resumo de cada evento, o que acontecia no mundo e as referências.">
+<meta property="og:url" content="https://franciscolbmota.github.io/linha-do-tempo-igreja/">
+<meta property="og:image" content="https://franciscolbmota.github.io/linha-do-tempo-igreja/assets/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Linha do tempo da história da igreja, com os seis períodos">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 <a class="pular" href="#diagrama">Pular para o diagrama</a>
@@ -18,7 +28,10 @@
       <h1>Linha do tempo da <i>história da igreja</i></h1>
       <p>Da criação aos dias atuais, em seis períodos. Clique em um evento para ler o resumo, ver o que acontecia no mundo na mesma época e consultar as referências.</p>
     </div>
-    <ul class="legenda" id="legenda" aria-label="Legenda"></ul>
+    <div class="legenda-caixa">
+      <ul class="legenda" id="legenda" aria-label="Legenda e filtro por tipo"></ul>
+    </div>
+    <div class="faixa" id="faixa"></div>
   </div>
 </header>
 
@@ -26,6 +39,8 @@
   <div class="wrap periodos-in">
     <ul id="nav-periodos"></ul>
     <div class="periodos-acoes">
+      <button type="button" id="abrir-personagens">Personagens</button>
+      <button type="button" id="abrir-glossario">Glossário</button>
       <a href="#revisao" id="ir-revisao">Lista de revisão</a>
       <button type="button" id="imprimir">Imprimir ou salvar PDF</button>
     </div>
@@ -61,12 +76,24 @@
   </details>
 </main>
 
+<dialog id="dlg-personagens" class="dlg" aria-labelledby="dlg-personagens-t">
+  <div class="dlg-topo"><h2 id="dlg-personagens-t">Personagens</h2><button type="button" class="dlg-fechar" aria-label="Fechar">×</button></div>
+  <p class="dlg-nota">Fichas curtas das pessoas que aparecem na linha do tempo. Todas começam como "Não revisado".</p>
+  <div class="lista-personagens" id="lista-personagens"></div>
+</dialog>
+
+<dialog id="dlg-glossario" class="dlg" aria-labelledby="dlg-glossario-t">
+  <div class="dlg-topo"><h2 id="dlg-glossario-t">Glossário</h2><button type="button" class="dlg-fechar" aria-label="Fechar">×</button></div>
+  <p class="dlg-nota">Termos que aparecem na linha do tempo, em ordem alfabética. Definições ainda não revisadas.</p>
+  <dl class="lista-glossario" id="lista-glossario"></dl>
+</dialog>
+
 <section class="impressao" id="impressao" aria-hidden="true"></section>
 
 <footer class="rodape">
   <p class="wrap">Não sou dono da verdade. Qualquer pedido de correção pode ser enviado para <a href="mailto:francisco.lbmota@gmail.com">francisco.lbmota@gmail.com</a> e será considerado e revisado de acordo com minhas possibilidades de atuação.</p>
 </footer>
 
-<script src="assets/app.js?v=8"></script>
+<script src="assets/app.js?v=9"></script>
 </body>
 </html>
