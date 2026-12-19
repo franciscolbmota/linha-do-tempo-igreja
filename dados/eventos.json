@@ -127,7 +127,79 @@
       "impresso": true
     },
     "ipb-sobre": {
-      "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Dados de 2022. Disponível em: https://www.ipb.org.br/sobre-a-ipb. Acesso em: 19 dez. 2026.",
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Página inicial (números da IPB, dados de 2022). Disponível em: https://www.ipb.org.br/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.ipb.org.br/"
+    },
+    "whe-contrarreforma": {
+      "texto": "MARK, Joshua J. Contra-Reforma. Tradução de Filipa Oliveira. World History Encyclopedia, 27 ago. 2026. Disponível em: https://www.worldhistory.org/trans/pt/1-20821/contra-reforma/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/trans/pt/1-20821/contra-reforma/"
+    },
+    "whe-trento": {
+      "texto": "MARK, Joshua J. Concílio de Trento. Tradução de Filipa Oliveira. World History Encyclopedia, 20 jul. 2026. Disponível em: https://www.worldhistory.org/trans/pt/1-20842/concilio-de-trento/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/trans/pt/1-20842/concilio-de-trento/"
+    },
+    "whe-religiao-medieval": {
+      "texto": "MARK, Joshua J. Religion in the Middle Ages. World History Encyclopedia, 28 jun. 2019. Disponível em: https://www.worldhistory.org/article/1411/religion-in-the-middle-ages/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/article/1411/religion-in-the-middle-ages/"
+    },
+    "whe-unam-sanctam": {
+      "texto": "MARK, Joshua J. Unam Sanctam: Spiritual Authority & the Medieval Church. World History Encyclopedia, 28 jun. 2019. Disponível em: https://www.worldhistory.org/article/1413/unam-sanctam-spiritual-authority--the-medieval-chu/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/article/1413/unam-sanctam-spiritual-authority--the-medieval-chu/"
+    },
+    "whe-wycliffe": {
+      "texto": "MARK, Joshua J. John Wycliffe. World History Encyclopedia, 12 nov. 2021. Disponível em: https://www.worldhistory.org/John_Wycliffe/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/John_Wycliffe/"
+    },
+    "whe-indulgencia": {
+      "texto": "MARK, Joshua J. Medieval Indulgence & Martin Luther. World History Encyclopedia, 13 dez. 2021. Disponível em: https://www.worldhistory.org/article/1902/medieval-indulgence--martin-luther/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/article/1902/medieval-indulgence--martin-luther/"
+    },
+    "whe-sao-bartolomeu": {
+      "texto": "MARK, Joshua J. St. Bartholomew's Day Massacre. World History Encyclopedia, 24 jun. 2022. Disponível em: https://www.worldhistory.org/St._Bartholomew's_Day_Massacre/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/St._Bartholomew's_Day_Massacre/"
+    },
+    "whe-puritanos": {
+      "texto": "MARK, Joshua J. Puritans. World History Encyclopedia, 12 jan. 2021. Disponível em: https://www.worldhistory.org/Puritans/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/Puritans/"
+    },
+    "whe-calcedonia": {
+      "texto": "DENOVA, Rebecca. Council of Chalcedon. World History Encyclopedia, 27 jan. 2022. Disponível em: https://www.worldhistory.org/Council_of_Chalcedon/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/Council_of_Chalcedon/"
+    },
+    "whe-antigo-testamento": {
+      "texto": "DENOVA, Rebecca. Old Testament. World History Encyclopedia, 25 out. 2024. Disponível em: https://www.worldhistory.org/Old_Testament/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.worldhistory.org/Old_Testament/"
+    },
+    "mjl-anos": {
+      "texto": "SOLOMIN, Rachel M. Counting the Jewish Years. My Jewish Learning. Disponível em: https://www.myjewishlearning.com/article/counting-the-years/. Acesso em: 19 dez. 2026.",
+      "url": "https://www.myjewishlearning.com/article/counting-the-years/"
+    },
+    "ultimato-solas": {
+      "texto": "CRISTIANINI, Jeferson. Os cinco solas e o legado da Reforma Protestante. Ultimato Jovem, 16 out. 2017. Disponível em: https://ultimato.com.br/sites/jovem/2017/10/16/os-cinco-solas-e-o-legado-da-reforma-protestante/. Acesso em: 19 dez. 2026.",
+      "url": "https://ultimato.com.br/sites/jovem/2017/10/16/os-cinco-solas-e-o-legado-da-reforma-protestante/"
+    },
+    "monergismo-solas": {
+      "texto": "DECLARAÇÃO DE CAMBRIDGE. Os Cinco Solas da Reforma. Monergismo. Disponível em: https://www.monergismo.com/textos/cinco_solas/cinco_solas_reforma_erosao.htm. Acesso em: 19 dez. 2026.",
+      "url": "https://www.monergismo.com/textos/cinco_solas/cinco_solas_reforma_erosao.htm"
+    },
+    "ligonier-reformada": {
+      "texto": "MASTER, Jonathan. What Is Reformed Theology? Ligonier Ministries, 18 ago. 2023. Disponível em: https://learn.ligonier.org/articles/what-is-reformed-theology. Acesso em: 19 dez. 2026.",
+      "url": "https://learn.ligonier.org/articles/what-is-reformed-theology"
+    },
+    "ipb-constituicao": {
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Constituição da Igreja Presbiteriana do Brasil. Secretaria Executiva do Supremo Concílio. PDF. Disponível em: https://www.executivaipb.com.br/site/constituicao/constituicao.pdf. Acesso em: 19 dez. 2026.",
+      "url": "https://www.executivaipb.com.br/site/constituicao/constituicao.pdf"
+    },
+    "ipb-catecismo-maior": {
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Catecismo Maior de Westminster. PDF. Disponível em: https://www.ipb.org.br/content/Arquivos/Catecismo_Maior_de_Westminster.pdf. Acesso em: 19 dez. 2026.",
+      "url": "https://www.ipb.org.br/content/Arquivos/Catecismo_Maior_de_Westminster.pdf"
+    },
+    "ihu-nt-lutero": {
+      "texto": "BEHS, Edelberto. Ano da Bíblia lembra os 500 anos da tradução do Novo Testamento ao alemão. Instituto Humanitas Unisinos, 28 abr. 2022. Disponível em: https://www.ihu.unisinos.br/618080-ano-da-biblia-lembra-os-500-anos-da-traducao-do-novo-testamento-ao-alemao. Acesso em: 19 dez. 2026.",
+      "url": "https://www.ihu.unisinos.br/618080-ano-da-biblia-lembra-os-500-anos-da-traducao-do-novo-testamento-ao-alemao"
+    },
+    "ipb-sobre-pagina": {
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Disponível em: https://www.ipb.org.br/sobre-a-ipb. Acesso em: 19 dez. 2026.",
       "url": "https://www.ipb.org.br/sobre-a-ipb"
     }
   },
@@ -2433,7 +2505,9 @@
           "mundo": [
             "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
           ],
-          "referencias": [],
+          "referencias": [
+            "ihu-nt-lutero"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -2589,7 +2663,10 @@
           "mundo": [
             "Fundação de Salvador, primeira capital do Brasil, e chegada dos jesuítas (1549)."
           ],
-          "referencias": [],
+          "referencias": [
+            "whe-trento",
+            "whe-contrarreforma"
+          ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -3718,82 +3795,123 @@
     {
       "termo": "Anno Mundi (AM)",
       "definicao": "\"Ano do mundo\": contagem de anos a partir da criação, usada no calendário judaico. O site usa essa contagem antes de Abraão.",
-      "referencias": []
+      "referencias": [
+        "mjl-anos"
+      ]
     },
     {
       "termo": "Catecismo",
       "definicao": "Resumo da fé em perguntas e respostas, para ensino. A IPB adota o Catecismo Maior e o Breve Catecismo de Westminster.",
-      "referencias": []
+      "referencias": [
+        "ipb-constituicao",
+        "ipb-catecismo-maior"
+      ]
     },
     {
       "termo": "Cinco solas",
       "definicao": "Lemas da Reforma: somente a Escritura, somente a graça, somente a fé, somente Cristo e somente a Deus a glória.",
-      "referencias": []
+      "referencias": [
+        "ultimato-solas",
+        "monergismo-solas"
+      ]
     },
     {
       "termo": "Cisma",
       "definicao": "Divisão dentro da igreja, quando um grupo rompe a comunhão com outro. Exemplos: o Cisma de 1054 e o Grande Cisma Papal (1378–1417).",
-      "referencias": []
+      "referencias": [
+        "whe-religiao-medieval",
+        "ipb-linha-do-tempo"
+      ]
     },
     {
       "termo": "Concílio",
-      "definicao": "Reunião de líderes da igreja para decidir questões de doutrina e disciplina. Os concílios ecumênicos, como Niceia e Calcedônia, reuniam a igreja de todo o império.",
-      "referencias": []
+      "definicao": "Reunião de líderes da igreja para decidir questões de doutrina e disciplina. Grandes concílios da igreja antiga, como Niceia (325) e Calcedônia (451), reuniram bispos para definir doutrinas. Na IPB, os concílios são o Conselho, o Presbitério, o Sínodo e o Supremo Concílio.",
+      "referencias": [
+        "whe-calcedonia",
+        "ipb-constituicao"
+      ]
     },
     {
       "termo": "Confissão de fé",
       "definicao": "Declaração escrita e organizada daquilo que uma igreja crê. A IPB adota a Confissão de Fé de Westminster.",
-      "referencias": []
+      "referencias": [
+        "ipb-constituicao",
+        "ipjg-origens"
+      ]
     },
     {
       "termo": "Contrarreforma",
       "definicao": "Reação da Igreja Católica à Reforma Protestante, com o Concílio de Trento e novas ordens religiosas, como os jesuítas.",
-      "referencias": []
+      "referencias": [
+        "whe-contrarreforma"
+      ]
     },
     {
       "termo": "Huguenotes",
-      "definicao": "Nome dado aos protestantes calvinistas franceses. Foram perseguidos na Noite de São Bartolomeu e protegidos por um tempo pelo Edito de Nantes.",
-      "referencias": []
+      "definicao": "Nome dado aos reformados (calvinistas) franceses. Foram massacrados na Noite de São Bartolomeu (1572), e as guerras religiosas na França só terminaram com o Edito de Nantes (1598).",
+      "referencias": [
+        "ipjg-origens",
+        "whe-sao-bartolomeu"
+      ]
     },
     {
       "termo": "Indulgência",
       "definicao": "Na doutrina católica, perdão de penas temporais pelos pecados. A venda de indulgências foi o estopim das 95 teses de Lutero.",
-      "referencias": []
+      "referencias": [
+        "whe-indulgencia"
+      ]
     },
     {
       "termo": "Lolardos",
-      "definicao": "Seguidores de John Wyclif na Inglaterra, que pregavam a Bíblia na língua do povo.",
-      "referencias": []
+      "definicao": "Seguidores de John Wyclif na Inglaterra, que o ajudaram a traduzir a Bíblia para o inglês e espalharam suas ideias.",
+      "referencias": [
+        "whe-wycliffe"
+      ]
     },
     {
       "termo": "Papado",
-      "definicao": "O governo da Igreja Católica Romana pelo bispo de Roma, o papa.",
-      "referencias": []
+      "definicao": "O governo da Igreja Católica Romana pelo papa, tido como sucessor de Pedro e chefe da igreja.",
+      "referencias": [
+        "whe-unam-sanctam"
+      ]
     },
     {
       "termo": "Presbitério",
       "definicao": "No governo presbiteriano, o concílio formado por pastores e presbíteros de uma região, que supervisiona as igrejas locais.",
-      "referencias": []
+      "referencias": [
+        "ipb-constituicao"
+      ]
     },
     {
       "termo": "Puritanismo",
-      "definicao": "Movimento inglês dos séculos XVI e XVII que buscava purificar a Igreja da Inglaterra segundo as Escrituras. Os puritanos tiveram papel central na Assembleia de Westminster.",
-      "referencias": []
+      "definicao": "Movimento protestante inglês que buscava purificar a Igreja da Inglaterra das práticas católicas. Um parlamento puritano convocou a Assembleia de Westminster (1643).",
+      "referencias": [
+        "whe-puritanos",
+        "ipjg-origens"
+      ]
     },
     {
       "termo": "Reformado",
-      "definicao": "Tradição protestante ligada a Zuínglio, Calvino e seus sucessores, à qual pertencem as igrejas presbiterianas.",
-      "referencias": []
+      "definicao": "Tradição protestante iniciada por Zuínglio e continuada por Calvino. Dela vêm as igrejas reformadas e presbiterianas, entre elas a IPB.",
+      "referencias": [
+        "ipjg-origens",
+        "ligonier-reformada",
+        "ipb-sobre-pagina"
+      ]
     },
     {
       "termo": "Septuaginta",
-      "definicao": "Tradução grega do Antigo Testamento feita em Alexandria a partir do século III a.C., muito usada pelos primeiros cristãos.",
-      "referencias": []
+      "definicao": "Tradução grega das Escrituras hebraicas feita em Alexandria, encomendada por Ptolomeu II (285–247 a.C.), e usada pelos escritores dos Evangelhos.",
+      "referencias": [
+        "whe-antigo-testamento"
+      ]
     },
     {
       "termo": "Sínodo",
-      "definicao": "Concílio que reúne vários presbitérios. Na IPB, acima dos sínodos está o Supremo Concílio.",
-      "referencias": []
+      "definicao": "Concílio de ministros e presbíteros que representam os presbitérios de uma região. Na IPB, acima dos sínodos está o Supremo Concílio.",
+      "referencias": [
+        "ipb-constituicao"
+      ]
     }
   ]
 }
