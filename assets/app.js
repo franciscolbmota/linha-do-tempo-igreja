@@ -56,13 +56,14 @@
     const [base, trecho] = chave.split(':');
     const f = dados.fontes[base];
     if (!f) return { texto: chave, url: '' };
+    const impresso = !!f.impresso;
     const texto = typeof f === 'string' ? f : f.texto;
     let url = typeof f === 'string' ? '' : f.url;
     if (trecho) {
       if (base === 'biblia-ara') url = linkBiblia(trecho) || url;
-      return { texto: texto + ' ' + trecho + '.', url };
+      return { texto: texto + ' ' + trecho + '.', url, impresso };
     }
-    return { texto, url };
+    return { texto, url, impresso };
   };
   const itemReferencia = (chave) => {
     const r = referencia(chave);
@@ -74,6 +75,8 @@
       a.rel = 'noopener';
       a.setAttribute('aria-label', 'Abrir fonte (abre em nova aba)');
       li.append(a);
+    } else if (r.impresso) {
+      li.append(el('em', null, '(obra impressa)'));
     } else {
       li.append(el('em', null, '(link a definir)'));
     }
@@ -434,6 +437,7 @@
       });
       const ol = el('ol', 'p-refs');
       pp.referencias.forEach((r) => ol.append(itemReferencia(r)));
+      if (!pp.referencias.length) ol.append(el('li', null, 'Fonte a localizar.'));
       if (pp.imagem) ol.append(el('li', 'credito', 'Imagem: ' + pp.imagem.credito));
       corpo.append(evs, ol, el('span', 'status', ROTULO[pp.revisao] || 'Não revisado'));
       art.append(corpo);
@@ -450,6 +454,7 @@
       dd.append(el('p', null, g.definicao));
       const ol = el('ol', 'p-refs');
       g.referencias.forEach((r) => ol.append(itemReferencia(r)));
+      if (!g.referencias.length) ol.append(el('li', null, 'Fonte a localizar.'));
       dd.append(ol);
       dl.append(dt, dd);
     });

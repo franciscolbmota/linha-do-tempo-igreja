@@ -41,7 +41,8 @@ Todo o conteúdo fica em `dados/eventos.json`. Cada evento tem esta forma:
 ```
 
 - As referências apontam para as chaves de `fontes`, no início do arquivo. Cada fonte tem `texto` (a referência no formato ABNT) e `url` (o link). Para citar um trecho, use `chave:trecho`, como `biblia-ara:Gênesis 1–2`: o site cria o link direto para o capítulo na ARA.
-- O material tirado da Wikipédia cita o próprio artigo (`wikipedia-reforma`) e as notas da bibliografia que o artigo usa (`wp-<número da nota>`).
+- Artigos da Wikipédia não entram como referência (decidido em 19/12/2026). Ficam só as obras que eles citam (chaves `wp-N`, `wpa-N`, `wps-N`, `wpc-N`); obras impressas sem link têm `"impresso": true`.
+- Fontes da web com data de acesso: o link é testado; se abre, a data é atualizada; se não abre, a fonte sai.
 - Depois de estudar e confirmar um item, troque `nao_revisado` por `revisado`. A caixa e a lista de revisão do site se atualizam sozinhas.
 - Um evento sem nenhuma referência aparece com borda tracejada, porque a fonte ainda não foi localizada.
 

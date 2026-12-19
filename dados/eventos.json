@@ -1,5 +1,5 @@
 {
-  "versao": 6,
+  "versao": 7,
   "atualizado": "2026-12-19",
   "tipos": {
     "biblia": {
@@ -32,253 +32,103 @@
       "texto": "BÍBLIA. Português. Bíblia Sagrada: Almeida Revista e Atualizada. 2. ed. Barueri: Sociedade Bíblica do Brasil, 1993.",
       "url": "https://www.bibliaonline.com.br/ara"
     },
-    "calendario-judaico": {
-      "texto": "Cronologia do calendário judaico (Anno Mundi, AM), a partir das idades em Gênesis 5 e 11 (texto massorético), conforme a tradição do Seder Olam Rabbah. Conversão para a.C. aproximada. Fonte externa à IPB.",
-      "url": "https://pt.wikipedia.org/wiki/Calend%C3%A1rio_judaico"
-    },
-    "wikipedia-reforma": {
-      "texto": "REFORMA Protestante. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 2 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Reforma_Protestante. Acesso em: 14 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante"
-    },
     "wp-3": {
-      "texto": "FAHLBUSCH, Erwin; BROMILEY, Geoffrey William. The Encyclopedia of Christianity. v. 3. Grand Rapids: Eerdmans, 2003. p. 362. (Citado na Wikipédia, nota 3.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-3"
+      "texto": "FAHLBUSCH, Erwin; BROMILEY, Geoffrey William. The Encyclopedia of Christianity. v. 3. Grand Rapids: Eerdmans, 2003. p. 362.",
+      "url": "",
+      "impresso": true
     },
     "wp-62": {
-      "texto": "BECKER, Sascha O.; HSIAO, Yuan; PFAFF, Steven; RUBIN, Jared. Multiplex Network Ties and the Spatial Diffusion of Radical Innovations: Martin Luther’s Leadership in the Early Reformation. American Sociological Review, v. 85, p. 857–894, 2020. DOI: 10.1177/0003122420948059. (Citado na Wikipédia, nota 62.)",
+      "texto": "BECKER, Sascha O.; HSIAO, Yuan; PFAFF, Steven; RUBIN, Jared. Multiplex Network Ties and the Spatial Diffusion of Radical Innovations: Martin Luther’s Leadership in the Early Reformation. American Sociological Review, v. 85, p. 857–894, 2020. DOI: 10.1177/0003122420948059.",
       "url": "https://doi.org/10.1177/0003122420948059"
     },
     "wp-63": {
-      "texto": "MONERGISMO. As 95 teses de Lutero. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 63.)",
+      "texto": "MONERGISMO. As 95 Teses de Martinho Lutero. Cópia arquivada em 23 nov. 2025. Acesso em: 19 dez. 2026.",
       "url": "https://web.archive.org/web/20251123060540/http://www.monergismo.com/textos/credos/lutero_teses.htm"
     },
     "wp-64": {
-      "texto": "FOLHA ONLINE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 64.)",
-      "url": "https://web.archive.org/web/20250808191717/http://www1.folha.uol.com.br/folha/dw/ult1908u446354.shtml"
+      "texto": "DEUTSCHE WELLE. Wittenberg celebra 500 anos do início da Reforma Protestante. Folha de S.Paulo, 18 set. 2008. Cópia arquivada em 13 abr. 2025. Acesso em: 19 dez. 2026.",
+      "url": "https://web.archive.org/web/20250413055154/https://www1.folha.uol.com.br/dw/2008/09/446354-wittenberg-celebra-500-anos-do-inicio-da-reforma-protestante.shtml"
     },
     "wp-71": {
-      "texto": "DW-WORLD. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 71.)",
+      "texto": "DEUTSCHE WELLE. 1525: Fim da Guerra dos Camponeses. Calendário Histórico. Cópia arquivada em 15 mar. 2009. Acesso em: 19 dez. 2026.",
       "url": "https://web.archive.org/web/20090315112055/http://www.dw-world.de/dw/article/0,2144,542971,00.html"
     },
-    "wp-88": {
-      "texto": "PORTAL MACKENZIE. Acesso em: 13 out. 2008 (cópia arquivada). (Citado na Wikipédia, nota 88.)",
-      "url": "https://web.archive.org/web/20090315055411/http://www.mackenzie.br/7058.98.html"
-    },
     "wp-109": {
-      "texto": "HEUSSI, Karl. Kompendium der Kirchengeschichte. 11. ed. Tübingen, 1956. p. 317–319, 325–326. (Citado na Wikipédia, nota 109.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-109"
+      "texto": "HEUSSI, Karl. Kompendium der Kirchengeschichte. 11. ed. Tübingen, 1956. p. 317–319, 325–326.",
+      "url": "",
+      "impresso": true
     },
     "wp-123": {
-      "texto": "ARMSTRONG, Alastair. France 1500–1715. Heinemann, 2003. p. 70–71. ISBN 0-435-32751-8. (Citado na Wikipédia, nota 123.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-123"
+      "texto": "ARMSTRONG, Alastair. France 1500–1715. Heinemann, 2003. p. 70–71. ISBN 0-435-32751-8.",
+      "url": "",
+      "impresso": true
     },
     "wp-124": {
-      "texto": "ENCYCLOPAEDIA BRITANNICA. Saint Bartholomew’s Day, Massacre of. Deluxe Edition. Chicago, 2008. (Citado na Wikipédia, nota 124.)",
-      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante#cite_note-124"
+      "texto": "ENCYCLOPAEDIA BRITANNICA. Saint Bartholomew’s Day, Massacre of. Deluxe Edition. Chicago, 2008.",
+      "url": "",
+      "impresso": true
     },
     "matos-historia-ipb": {
-      "texto": "MATOS, Alderi Souza de. História da Igreja Presbiteriana do Brasil: o que é IPB. Rio de Janeiro: Catedral Presbiteriana do Rio de Janeiro, [s.d.]. PDF. Acesso em: 14 dez. 2026.",
+      "texto": "MATOS, Alderi Souza de. História da Igreja Presbiteriana do Brasil: o que é IPB. Rio de Janeiro: Catedral Presbiteriana do Rio de Janeiro, [s.d.]. PDF. Acesso em: 19 dez. 2026.",
       "url": "https://www.catedralrio.org.br/wp-content/uploads/2019/08/Hist%C3%B3ria-da-IPB1.pdf"
     },
     "ipjg-historia": {
-      "texto": "MATOS, Alderi Souza de. História do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 14 dez. 2026.",
+      "texto": "MATOS, Alderi Souza de. História do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 19 dez. 2026.",
       "url": "https://ipjardimguanabara.org/historia-do-presbiterianismo/"
     },
     "ipjg-origens": {
-      "texto": "MATOS, Alderi Souza de. Origens históricas do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 14 dez. 2026.",
+      "texto": "MATOS, Alderi Souza de. Origens históricas do presbiterianismo. Igreja Presbiteriana do Jardim Guanabara, 14 jun. 2016. Acesso em: 19 dez. 2026.",
       "url": "https://ipjardimguanabara.org/origens-historicas-do-presbiterianismo/"
     },
     "cpaj-norte-americano": {
-      "texto": "CENTRO PRESBITERIANO DE PÓS-GRADUAÇÃO ANDREW JUMPER. O presbiterianismo norte-americano. São Paulo: Mackenzie, [s.d.]. Acesso em: 14 dez. 2026.",
+      "texto": "CENTRO PRESBITERIANO DE PÓS-GRADUAÇÃO ANDREW JUMPER. O presbiterianismo norte-americano. São Paulo: Mackenzie, [s.d.]. Acesso em: 19 dez. 2026.",
       "url": "https://cpaj.mackenzie.br/recursos/historia-de-igreja/artigo?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=24323&cHash=b975e600e180bcc28e74acf2c4c2d42c"
     },
     "gerber-twopathways": {
-      "texto": "GERBER, Jacob. A Brief History of Presbyterianism. Two Pathways, 18 jan. 2022. Acesso em: 14 dez. 2026.",
+      "texto": "GERBER, Jacob. A Brief History of Presbyterianism. Two Pathways, 18 jan. 2022. Acesso em: 19 dez. 2026.",
       "url": "https://www.twopathways.org/p/a-brief-history-of-presbyterianism"
     },
-    "wikipedia-presbiterianismo": {
-      "texto": "PRESBITERIANISMO. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 5 dez. 2026. Disponível em: https://pt.wikipedia.org/wiki/Presbiterianismo. Acesso em: 14 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Presbiterianismo"
-    },
-    "wikipedia-alexandre": {
-      "texto": "ALEXANDRE, O GRANDE. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 16 ago. 2026. Disponível em: https://pt.wikipedia.org/wiki/Alexandre,_o_Grande. Acesso em: 15 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande"
-    },
     "wpa-72": {
-      "texto": "ARRIANO. Anábase de Alexandre, II.16–24. Edição de 1976. (Citado na Wikipédia, Alexandre, o Grande, nota 72.)",
-      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande#cite_note-72"
+      "texto": "ARRIANO. Anábase de Alexandre, II.16–24.",
+      "url": "",
+      "impresso": true
     },
     "wpa-75": {
-      "texto": "FLÁVIO JOSEFO. Antiguidades Judaicas, XI, 8, 5 (§ 337). (Citado na Wikipédia, Alexandre, o Grande, nota 75.)",
-      "url": "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande#cite_note-75"
-    },
-    "wikipedia-septuaginta": {
-      "texto": "SEPTUAGINTA. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 9 nov. 2026. Disponível em: https://pt.wikipedia.org/wiki/Septuaginta. Acesso em: 15 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
+      "texto": "FLÁVIO JOSEFO. Antiguidades Judaicas, XI, 8, 5 (§ 337).",
+      "url": "",
+      "impresso": true
     },
     "wps-8": {
-      "texto": "GREENSPOON, Leonard J. Septuagint. Oxford Bibliographies in Biblical Studies, 13 set. 2010. DOI: 10.1093/obo/9780195393361-0097. (Citado na Wikipédia, Septuaginta.)",
+      "texto": "GREENSPOON, Leonard J. Septuagint. Oxford Bibliographies in Biblical Studies, 13 set. 2010. DOI: 10.1093/obo/9780195393361-0097.",
       "url": "https://doi.org/10.1093/obo/9780195393361-0097"
     },
     "wps-4": {
-      "texto": "PETRUZZELLO, Melissa. Septuagint. Encyclopædia Britannica. Chicago, 3 nov. 2022. (Citado na Wikipédia, Septuaginta.)",
+      "texto": "PETRUZZELLO, Melissa. Septuagint. Encyclopædia Britannica. Chicago, 3 nov. 2022.",
       "url": "https://www.britannica.com/topic/Septuagint"
     },
     "wps-10": {
-      "texto": "TOV, Emanuel. The Septuagint. In: MULDER, Martin Jan; SYSLING, Harry (org.). Mikra: text, translation, reading, and interpretation of the Hebrew Bible in ancient Judaism and early Christianity. 1988. (Citado na Wikipédia, Septuaginta.)",
-      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
-    },
-    "wikipedia-hasmoniana": {
-      "texto": "REVOLTA HASMONIANA. In: WIKIPÉDIA: a enciclopédia livre. Última edição em 11 out. 2026. Disponível em: https://pt.wikipedia.org/wiki/Revolta_Hasmoniana. Acesso em: 15 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Revolta_Hasmoniana"
-    },
-    "wikipedia-cerco-63": {
-      "texto": "CERCO DE JERUSALÉM (63 A.C.). In: WIKIPÉDIA: a enciclopédia livre. Última edição em 7 set. 2025. Disponível em: https://pt.wikipedia.org/wiki/Cerco_de_Jerusalém_(63_a.C.). Acesso em: 15 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+      "texto": "TOV, Emanuel. The Septuagint. In: MULDER, Martin Jan; SYSLING, Harry (org.). Mikra: text, translation, reading, and interpretation of the Hebrew Bible in ancient Judaism and early Christianity. 1988.",
+      "url": "",
+      "impresso": true
     },
     "wpc-1": {
-      "texto": "SARTRE, Maurice. The Middle East under Rome. 2005. p. 40–42. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 1.)",
-      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+      "texto": "SARTRE, Maurice. The Middle East under Rome. 2005. p. 40–42.",
+      "url": "",
+      "impresso": true
     },
     "wpc-2": {
-      "texto": "MALAMAT, Abraham; BEN-SASSON, Haim Hillel. A History of the Jewish People. 1976. p. 222–224. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 2.)",
-      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+      "texto": "MALAMAT, Abraham; BEN-SASSON, Haim Hillel. A History of the Jewish People. 1976. p. 222–224.",
+      "url": "",
+      "impresso": true
     },
     "wpc-5": {
-      "texto": "ROCCA, Samuel. The Forts of Judaea 168 BC–AD 73. 2008. p. 44–46. (Citado na Wikipédia, Cerco de Jerusalém (63 a.C.), nota 5.)",
-      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Jerusal%C3%A9m_(63_a.C.)"
+      "texto": "ROCCA, Samuel. The Forts of Judaea 168 BC–AD 73. 2008. p. 44–46.",
+      "url": "",
+      "impresso": true
     },
     "ipb-sobre": {
-      "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Dados de 2022. Disponível em: https://www.ipb.org.br/sobre-a-ipb.php. Acesso em: 15 dez. 2026.",
-      "url": "https://www.ipb.org.br/sobre-a-ipb.php"
-    },
-    "wiki-agostinho": {
-      "texto": "AGOSTINHO DE HIPONA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Agostinho_de_Hipona. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Agostinho_de_Hipona"
-    },
-    "wiki-avinhao": {
-      "texto": "PAPADO DE AVINHÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papado_de_Avinhão. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Papado_de_Avinh%C3%A3o"
-    },
-    "wiki-wycliffe": {
-      "texto": "JOHN WYCLIFFE. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/John_Wycliffe. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/John_Wycliffe"
-    },
-    "wiki-constanca": {
-      "texto": "CONCÍLIO DE CONSTANÇA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Concílio_de_Constança. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_de_Constan%C3%A7a"
-    },
-    "wiki-conceicao": {
-      "texto": "JOSÉ MANUEL DA CONCEIÇÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/José_Manuel_da_Conceição. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Manuel_da_Concei%C3%A7%C3%A3o"
-    },
-    "wiki-abraao": {
-      "texto": "ABRAÃO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Abraão. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Abra%C3%A3o"
-    },
-    "wiki-moises": {
-      "texto": "MOISÉS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Moisés. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Mois%C3%A9s"
-    },
-    "wiki-davi": {
-      "texto": "DAVID. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/David. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/David"
-    },
-    "wiki-paulo": {
-      "texto": "PAULO DE TARSO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Paulo_de_Tarso. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Paulo_de_Tarso"
-    },
-    "wiki-constantino": {
-      "texto": "CONSTANTINO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Constantino. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Constantino"
-    },
-    "wiki-gregorio": {
-      "texto": "PAPA GREGÓRIO I. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papa_Gregório_I. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Papa_Greg%C3%B3rio_I"
-    },
-    "wiki-hus": {
-      "texto": "JAN HUS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Jan_Hus. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Jan_Hus"
-    },
-    "wiki-lutero": {
-      "texto": "MARTINHO LUTERO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Martinho_Lutero. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Martinho_Lutero"
-    },
-    "wiki-calvino": {
-      "texto": "JOÃO CALVINO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/João_Calvino. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Calvino"
-    },
-    "wiki-knox": {
-      "texto": "JOHN KNOX. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/John_Knox. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/John_Knox"
-    },
-    "wiki-simonton": {
-      "texto": "ASHBEL GREEN SIMONTON. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Ashbel_Green_Simonton. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Ashbel_Green_Simonton"
-    },
-    "wiki-presbiterio": {
-      "texto": "PRESBITÉRIO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Presbitério. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Presbit%C3%A9rio"
-    },
-    "wiki-sinodo": {
-      "texto": "SÍNODO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Sínodo. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/S%C3%ADnodo"
-    },
-    "wiki-concilio": {
-      "texto": "CONCÍLIO ECUMÉNICO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Concílio_ecuménico. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_ecum%C3%A9nico"
-    },
-    "wiki-confissao": {
-      "texto": "CONFISSÃO DE FÉ. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Confissão_de_fé. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Confiss%C3%A3o_de_f%C3%A9"
-    },
-    "wiki-catecismo": {
-      "texto": "CATECISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Catecismo. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Catecismo"
-    },
-    "wiki-contrarreforma": {
-      "texto": "CONTRARREFORMA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Contrarreforma. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Contrarreforma"
-    },
-    "wiki-indulgencia": {
-      "texto": "INDULGÊNCIA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Indulgência. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Indulg%C3%AAncia"
-    },
-    "wiki-cisma": {
-      "texto": "CISMA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cisma. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Cisma"
-    },
-    "wiki-papado": {
-      "texto": "PAPADO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Papado. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Papado"
-    },
-    "wiki-septuaginta-g": {
-      "texto": "SEPTUAGINTA. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Septuaginta. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Septuaginta"
-    },
-    "wiki-reformado": {
-      "texto": "CRISTIANISMO REFORMADO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cristianismo_Reformado. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Cristianismo_Reformado"
-    },
-    "wiki-lollardismo": {
-      "texto": "LOLLARDISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Lollardismo. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Lollardismo"
-    },
-    "wiki-huguenotes": {
-      "texto": "HUGUENOTES. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Huguenotes. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Huguenotes"
-    },
-    "wiki-anno-mundi": {
-      "texto": "ANNO MUNDI. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Anno_Mundi. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Anno_Mundi"
-    },
-    "wiki-cinco-solas": {
-      "texto": "CINCO SOLAS. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Cinco_solas. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Cinco_solas"
-    },
-    "wiki-puritanismo": {
-      "texto": "PURITANISMO. In: WIKIPÉDIA: a enciclopédia livre. Disponível em: https://pt.wikipedia.org/wiki/Puritanismo. Acesso em: 19 dez. 2026.",
-      "url": "https://pt.wikipedia.org/wiki/Puritanismo"
+      "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Dados de 2022. Disponível em: https://www.ipb.org.br/sobre-a-ipb. Acesso em: 19 dez. 2026.",
+      "url": "https://www.ipb.org.br/sobre-a-ipb"
     }
   },
   "periodos": [
@@ -304,8 +154,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 1–2",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 1–2"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -338,8 +187,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 3",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 3"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -372,8 +220,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 4",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 4"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -402,8 +249,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 5",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 5"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -436,8 +282,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 6–8",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 6–8"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -470,8 +315,7 @@
             "Sem correspondência datável na história secular."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 9",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 9"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -504,8 +348,7 @@
             "Surgimento das primeiras cidades na Mesopotâmia (aproximação a validar)."
           ],
           "referencias": [
-            "biblia-ara:Gênesis 11",
-            "calendario-judaico"
+            "biblia-ara:Gênesis 11"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1594,7 +1437,6 @@
             "Aristóteles em Atenas."
           ],
           "referencias": [
-            "wikipedia-alexandre",
             "wpa-72",
             "wpa-75",
             "biblia-ara:Daniel 8"
@@ -1630,7 +1472,6 @@
             "Biblioteca de Alexandria em seu auge."
           ],
           "referencias": [
-            "wikipedia-septuaginta",
             "wps-8",
             "wps-4",
             "wps-10"
@@ -1662,7 +1503,6 @@
             "Roma derrota Cartago (146 a.C.)."
           ],
           "referencias": [
-            "wikipedia-hasmoniana",
             "biblia-ara:Daniel 11",
             "biblia-ara:João 10"
           ],
@@ -1697,7 +1537,6 @@
             "Júlio César em ascensão em Roma."
           ],
           "referencias": [
-            "wikipedia-cerco-63",
             "wpc-1",
             "wpc-2",
             "wpc-5"
@@ -2101,8 +1940,7 @@
             "Jerônimo trabalha na Vulgata Latina, concluída em 405."
           ],
           "referencias": [
-            "ipb-linha-do-tempo",
-            "wiki-agostinho"
+            "ipb-linha-do-tempo"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": true,
@@ -2326,8 +2164,7 @@
             "Começa a Guerra dos Cem Anos entre Inglaterra e França (1337)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo",
-            "wiki-avinhao"
+            "ipb-linha-do-tempo"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2360,8 +2197,7 @@
             "A peste negra continua a atingir a Europa desde 1347."
           ],
           "referencias": [
-            "ipb-linha-do-tempo",
-            "wiki-wycliffe"
+            "ipb-linha-do-tempo"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2394,8 +2230,7 @@
             "Batalha de Azincourt (1415), na Guerra dos Cem Anos."
           ],
           "referencias": [
-            "ipb-linha-do-tempo",
-            "wiki-constanca"
+            "ipb-linha-do-tempo"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2544,7 +2379,7 @@
             "mundo": "revisado",
             "referencias": "revisado"
           },
-          "notasRevisao": "Revisado por Francisco (19/12/2026): resumo reescrito por ele, ícone trocado por uma marreta e referência da Wikipédia retirada; data, eventos do mundo e demais referências confirmados."
+          "notasRevisao": "Revisado por Francisco (19/12/2026): resumo reescrito por ele, ícone trocado por uma marreta e primeira referência retirada; data, eventos do mundo e demais referências confirmados."
         },
         {
           "id": "dieta-de-worms",
@@ -2566,7 +2401,6 @@
             "Hernán Cortés conquista Tenochtitlán (1521)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "wp-3"
           ],
           "referenciasMundo": [],
@@ -2599,9 +2433,7 @@
           "mundo": [
             "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
           ],
-          "referencias": [
-            "wikipedia-reforma"
-          ],
+          "referencias": [],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -2633,7 +2465,6 @@
             "Cerco otomano de Viena (1529)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "ipjg-historia"
           ],
           "referenciasMundo": [],
@@ -2663,7 +2494,6 @@
             "Expedição de Martim Afonso de Sousa ao Brasil (1530–1532)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "wp-71"
           ],
           "referenciasMundo": [],
@@ -2759,9 +2589,7 @@
           "mundo": [
             "Fundação de Salvador, primeira capital do Brasil, e chegada dos jesuítas (1549)."
           ],
-          "referencias": [
-            "wikipedia-reforma"
-          ],
+          "referencias": [],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -2771,7 +2599,7 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": "Resumo escrito por Francisco (14/12/2026). Data sustentada pelo artigo da Wikipédia; a nota que a Wikipédia usa neste trecho trata de outro assunto e foi retirada."
+          "notasRevisao": "Resumo escrito por Francisco (14/12/2026)."
         },
         {
           "id": "calvinistas-na-guanabara",
@@ -2789,7 +2617,6 @@
             "Fundação da França Antártica no Rio de Janeiro (1555)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "ipjg-historia"
           ],
           "referenciasMundo": [],
@@ -2882,11 +2709,8 @@
             "Mem de Sá ataca a França Antártica (1560)."
           ],
           "referencias": [
-            "wikipedia-reforma",
-            "wp-88",
             "ipjg-origens",
-            "gerber-twopathways",
-            "wikipedia-presbiterianismo"
+            "gerber-twopathways"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2919,7 +2743,6 @@
             "Batalha de Lepanto (1571)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "wp-123",
             "wp-124",
             "ipjg-historia",
@@ -3020,7 +2843,6 @@
             "Guerra dos Trinta Anos na Europa (1618–1648)."
           ],
           "referencias": [
-            "wikipedia-reforma",
             "ipjg-historia"
           ],
           "referenciasMundo": [
@@ -3055,8 +2877,7 @@
           "referencias": [
             "matos-historia-ipb",
             "ipjg-historia",
-            "ipjg-origens",
-            "wikipedia-presbiterianismo"
+            "ipjg-origens"
           ],
           "referenciasMundo": [
             "wp-109"
@@ -3304,8 +3125,7 @@
             "O Brasil está em guerra contra o Paraguai."
           ],
           "referencias": [
-            "ipjg-historia",
-            "wiki-conceicao"
+            "ipjg-historia"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -3655,8 +3475,7 @@
         "sacrificio-de-isaque"
       ],
       "referencias": [
-        "biblia-ara:Gênesis 12–25",
-        "wiki-abraao"
+        "biblia-ara:Gênesis 12–25"
       ],
       "revisao": "nao_revisado"
     },
@@ -3678,8 +3497,7 @@
         "quarenta-anos-no-deserto"
       ],
       "referencias": [
-        "biblia-ara:Êxodo 3",
-        "wiki-moises"
+        "biblia-ara:Êxodo 3"
       ],
       "revisao": "nao_revisado"
     },
@@ -3697,8 +3515,7 @@
         "reinado-de-davi"
       ],
       "referencias": [
-        "biblia-ara:2 Samuel 7",
-        "wiki-davi"
+        "biblia-ara:2 Samuel 7"
       ],
       "revisao": "nao_revisado"
     },
@@ -3716,8 +3533,7 @@
         "perseguicao-de-nero"
       ],
       "referencias": [
-        "biblia-ara:Atos 9",
-        "wiki-paulo"
+        "biblia-ara:Atos 9"
       ],
       "revisao": "nao_revisado"
     },
@@ -3732,8 +3548,7 @@
         "concilio-de-niceia"
       ],
       "referencias": [
-        "ipb-linha-do-tempo",
-        "wiki-constantino"
+        "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
     },
@@ -3750,8 +3565,7 @@
         "conversao-de-agostinho"
       ],
       "referencias": [
-        "ipb-linha-do-tempo",
-        "wiki-agostinho"
+        "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
     },
@@ -3768,8 +3582,7 @@
         "gregorio-magno"
       ],
       "referencias": [
-        "ipb-linha-do-tempo",
-        "wiki-gregorio"
+        "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
     },
@@ -3787,8 +3600,7 @@
         "concilio-de-constanca"
       ],
       "referencias": [
-        "ipb-linha-do-tempo",
-        "wiki-wycliffe"
+        "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
     },
@@ -3806,8 +3618,7 @@
         "execucao-de-hus"
       ],
       "referencias": [
-        "ipb-linha-do-tempo",
-        "wiki-hus"
+        "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
     },
@@ -3826,8 +3637,7 @@
         "novo-testamento-de-lutero"
       ],
       "referencias": [
-        "wikipedia-reforma",
-        "wiki-lutero"
+        "ipjg-historia"
       ],
       "revisao": "nao_revisado"
     },
@@ -3847,8 +3657,7 @@
         "academia-de-genebra"
       ],
       "referencias": [
-        "ipjg-origens",
-        "wiki-calvino"
+        "ipjg-origens"
       ],
       "revisao": "nao_revisado"
     },
@@ -3865,8 +3674,7 @@
         "reforma-na-escocia"
       ],
       "referencias": [
-        "ipjg-origens",
-        "wiki-knox"
+        "ipjg-origens"
       ],
       "revisao": "nao_revisado"
     },
@@ -3888,8 +3696,7 @@
         "morte-de-simonton"
       ],
       "referencias": [
-        "ipjg-historia",
-        "wiki-simonton"
+        "ipjg-historia"
       ],
       "revisao": "nao_revisado"
     },
@@ -3902,8 +3709,7 @@
         "primeiro-presbiterio"
       ],
       "referencias": [
-        "ipjg-historia",
-        "wiki-conceicao"
+        "ipjg-historia"
       ],
       "revisao": "nao_revisado"
     }
@@ -3912,115 +3718,82 @@
     {
       "termo": "Anno Mundi (AM)",
       "definicao": "\"Ano do mundo\": contagem de anos a partir da criação, usada no calendário judaico. O site usa essa contagem antes de Abraão.",
-      "referencias": [
-        "calendario-judaico",
-        "wiki-anno-mundi"
-      ]
+      "referencias": []
     },
     {
       "termo": "Catecismo",
       "definicao": "Resumo da fé em perguntas e respostas, para ensino. A IPB adota o Catecismo Maior e o Breve Catecismo de Westminster.",
-      "referencias": [
-        "wiki-catecismo"
-      ]
+      "referencias": []
     },
     {
       "termo": "Cinco solas",
       "definicao": "Lemas da Reforma: somente a Escritura, somente a graça, somente a fé, somente Cristo e somente a Deus a glória.",
-      "referencias": [
-        "wiki-cinco-solas"
-      ]
+      "referencias": []
     },
     {
       "termo": "Cisma",
       "definicao": "Divisão dentro da igreja, quando um grupo rompe a comunhão com outro. Exemplos: o Cisma de 1054 e o Grande Cisma Papal (1378–1417).",
-      "referencias": [
-        "wiki-cisma"
-      ]
+      "referencias": []
     },
     {
       "termo": "Concílio",
       "definicao": "Reunião de líderes da igreja para decidir questões de doutrina e disciplina. Os concílios ecumênicos, como Niceia e Calcedônia, reuniam a igreja de todo o império.",
-      "referencias": [
-        "wiki-concilio"
-      ]
+      "referencias": []
     },
     {
       "termo": "Confissão de fé",
       "definicao": "Declaração escrita e organizada daquilo que uma igreja crê. A IPB adota a Confissão de Fé de Westminster.",
-      "referencias": [
-        "wiki-confissao"
-      ]
+      "referencias": []
     },
     {
       "termo": "Contrarreforma",
       "definicao": "Reação da Igreja Católica à Reforma Protestante, com o Concílio de Trento e novas ordens religiosas, como os jesuítas.",
-      "referencias": [
-        "wiki-contrarreforma"
-      ]
+      "referencias": []
     },
     {
       "termo": "Huguenotes",
       "definicao": "Nome dado aos protestantes calvinistas franceses. Foram perseguidos na Noite de São Bartolomeu e protegidos por um tempo pelo Edito de Nantes.",
-      "referencias": [
-        "wiki-huguenotes"
-      ]
+      "referencias": []
     },
     {
       "termo": "Indulgência",
       "definicao": "Na doutrina católica, perdão de penas temporais pelos pecados. A venda de indulgências foi o estopim das 95 teses de Lutero.",
-      "referencias": [
-        "wiki-indulgencia"
-      ]
+      "referencias": []
     },
     {
       "termo": "Lolardos",
       "definicao": "Seguidores de John Wyclif na Inglaterra, que pregavam a Bíblia na língua do povo.",
-      "referencias": [
-        "wiki-lollardismo"
-      ]
+      "referencias": []
     },
     {
       "termo": "Papado",
       "definicao": "O governo da Igreja Católica Romana pelo bispo de Roma, o papa.",
-      "referencias": [
-        "wiki-papado"
-      ]
+      "referencias": []
     },
     {
       "termo": "Presbitério",
       "definicao": "No governo presbiteriano, o concílio formado por pastores e presbíteros de uma região, que supervisiona as igrejas locais.",
-      "referencias": [
-        "wiki-presbiterio"
-      ]
+      "referencias": []
     },
     {
       "termo": "Puritanismo",
       "definicao": "Movimento inglês dos séculos XVI e XVII que buscava purificar a Igreja da Inglaterra segundo as Escrituras. Os puritanos tiveram papel central na Assembleia de Westminster.",
-      "referencias": [
-        "wiki-puritanismo"
-      ]
+      "referencias": []
     },
     {
       "termo": "Reformado",
       "definicao": "Tradição protestante ligada a Zuínglio, Calvino e seus sucessores, à qual pertencem as igrejas presbiterianas.",
-      "referencias": [
-        "wiki-reformado"
-      ]
+      "referencias": []
     },
     {
       "termo": "Septuaginta",
       "definicao": "Tradução grega do Antigo Testamento feita em Alexandria a partir do século III a.C., muito usada pelos primeiros cristãos.",
-      "referencias": [
-        "wiki-septuaginta-g"
-      ]
+      "referencias": []
     },
     {
       "termo": "Sínodo",
       "definicao": "Concílio que reúne vários presbitérios. Na IPB, acima dos sínodos está o Supremo Concílio.",
-      "referencias": [
-        "wiki-sinodo"
-      ]
+      "referencias": []
     }
   ]
 }
