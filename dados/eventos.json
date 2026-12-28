@@ -2156,6 +2156,36 @@
       "titulo": "Do nascimento de Jesus até a ascensão da Igreja Romana (312)",
       "eventos": [
         {
+          "id": "anunciacao",
+          "data": "c. 6 a.C.",
+          "titulo": "Anunciação a Maria",
+          "icone": "star",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Nazaré, Galileia",
+            "lat": 32.7,
+            "lon": 35.3
+          },
+          "resumo": "O anjo Gabriel anuncia à virgem Maria, de Nazaré, que ela conceberá pelo Espírito Santo o Filho do Altíssimo. Em sonho, José, seu noivo, é orientado a recebê-la como esposa e a dar ao menino o nome de Jesus. Pouco antes, Isabel concebera João Batista.",
+          "mundo": [
+            "Augusto, primeiro imperador romano (27 a.C.–14 d.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Lucas 1",
+            "biblia-ara:Mateus 1"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "nascimento-de-jesus",
           "data": "c. 6–4 a.C.",
           "titulo": "Nascimento de Jesus",
@@ -2170,7 +2200,7 @@
             "arquivo": "Bernardo_Daddi_001.jpg",
             "credito": "Bernardo Daddi. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Jesus nasce em Belém, no tempo do rei Herodes.",
+          "resumo": "Jesus nasce de Maria em Belém, no tempo do rei Herodes; José, seu esposo, cuida do menino e da mãe.",
           "mundo": [
             "Augusto, primeiro imperador romano (27 a.C.–14 d.C.)."
           ],
@@ -2189,9 +2219,199 @@
           "notasRevisao": ""
         },
         {
+          "id": "batismo-de-jesus",
+          "data": "c. 28",
+          "titulo": "João Batista e o batismo de Jesus",
+          "icone": "wave",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Rio Jordão",
+            "lat": 31.84,
+            "lon": 35.55
+          },
+          "resumo": "No décimo quinto ano de Tibério, João Batista prega no deserto o arrependimento e prepara o caminho do Senhor. Jesus é batizado por ele no Jordão; o Espírito desce como pomba e a voz do Pai o declara Filho amado.",
+          "mundo": [
+            "Pôncio Pilatos governa a Judeia (26–36)."
+          ],
+          "referencias": [
+            "biblia-ara:Lucas 3",
+            "biblia-ara:Mateus 3",
+            "biblia-ara:João 1"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "chamado-dos-doze",
+          "data": "c. 28",
+          "titulo": "Chamado dos doze apóstolos",
+          "icone": "ship",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Mar da Galileia (Cafarnaum)",
+            "lat": 32.88,
+            "lon": 35.575
+          },
+          "resumo": "Junto ao mar da Galileia, Jesus chama os pescadores André, Simão Pedro, Tiago e João, e depois o cobrador de impostos Levi, chamado Mateus. Após uma noite de oração, escolhe doze, entre eles Tomé e Judas Iscariotes, e os chama apóstolos.",
+          "mundo": [
+            "Herodes Antipas governa a Galileia (4 a.C.–39 d.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Marcos 1",
+            "biblia-ara:Mateus 9",
+            "biblia-ara:Lucas 6"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "lazaro-em-betania",
+          "data": "c. 30",
+          "titulo": "Lázaro ressuscitado em Betânia",
+          "icone": "sun",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Betânia, perto de Jerusalém",
+            "lat": 31.77,
+            "lon": 35.26
+          },
+          "resumo": "Em Betânia, Jesus é recebido por Marta, que se ocupa do serviço, enquanto Maria ouve aos seus pés. Quando o irmão delas, Lázaro, morre, Jesus declara: Eu sou a ressurreição e a vida, e o chama do túmulo depois de quatro dias.",
+          "mundo": [
+            "Sejano, prefeito do pretório, domina a política de Roma sob Tibério (até 31)."
+          ],
+          "referencias": [
+            "biblia-ara:Lucas 10",
+            "biblia-ara:João 11",
+            "biblia-ara:João 12"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "ultima-ceia",
+          "data": "30",
+          "titulo": "Última Ceia e prisão de Jesus",
+          "icone": "book",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "resumo": "Na noite da Páscoa, Jesus institui a Ceia com os doze e anuncia que um deles o trairia. Judas Iscariotes, por trinta moedas de prata, o entrega no Getsêmani com um beijo, e Pedro o nega três vezes.",
+          "mundo": [
+            "Caifás é sumo sacerdote em Jerusalém (c. 18–36)."
+          ],
+          "referencias": [
+            "biblia-ara:Mateus 26",
+            "biblia-ara:Lucas 22",
+            "biblia-ara:João 13"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "crucificacao",
+          "data": "30",
+          "titulo": "Julgamento e crucificação",
+          "icone": "cross",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Gólgota, Jerusalém",
+            "lat": 31.778,
+            "lon": 35.23
+          },
+          "resumo": "Pôncio Pilatos, governador romano, não acha culpa em Jesus, mas cede à multidão e o entrega para ser crucificado. Jesus morre no Gólgota; Maria, sua mãe, Maria Madalena e o discípulo amado estão junto à cruz.",
+          "mundo": [
+            "Tibério é imperador romano (14–37)."
+          ],
+          "referencias": [
+            "biblia-ara:Mateus 27",
+            "biblia-ara:Lucas 23",
+            "biblia-ara:João 19"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Peter_Paul_Rubens_-_Christ_on_the_Cross_between_the_Two_Thieves_-_WGA20235.jpg",
+            "credito": "Oficina de Rubens. Domínio público, via Wikimedia Commons."
+          }
+        },
+        {
+          "id": "ressurreicao",
+          "data": "30",
+          "titulo": "Ressurreição de Jesus",
+          "icone": "sun",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém (túmulo vazio)",
+            "lat": 31.778,
+            "lon": 35.23
+          },
+          "resumo": "No primeiro dia da semana, o túmulo está vazio, e Jesus ressuscitado aparece primeiro a Maria Madalena. Depois aparece aos discípulos; Tomé, que exigira ver as marcas dos cravos, confessa: Senhor meu e Deus meu!",
+          "mundo": [
+            "Guangwu restaura a dinastia Han na China (25)."
+          ],
+          "referencias": [
+            "biblia-ara:Mateus 28",
+            "biblia-ara:João 20",
+            "biblia-ara:1 Coríntios 15"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "cruz-e-pentecostes",
           "data": "30",
-          "titulo": "Cruz e Pentecostes",
+          "titulo": "Pentecostes",
           "icone": "flame",
           "tipo": "biblia",
           "local": {
@@ -2199,16 +2419,162 @@
             "lat": 31.778,
             "lon": 35.235
           },
-          "imagem": {
-            "arquivo": "Peter_Paul_Rubens_-_Christ_on_the_Cross_between_the_Two_Thieves_-_WGA20235.jpg",
-            "credito": "Oficina de Rubens. Domínio público, via Wikimedia Commons."
-          },
-          "resumo": "Jesus morre e ressuscita; no Pentecostes nasce a igreja em Jerusalém.",
+          "resumo": "Cinquenta dias depois da Páscoa, o Espírito Santo desce sobre os discípulos reunidos. Pedro prega, cerca de três mil pessoas são batizadas, e nasce a igreja em Jerusalém.",
           "mundo": [
             "Tibério é imperador romano (14–37)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "biblia-ara:Atos 2"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "martirio-de-estevao",
+          "data": "c. 34",
+          "titulo": "Martírio de Estêvão",
+          "icone": "flame",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "resumo": "Estêvão, um dos sete escolhidos para servir as mesas, homem cheio de fé e do Espírito Santo, prega diante do Sinédrio e é apedrejado, orando pelos que o matavam. Saulo consentia na sua morte.",
+          "mundo": [
+            "Morte de Filipe, o tetrarca (34)."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 6",
+            "biblia-ara:Atos 7"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "filipe-em-samaria",
+          "data": "c. 34",
+          "titulo": "Filipe em Samaria",
+          "icone": "globe",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Samaria",
+            "lat": 32.28,
+            "lon": 35.19
+          },
+          "resumo": "Com a perseguição, a igreja se espalha. O diácono Filipe prega Cristo em Samaria e, no caminho de Gaza, explica ao eunuco etíope o profeta Isaías e o batiza.",
+          "mundo": [
+            "Pilatos é afastado do governo da Judeia (36)."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 8"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "conversao-de-paulo",
+          "data": "c. 35",
+          "titulo": "Conversão de Paulo",
+          "icone": "sun",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Damasco",
+            "lat": 33.51,
+            "lon": 36.29
+          },
+          "resumo": "No caminho de Damasco, Saulo, perseguidor da igreja, é cercado por uma luz do céu e ouve Jesus. Batizado por Ananias, passa a pregar que Jesus é o Filho de Deus; em Jerusalém, Barnabé o apresenta aos apóstolos.",
+          "mundo": [
+            "Aretas IV reina sobre os nabateus (9 a.C.–40 d.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 9",
+            "biblia-ara:Gálatas 1"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "martirio-de-tiago",
+          "data": "44",
+          "titulo": "Martírio de Tiago",
+          "icone": "sword",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "resumo": "Herodes Agripa I manda matar à espada Tiago, irmão de João, o primeiro dos doze a morrer pela fé. Pedro é preso, mas um anjo o liberta, e ele vai à casa de Maria, mãe de João Marcos.",
+          "mundo": [
+            "O imperador Cláudio invade a Britânia (43)."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 12"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "primeira-viagem",
+          "data": "c. 46–48",
+          "titulo": "Primeira viagem missionária",
+          "icone": "ship",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Antioquia da Síria",
+            "lat": 36.2,
+            "lon": 36.16
+          },
+          "resumo": "Na igreja de Antioquia, onde os discípulos foram chamados cristãos pela primeira vez, o Espírito separa Barnabé e Saulo. Com João Marcos, eles pregam em Chipre e na Galácia; Marcos volta a Jerusalém no meio da viagem.",
+          "mundo": [
+            "Fome na Judeia no reinado de Cláudio (c. 46–48)."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 11",
+            "biblia-ara:Atos 13",
+            "biblia-ara:Atos 14"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2242,6 +2608,37 @@
           ],
           "referencias": [
             "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "segunda-viagem",
+          "data": "c. 49–52",
+          "titulo": "Segunda viagem missionária",
+          "icone": "ship",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Corinto",
+            "lat": 37.91,
+            "lon": 22.88
+          },
+          "resumo": "Paulo parte com Silas e leva Timóteo, de Listra; Lucas se junta ao grupo em Trôade. O evangelho chega à Macedônia e à Grécia. Em Corinto, Paulo trabalha fazendo tendas com Áquila e Priscila, judeus expulsos de Roma por Cláudio.",
+          "mundo": [
+            "Gálio é procônsul da Acaia (c. 51–52), como mostra uma inscrição de Delfos."
+          ],
+          "referencias": [
+            "biblia-ara:Atos 15",
+            "biblia-ara:Atos 16",
+            "biblia-ara:Atos 18"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -2308,6 +2705,35 @@
           ],
           "referencias": [
             "ipb-linha-do-tempo"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "joao-em-patmos",
+          "data": "c. 95",
+          "titulo": "João em Patmos",
+          "icone": "book",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Ilha de Patmos",
+            "lat": 37.31,
+            "lon": 26.55
+          },
+          "resumo": "Exilado na ilha de Patmos por causa da palavra de Deus, o apóstolo João recebe a revelação registrada no Apocalipse. Segundo a tradição antiga, isso ocorre no reinado de Domiciano.",
+          "mundo": [
+            "Domiciano é imperador de Roma (81–96)."
+          ],
+          "referencias": [
+            "biblia-ara:Apocalipse 1"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -4696,20 +5122,406 @@
       "revisao": "nao_revisado"
     },
     {
+      "id": "jesus",
+      "nome": "Jesus Cristo",
+      "datas": "c. 6 a.C. – 30 d.C. (Evangelhos)",
+      "resumo": "Figura central do cristianismo, apresentado nos Evangelhos como o Messias prometido e o Filho de Deus. Nasce de Maria em Belém, prega o Reino de Deus, morre crucificado e ressuscita ao terceiro dia.",
+      "imagem": {
+        "arquivo": "Bernardo_Daddi_001.jpg",
+        "credito": "Bernardo Daddi. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "anunciacao",
+        "nascimento-de-jesus",
+        "batismo-de-jesus",
+        "chamado-dos-doze",
+        "lazaro-em-betania",
+        "ultima-ceia",
+        "crucificacao",
+        "ressurreicao"
+      ],
+      "referencias": [
+        "biblia-ara:Mateus 1",
+        "biblia-ara:João 1",
+        "biblia-ara:João 20",
+        "biblia-ara:1 Coríntios 15"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "maria",
+      "nome": "Maria",
+      "datas": "Mãe de Jesus (Lucas 1–2; Atos 1)",
+      "resumo": "Jovem de Nazaré escolhida para conceber Jesus pelo Espírito Santo. Responde ao anjo: aqui está a serva do Senhor. Está junto à cruz e, depois da ascensão, persevera em oração com os discípulos.",
+      "imagem": {
+        "arquivo": "Bernardo_Daddi_001.jpg",
+        "credito": "Bernardo Daddi. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "anunciacao",
+        "nascimento-de-jesus",
+        "crucificacao"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 1",
+        "biblia-ara:Lucas 2",
+        "biblia-ara:João 19",
+        "biblia-ara:Atos 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jose-de-nazare",
+      "nome": "José de Nazaré",
+      "datas": "Esposo de Maria (Mateus 1–2; Lucas 2)",
+      "resumo": "Carpinteiro, descendente de Davi, homem justo. Orientado em sonhos, recebe Maria como esposa, foge com a família para o Egito e se estabelece em Nazaré, sendo pai adotivo de Jesus.",
+      "eventos": [
+        "anunciacao",
+        "nascimento-de-jesus"
+      ],
+      "referencias": [
+        "biblia-ara:Mateus 1",
+        "biblia-ara:Mateus 2",
+        "biblia-ara:Mateus 13"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "joao-batista",
+      "nome": "João Batista",
+      "datas": "Profeta, precursor de Jesus (Lucas 1; 3)",
+      "resumo": "Filho de Zacarias e Isabel, prega o arrependimento no deserto e prepara o caminho do Senhor. Batiza Jesus no Jordão e o aponta como o Cordeiro de Deus. É decapitado por ordem de Herodes Antipas.",
+      "eventos": [
+        "anunciacao",
+        "batismo-de-jesus"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 1",
+        "biblia-ara:Lucas 3",
+        "biblia-ara:João 1",
+        "biblia-ara:Mateus 14"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "pedro",
+      "nome": "Pedro (Simão Pedro)",
+      "datas": "Apóstolo (Evangelhos; Atos 1–15)",
+      "resumo": "Pescador da Galileia, irmão de André, chamado por Jesus a ser pescador de homens. Confessa que Jesus é o Cristo, nega-o três vezes e é restaurado. Prega no Pentecostes e lidera a igreja em Jerusalém. A tradição antiga situa sua morte em Roma, sob Nero.",
+      "imagem": {
+        "arquivo": "Petersinai.jpg",
+        "credito": "Ícone do Mosteiro do Sinai. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "chamado-dos-doze",
+        "ultima-ceia",
+        "ressurreicao",
+        "cruz-e-pentecostes",
+        "martirio-de-tiago",
+        "concilio-de-jerusalem",
+        "perseguicao-de-nero"
+      ],
+      "referencias": [
+        "biblia-ara:Mateus 16",
+        "biblia-ara:João 21",
+        "biblia-ara:Atos 2",
+        "biblia-ara:1 Pedro 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "joao",
+      "nome": "João",
+      "datas": "Apóstolo (Evangelho, cartas e Apocalipse)",
+      "resumo": "Filho de Zebedeu e irmão de Tiago, do círculo mais próximo de Jesus, identificado pela tradição como o discípulo amado. Recebe Maria aos seus cuidados junto à cruz. É associado ao quarto Evangelho, às três cartas e ao Apocalipse, recebido em Patmos.",
+      "eventos": [
+        "chamado-dos-doze",
+        "ultima-ceia",
+        "crucificacao",
+        "ressurreicao",
+        "joao-em-patmos"
+      ],
+      "referencias": [
+        "biblia-ara:Marcos 1",
+        "biblia-ara:João 19",
+        "biblia-ara:João 21",
+        "biblia-ara:Apocalipse 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "tiago",
+      "nome": "Tiago, filho de Zebedeu",
+      "datas": "Apóstolo, morto em 44 (Atos 12)",
+      "resumo": "Pescador, irmão de João, um dos três do círculo mais próximo de Jesus, presente na transfiguração e no Getsêmani. É o primeiro dos doze a morrer pela fé, morto à espada por Herodes Agripa I.",
+      "eventos": [
+        "chamado-dos-doze",
+        "martirio-de-tiago"
+      ],
+      "referencias": [
+        "biblia-ara:Marcos 1",
+        "biblia-ara:Marcos 9",
+        "biblia-ara:Atos 12"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "andre",
+      "nome": "André",
+      "datas": "Apóstolo (Evangelhos)",
+      "resumo": "Pescador de Betsaida, irmão de Simão Pedro e antes discípulo de João Batista. Um dos primeiros chamados por Jesus, leva o irmão até ele dizendo: achamos o Messias.",
+      "eventos": [
+        "batismo-de-jesus",
+        "chamado-dos-doze"
+      ],
+      "referencias": [
+        "biblia-ara:João 1",
+        "biblia-ara:Marcos 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "mateus",
+      "nome": "Mateus (Levi)",
+      "datas": "Apóstolo (Evangelhos)",
+      "resumo": "Cobrador de impostos em Cafarnaum, deixa tudo para seguir Jesus e oferece um banquete a publicanos e pecadores. A tradição antiga lhe atribui o primeiro Evangelho.",
+      "eventos": [
+        "chamado-dos-doze"
+      ],
+      "referencias": [
+        "biblia-ara:Mateus 9",
+        "biblia-ara:Lucas 5",
+        "biblia-ara:Lucas 6"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "tome",
+      "nome": "Tomé",
+      "datas": "Apóstolo (João 11; 20)",
+      "resumo": "Um dos doze, também chamado Dídimo. Ausente na primeira aparição do Ressuscitado, exige ver as marcas dos cravos; ao ver Jesus, confessa: Senhor meu e Deus meu!",
+      "eventos": [
+        "chamado-dos-doze",
+        "lazaro-em-betania",
+        "ressurreicao"
+      ],
+      "referencias": [
+        "biblia-ara:João 11",
+        "biblia-ara:João 14",
+        "biblia-ara:João 20"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "judas-iscariotes",
+      "nome": "Judas Iscariotes",
+      "datas": "Apóstolo que traiu Jesus (Evangelhos; Atos 1)",
+      "resumo": "Um dos doze, encarregado da bolsa. Por trinta moedas de prata, entrega Jesus às autoridades no Getsêmani. Depois, tomado de remorso, devolve o dinheiro e morre. Matias o substitui entre os apóstolos.",
+      "eventos": [
+        "chamado-dos-doze",
+        "ultima-ceia"
+      ],
+      "referencias": [
+        "biblia-ara:Mateus 26",
+        "biblia-ara:Mateus 27",
+        "biblia-ara:Atos 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "maria-madalena",
+      "nome": "Maria Madalena",
+      "datas": "Seguidora de Jesus (Lucas 8; João 20)",
+      "resumo": "Liberta por Jesus de sete demônios, acompanha e serve o Senhor com seus bens. Está junto à cruz e é a primeira a ver Jesus ressuscitado, enviada a anunciar aos discípulos.",
+      "eventos": [
+        "crucificacao",
+        "ressurreicao"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 8",
+        "biblia-ara:João 19",
+        "biblia-ara:João 20"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "marta-e-maria",
+      "nome": "Marta e Maria de Betânia",
+      "datas": "Irmãs amigas de Jesus (Lucas 10; João 11–12)",
+      "resumo": "Irmãs de Lázaro em Betânia. Marta se ocupa do serviço, e Maria escolhe ouvir Jesus aos seus pés, a boa parte. Na morte de Lázaro, Marta confessa Jesus como o Cristo; depois Maria unge os pés do Senhor com perfume.",
+      "eventos": [
+        "lazaro-em-betania"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 10",
+        "biblia-ara:João 11",
+        "biblia-ara:João 12"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "lazaro",
+      "nome": "Lázaro",
+      "datas": "Amigo de Jesus (João 11–12)",
+      "resumo": "Irmão de Marta e Maria, em Betânia. Ressuscitado por Jesus depois de quatro dias sepultado, torna-se testemunha viva do poder de Cristo, e os principais sacerdotes resolvem matá-lo também.",
+      "eventos": [
+        "lazaro-em-betania"
+      ],
+      "referencias": [
+        "biblia-ara:João 11",
+        "biblia-ara:João 12"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "pilatos",
+      "nome": "Pôncio Pilatos",
+      "datas": "Governador da Judeia, 26–36",
+      "resumo": "Governador romano da Judeia. Interroga Jesus, declara não achar nele crime algum, mas cede à multidão, lava as mãos e o entrega para ser crucificado. O Credo Apostólico o cita: padeceu sob Pôncio Pilatos.",
+      "eventos": [
+        "batismo-de-jesus",
+        "crucificacao"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 3",
+        "biblia-ara:Mateus 27",
+        "biblia-ara:João 18",
+        "biblia-ara:João 19"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "estevao",
+      "nome": "Estêvão",
+      "datas": "Diácono e primeiro mártir (Atos 6–7)",
+      "resumo": "Um dos sete escolhidos para servir na igreja de Jerusalém, cheio de fé e do Espírito Santo. Depois de pregar diante do Sinédrio, é apedrejado e morre orando pelos que o matavam.",
+      "eventos": [
+        "martirio-de-estevao"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 6",
+        "biblia-ara:Atos 7"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "filipe",
+      "nome": "Filipe, o evangelista",
+      "datas": "Diácono e evangelista (Atos 6; 8; 21)",
+      "resumo": "Um dos sete diáconos de Jerusalém. Prega Cristo em Samaria, batiza o eunuco etíope no caminho de Gaza e depois se estabelece em Cesareia, onde hospeda Paulo.",
+      "eventos": [
+        "filipe-em-samaria"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 6",
+        "biblia-ara:Atos 8",
+        "biblia-ara:Atos 21"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
       "id": "paulo",
-      "nome": "Paulo de Tarso",
+      "nome": "Paulo (Saulo de Tarso)",
       "datas": "Apóstolo, c. 5 – c. 65 d.C.",
-      "resumo": "Perseguidor da igreja convertido no caminho de Damasco, torna-se o apóstolo dos gentios. Faz viagens missionárias e escreve boa parte das cartas do Novo Testamento.",
+      "resumo": "Fariseu de Tarso que perseguia a igreja e consentiu na morte de Estêvão. Convertido no caminho de Damasco, torna-se o apóstolo dos gentios, faz viagens missionárias e escreve boa parte das cartas do Novo Testamento. A tradição antiga situa sua morte em Roma, sob Nero.",
       "imagem": {
         "arquivo": "Giovanni_Francesco_Barbieri_-_Saint_Paul.jpg",
         "credito": "Guercino. Domínio público, via Wikimedia Commons."
       },
       "eventos": [
+        "martirio-de-estevao",
+        "conversao-de-paulo",
+        "primeira-viagem",
         "concilio-de-jerusalem",
+        "segunda-viagem",
         "perseguicao-de-nero"
       ],
       "referencias": [
-        "biblia-ara:Atos 9"
+        "biblia-ara:Atos 7",
+        "biblia-ara:Atos 9",
+        "biblia-ara:Atos 13",
+        "biblia-ara:Filipenses 3"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "barnabe",
+      "nome": "Barnabé",
+      "datas": "Missionário (Atos 4; 9–15)",
+      "resumo": "José, levita de Chipre, apelidado Barnabé, filho da consolação. Vende um campo para ajudar a igreja, apresenta Paulo aos apóstolos e o leva a Antioquia. Juntos fazem a primeira viagem missionária.",
+      "eventos": [
+        "conversao-de-paulo",
+        "primeira-viagem",
+        "concilio-de-jerusalem"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 4",
+        "biblia-ara:Atos 9",
+        "biblia-ara:Atos 11",
+        "biblia-ara:Atos 15"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "lucas",
+      "nome": "Lucas",
+      "datas": "Médico, companheiro de Paulo",
+      "resumo": "Chamado por Paulo de médico amado, acompanha o apóstolo em viagens e na prisão. A tradição antiga lhe atribui o Evangelho de Lucas e os Atos dos Apóstolos, ambos dedicados a Teófilo.",
+      "eventos": [
+        "segunda-viagem"
+      ],
+      "referencias": [
+        "biblia-ara:Lucas 1",
+        "biblia-ara:Atos 1",
+        "biblia-ara:Colossenses 4",
+        "biblia-ara:2 Timóteo 4"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "marcos",
+      "nome": "Marcos (João Marcos)",
+      "datas": "Colaborador de Pedro e Paulo",
+      "resumo": "Filho de Maria, em cuja casa a igreja de Jerusalém orava, e primo de Barnabé. Deixa a primeira viagem no meio, mas depois volta a ser útil a Paulo. Pedro o chama de filho; a tradição antiga lhe atribui o segundo Evangelho.",
+      "eventos": [
+        "martirio-de-tiago",
+        "primeira-viagem"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 12",
+        "biblia-ara:Atos 15",
+        "biblia-ara:2 Timóteo 4",
+        "biblia-ara:1 Pedro 5"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "timoteo",
+      "nome": "Timóteo",
+      "datas": "Discípulo e auxiliar de Paulo",
+      "resumo": "Jovem de Listra, filho de mãe judia crente e pai grego, instruído nas Escrituras pela mãe e pela avó. Acompanha Paulo nas viagens e recebe duas cartas sobre a liderança da igreja.",
+      "eventos": [
+        "segunda-viagem"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 16",
+        "biblia-ara:1 Timóteo 4",
+        "biblia-ara:2 Timóteo 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "priscila-e-aquila",
+      "nome": "Priscila e Áquila",
+      "datas": "Casal de missionários (Atos 18; Romanos 16)",
+      "resumo": "Casal judeu expulso de Roma por Cláudio, fabricantes de tendas como Paulo, com quem trabalham em Corinto. Instruem Apolo em Éfeso e reúnem a igreja em sua casa; Paulo diz que arriscaram a vida por ele.",
+      "eventos": [
+        "segunda-viagem"
+      ],
+      "referencias": [
+        "biblia-ara:Atos 18",
+        "biblia-ara:Romanos 16",
+        "biblia-ara:1 Coríntios 16"
       ],
       "revisao": "nao_revisado"
     },
