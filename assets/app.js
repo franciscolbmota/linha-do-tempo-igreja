@@ -47,7 +47,7 @@
   const revisado = (ev) => ITENS.every(([k]) => ev.revisao[k] === 'revisado');
   const qtdRevisados = (ev) => ITENS.filter(([k]) => ev.revisao[k] === 'revisado').length;
   const temFonte = (ev) => ev.referencias.some((r) => !r.startsWith('calendario-judaico'));
-  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc', 'Números': 'nm', 'Juízes': 'jz', '1 Samuel': '1sm', 'Isaías': 'is', 'Jeremias': 'jr', 'Ezequiel': 'ez', 'Daniel': 'dn', 'Ester': 'et', 'Malaquias': 'ml', 'João': 'jo', 'Atos': 'at' };
+  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc', 'Números': 'nm', 'Juízes': 'jz', '1 Samuel': '1sm', 'Isaías': 'is', 'Jeremias': 'jr', 'Ezequiel': 'ez', 'Daniel': 'dn', 'Ester': 'et', 'Malaquias': 'ml', 'João': 'jo', 'Atos': 'at', 'Levítico': 'lv', 'Rute': 'rt', 'Jó': 'job', 'Jonas': 'jn', 'Hebreus': 'hb', 'Miqueias': 'mq', 'Provérbios': 'pv', 'Salmos': 'sl', 'Romanos': 'rm', 'Tiago': 'tg' };
   const linkBiblia = (trecho) => {
     const m = /^(\d? ?[^\d]+?) (\d+)/.exec(trecho.split(';')[0].trim());
     return m && LIVROS[m[1]] ? 'https://www.bibliaonline.com.br/ara/' + LIVROS[m[1]] + '/' + m[2] : '';

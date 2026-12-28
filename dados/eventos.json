@@ -1,6 +1,6 @@
 {
   "versao": 7,
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-28",
   "tipos": {
     "biblia": {
       "nome": "Bíblia",
@@ -221,7 +221,7 @@
             "lat": 33.0,
             "lon": 44.5
           },
-          "resumo": "Deus cria os céus, a terra e o ser humano à sua imagem.",
+          "resumo": "Deus cria os céus, a terra e o ser humano à sua imagem: Adão, formado do pó da terra, e Eva, formada de sua costela, para ser sua companheira.",
           "mundo": [
             "Sem correspondência datável na história secular."
           ],
@@ -526,6 +526,36 @@
           "notasRevisao": ""
         },
         {
+          "id": "nascimento-de-isaque",
+          "data": "c. 1975 a.C.",
+          "titulo": "Nascimento de Isaque",
+          "icone": "star",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Neguebe (Gerar e Berseba)",
+            "lat": 31.3,
+            "lon": 34.7
+          },
+          "resumo": "Conforme a promessa, Sara, estéril e já idosa, dá à luz Isaque quando Abraão tinha cem anos. O nome lembra o riso de Sara diante da promessa.",
+          "mundo": [
+            "Médio Império no Egito (c. 2050–1650 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 18",
+            "biblia-ara:Gênesis 21"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "sacrificio-de-isaque",
           "data": "c. 1950 a.C.",
           "titulo": "Sacrifício de Isaque",
@@ -542,6 +572,36 @@
           ],
           "referencias": [
             "biblia-ara:Gênesis 22"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "isaque-e-rebeca",
+          "data": "c. 1935 a.C.",
+          "titulo": "Isaque e Rebeca",
+          "icone": "tent",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Harã (terra de Naor)",
+            "lat": 36.86,
+            "lon": 39.03
+          },
+          "resumo": "O servo de Abraão encontra Rebeca entre os parentes do patriarca, e ela se torna esposa de Isaque. Depois de vinte anos, nascem os gêmeos Esaú e Jacó, e Deus anuncia que o mais velho servirá ao mais moço.",
+          "mundo": [
+            "Mercadores de Assur comerciam com a Anatólia a partir da colônia de Kanesh (séc. XX–XVIII a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Gênesis 24",
+            "biblia-ara:Gênesis 25"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -575,6 +635,37 @@
           ],
           "referencias": [
             "biblia-ara:Gênesis 32"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "jo",
+          "data": "Época dos patriarcas (data incerta)",
+          "titulo": "Jó",
+          "icone": "scroll",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Terra de Uz (local incerto)",
+            "lat": 30.3,
+            "lon": 35.6
+          },
+          "resumo": "Homem íntegro e temente a Deus, Jó perde bens, filhos e saúde, mas não atribui a Deus falta alguma. O Senhor lhe responde do meio de um redemoinho, e Jó é restaurado. O livro não traz datas; muitos o situam na época dos patriarcas.",
+          "mundo": [
+            "Data incerta: o livro não cita reis nem acontecimentos datáveis."
+          ],
+          "referencias": [
+            "biblia-ara:Jó 1",
+            "biblia-ara:Jó 38",
+            "biblia-ara:Jó 42"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -749,6 +840,36 @@
             "referencias": "nao_revisado"
           },
           "notasRevisao": ""
+        },
+        {
+          "id": "cantico-de-miria",
+          "data": "c. 1446 a.C.",
+          "titulo": "Cântico de Miriã",
+          "icone": "wave",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Mar Vermelho",
+            "lat": 29.5,
+            "lon": 32.8
+          },
+          "resumo": "Depois da travessia do mar, Moisés e o povo cantam ao Senhor. A profetisa Miriã, irmã de Arão, toma um tamboril e conduz as mulheres no cântico de vitória. Miqueias a lembra, com Moisés e Arão, entre os que Deus enviou adiante do povo.",
+          "mundo": [
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 15",
+            "biblia-ara:Miqueias 6"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
         }
       ]
     },
@@ -821,6 +942,36 @@
           "notasRevisao": ""
         },
         {
+          "id": "arao-sumo-sacerdote",
+          "data": "c. 1445 a.C.",
+          "titulo": "Arão, sumo sacerdote",
+          "icone": "tent",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Monte Sinai",
+            "lat": 28.54,
+            "lon": 33.97
+          },
+          "resumo": "Deus separa Arão, irmão de Moisés, e seus filhos para o sacerdócio. Moisés os consagra à porta da tenda da congregação, e Arão passa a oferecer os sacrifícios pelo povo como primeiro sumo sacerdote.",
+          "mundo": [
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Êxodo 28",
+            "biblia-ara:Levítico 8"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "quarenta-anos-no-deserto",
           "data": "c. 1445–1406 a.C.",
           "titulo": "Quarenta anos no deserto",
@@ -841,6 +992,37 @@
           ],
           "referencias": [
             "biblia-ara:Números 14"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "raabe-e-jerico",
+          "data": "c. 1406 a.C.",
+          "titulo": "Raabe e a queda de Jericó",
+          "icone": "tower",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jericó",
+            "lat": 31.87,
+            "lon": 35.44
+          },
+          "resumo": "Raabe, moradora de Jericó, esconde os espias enviados por Josué e confessa que o Senhor é Deus nos céus e na terra. Quando os muros caem, ela e sua família são poupadas. Hebreus lembra sua fé, e Mateus a inclui na genealogia de Jesus.",
+          "mundo": [
+            "Cartas de Amarna, correspondência diplomática egípcia (séc. XIV a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Josué 2",
+            "biblia-ara:Josué 6",
+            "biblia-ara:Hebreus 11"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -903,6 +1085,128 @@
           ],
           "referencias": [
             "biblia-ara:Juízes 2"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "debora",
+          "data": "Séc. XIII a.C.",
+          "titulo": "Débora e Baraque",
+          "icone": "law",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Monte Tabor e ribeiro de Quisom",
+            "lat": 32.69,
+            "lon": 35.39
+          },
+          "resumo": "Débora, profetisa, julga Israel debaixo de uma palmeira na região de Efraim, a única mulher entre os juízes. Ela convoca Baraque contra Sísera, comandante do rei de Canaã, e o Senhor dá a vitória junto ao ribeiro de Quisom.",
+          "mundo": [
+            "Tratado de paz entre Ramsés II e os hititas, após a batalha de Kadesh (c. 1259 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Juízes 4",
+            "biblia-ara:Juízes 5"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "gideao",
+          "data": "Séc. XII a.C.",
+          "titulo": "Gideão contra os midianitas",
+          "icone": "flame",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Vale de Jezreel (fonte de Harode)",
+            "lat": 32.55,
+            "lon": 35.36
+          },
+          "resumo": "Chamado por Deus enquanto malhava trigo às escondidas, Gideão derruba o altar de Baal. Com apenas trezentos homens, armados de trombetas, cântaros e tochas, derrota os midianitas, para que Israel não se gloriasse da vitória.",
+          "mundo": [
+            "Os Povos do Mar atacam o Egito no reinado de Ramsés III (c. 1177 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Juízes 6",
+            "biblia-ara:Juízes 7"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "rute",
+          "data": "Séc. XII a.C.",
+          "titulo": "Rute e Noemi",
+          "icone": "tree",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Belém de Judá",
+            "lat": 31.705,
+            "lon": 35.2
+          },
+          "resumo": "Nos dias dos juízes, a moabita Rute não abandona a sogra Noemi e adota o povo e o Deus de Israel. Em Belém, Boaz a resgata e se casa com ela. Rute se torna bisavó do rei Davi e está na genealogia de Jesus.",
+          "mundo": [
+            "Fim do Império Hitita na Anatólia (c. 1180 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Rute 1",
+            "biblia-ara:Rute 4",
+            "biblia-ara:Mateus 1"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sansao",
+          "data": "c. 1100 a.C.",
+          "titulo": "Sansão contra os filisteus",
+          "icone": "sword",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Gaza",
+            "lat": 31.5,
+            "lon": 34.47
+          },
+          "resumo": "Nazireu desde o ventre, Sansão recebe do Espírito do Senhor força extraordinária e enfrenta os filisteus. Traído por Dalila, é capturado e cegado; na morte, derruba o templo de Dagom em Gaza. Julgou Israel vinte anos.",
+          "mundo": [
+            "Tiglate-Pileser I leva a Assíria até o Mediterrâneo (reinou c. 1114–1076 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Juízes 13",
+            "biblia-ara:Juízes 15",
+            "biblia-ara:Juízes 16"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -982,6 +1286,36 @@
           "notasRevisao": ""
         },
         {
+          "id": "davi-e-golias",
+          "data": "c. 1025 a.C.",
+          "titulo": "Davi e Golias",
+          "icone": "sword",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Vale de Elá",
+            "lat": 31.69,
+            "lon": 34.96
+          },
+          "resumo": "Ungido por Samuel ainda jovem pastor, Davi enfrenta o gigante filisteu Golias no vale de Elá, em nome do Senhor dos Exércitos. Com uma funda e uma pedra, vence o gigante.",
+          "mundo": [
+            "A dinastia Zhou substitui a Shang na China (c. 1046 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:1 Samuel 16",
+            "biblia-ara:1 Samuel 17"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "reinado-de-davi",
           "data": "c. 1010 a.C.",
           "titulo": "Reinado de Davi",
@@ -1002,6 +1336,37 @@
           ],
           "referencias": [
             "biblia-ara:2 Samuel 5–7"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "sabedoria-de-salomao",
+          "data": "c. 970 a.C.",
+          "titulo": "Sabedoria de Salomão",
+          "icone": "crown",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Gibeom e Jerusalém",
+            "lat": 31.85,
+            "lon": 35.18
+          },
+          "resumo": "No início do reinado, Salomão pede a Deus um coração compreensivo para julgar o povo e recebe sabedoria, riquezas e glória. Sua fama atrai a rainha de Sabá, e a ele são atribuídos muitos provérbios.",
+          "mundo": [
+            "Sesonque I funda a 22ª dinastia no Egito (c. 945 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:1 Reis 3",
+            "biblia-ara:1 Reis 10",
+            "biblia-ara:Provérbios 1"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1110,6 +1475,70 @@
           "notasRevisao": ""
         },
         {
+          "id": "eliseu",
+          "data": "c. 850 a.C.",
+          "titulo": "Eliseu, sucessor de Elias",
+          "icone": "flame",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Rio Jordão, perto de Jericó",
+            "lat": 31.84,
+            "lon": 35.55
+          },
+          "resumo": "Elias é levado ao céu num redemoinho, e Eliseu, que pedira porção dobrada do seu espírito, recebe o manto do profeta. Seu ministério é marcado por milagres, como o azeite da viúva, a ressurreição do filho da sunamita e a cura de Naamã.",
+          "mundo": [
+            "Batalha de Qarqar: Acabe de Israel enfrenta Salmanasar III da Assíria (853 a.C.).",
+            "Estela de Mesa, rei de Moabe (c. 840 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:2 Reis 2",
+            "biblia-ara:2 Reis 4",
+            "biblia-ara:2 Reis 5"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "jonas-em-ninive",
+          "data": "c. 760 a.C.",
+          "titulo": "Jonas em Nínive",
+          "icone": "wave",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Nínive",
+            "lat": 36.36,
+            "lon": 43.15
+          },
+          "resumo": "Enviado a Nínive, Jonas foge de navio para Társis, é lançado ao mar e engolido por um grande peixe. Devolvido à terra, prega na cidade, que se arrepende e é poupada. Jesus usa o sinal de Jonas como figura da sua ressurreição.",
+          "mundo": [
+            "Eclipse solar registrado na Assíria (763 a.C.), base da cronologia do antigo Oriente."
+          ],
+          "referencias": [
+            "biblia-ara:Jonas 1",
+            "biblia-ara:Jonas 3",
+            "biblia-ara:2 Reis 14",
+            "biblia-ara:Mateus 12"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "chamado-de-isaias",
           "data": "c. 740 a.C.",
           "titulo": "Chamado de Isaías",
@@ -1156,6 +1585,37 @@
           ],
           "referencias": [
             "biblia-ara:2 Reis 17"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
+          "id": "chamado-de-jeremias",
+          "data": "627 a.C.",
+          "titulo": "Chamado de Jeremias",
+          "icone": "scroll",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Anatote",
+            "lat": 31.81,
+            "lon": 35.26
+          },
+          "resumo": "No décimo terceiro ano de Josias, Deus chama o jovem Jeremias, de Anatote, como profeta às nações. Por cerca de quarenta anos ele anuncia o juízo e a queda de Jerusalém, é rejeitado e preso, chora pelo povo e anuncia a nova aliança.",
+          "mundo": [
+            "Nabopolassar funda o Império Neobabilônico (626 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Jeremias 1",
+            "biblia-ara:Jeremias 31",
+            "biblia-ara:Jeremias 38"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -1336,6 +1796,36 @@
           "notasRevisao": ""
         },
         {
+          "id": "daniel-na-cova-dos-leoes",
+          "data": "c. 539 a.C.",
+          "titulo": "Daniel na cova dos leões",
+          "icone": "chain",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Babilônia",
+            "lat": 32.54,
+            "lon": 44.42
+          },
+          "resumo": "Sob Dario, o medo, Daniel continua orando três vezes ao dia apesar do decreto do rei. Lançado na cova dos leões, sai ileso, porque Deus enviou o seu anjo. Antes, interpretara os sonhos de Nabucodonosor sobre os reinos do mundo.",
+          "mundo": [
+            "O Cilindro de Ciro registra a tomada da Babilônia (539 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Daniel 2",
+            "biblia-ara:Daniel 6"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "decreto-de-ciro",
           "data": "538 a.C.",
           "titulo": "Decreto de Ciro",
@@ -1427,9 +1917,40 @@
           "notasRevisao": ""
         },
         {
+          "id": "esdras-volta-a-jerusalem",
+          "data": "458 a.C.",
+          "titulo": "Esdras volta a Jerusalém",
+          "icone": "book",
+          "tipo": "biblia",
+          "local": {
+            "nome": "Jerusalém",
+            "lat": 31.778,
+            "lon": 35.235
+          },
+          "resumo": "No sétimo ano do rei Artaxerxes, o sacerdote e escriba Esdras volta da Babilônia com um grupo de exilados. Ele dispusera o coração para buscar a Lei do Senhor, cumpri-la e ensiná-la em Israel, e conduz o povo ao arrependimento.",
+          "mundo": [
+            "Ésquilo apresenta a Oresteia em Atenas (458 a.C.)."
+          ],
+          "referencias": [
+            "biblia-ara:Esdras 7",
+            "biblia-ara:Esdras 9",
+            "biblia-ara:Esdras 10"
+          ],
+          "referenciasMundo": [],
+          "ascensaoIgrejaRomana": false,
+          "revisao": {
+            "data": "nao_revisado",
+            "resumo": "nao_revisado",
+            "icone": "nao_revisado",
+            "mundo": "nao_revisado",
+            "referencias": "nao_revisado"
+          },
+          "notasRevisao": ""
+        },
+        {
           "id": "esdras-e-neemias",
           "data": "c. 445 a.C.",
-          "titulo": "Esdras e Neemias",
+          "titulo": "Neemias e os muros de Jerusalém",
           "icone": "book",
           "tipo": "biblia",
           "local": {
@@ -1441,13 +1962,15 @@
             "arquivo": "Prophet_nehemiah.jpg",
             "credito": "Ícone russo. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Esdras ensina a Lei ao povo e Neemias reconstrói os muros de Jerusalém.",
+          "resumo": "Neemias, copeiro do rei Artaxerxes, volta como governador e reconstrói os muros de Jerusalém em cinquenta e dois dias, apesar da oposição. Depois, Esdras lê a Lei diante do povo reunido.",
           "mundo": [
             "Atenas de Péricles.",
             "Heródoto escreve suas Histórias."
           ],
           "referencias": [
-            "biblia-ara:Neemias 1–8"
+            "biblia-ara:Neemias 1",
+            "biblia-ara:Neemias 6",
+            "biblia-ara:Neemias 8"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -3541,6 +4064,89 @@
   ],
   "personagens": [
     {
+      "id": "adao",
+      "nome": "Adão",
+      "datas": "Primeiro homem (Gênesis 1–5)",
+      "resumo": "Primeiro homem, criado por Deus à sua imagem e formado do pó da terra. Colocado no jardim do Éden, desobedece a Deus e traz o pecado e a morte à humanidade. Paulo o apresenta como figura de Cristo, o último Adão.",
+      "imagem": {
+        "arquivo": "Temptation_Adam_Eva.jpg",
+        "credito": "Jebulon (foto), domínio público (CC0). Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "criacao",
+        "queda",
+        "caim-e-abel",
+        "de-sete-a-noe"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 2",
+        "biblia-ara:Gênesis 3",
+        "biblia-ara:Gênesis 5",
+        "biblia-ara:Romanos 5"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "eva",
+      "nome": "Eva",
+      "datas": "Primeira mulher (Gênesis 2–4)",
+      "resumo": "Primeira mulher, formada por Deus da costela de Adão para ser sua companheira. Enganada pela serpente, come do fruto proibido. Recebe o nome Eva por ser mãe de todos os seres humanos.",
+      "imagem": {
+        "arquivo": "Temptation_Adam_Eva.jpg",
+        "credito": "Jebulon (foto), domínio público (CC0). Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "criacao",
+        "queda",
+        "caim-e-abel"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 2",
+        "biblia-ara:Gênesis 3",
+        "biblia-ara:Gênesis 4"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "caim-e-abel",
+      "nome": "Caim e Abel",
+      "datas": "Filhos de Adão e Eva (Gênesis 4)",
+      "resumo": "Abel, pastor, oferece a Deus um sacrifício aceito pela fé; Caim, lavrador, tem sua oferta rejeitada e, irado, mata o irmão no primeiro homicídio. Caim é marcado por Deus e vai habitar longe da presença do Senhor.",
+      "imagem": {
+        "arquivo": "Cain_leadeth_abel_to_death_tissot.jpg",
+        "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "caim-e-abel"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 4",
+        "biblia-ara:Hebreus 11"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "noe",
+      "nome": "Noé",
+      "datas": "Patriarca antes e depois do Dilúvio (Gênesis 5–9)",
+      "resumo": "Homem justo que andava com Deus, constrói a arca por ordem do Senhor e é salvo com sua família do Dilúvio. Depois, Deus firma com ele a aliança do arco-íris.",
+      "imagem": {
+        "arquivo": "Le_déluge_-_musée_de_beaux_arts_de_Nantes_20091017.jpg",
+        "credito": "Léon Comerre. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "de-sete-a-noe",
+        "diluvio",
+        "alianca-com-noe"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 6",
+        "biblia-ara:Gênesis 9",
+        "biblia-ara:Hebreus 11"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
       "id": "abraao",
       "nome": "Abraão",
       "datas": "Patriarca (Gênesis 11–25)",
@@ -3549,10 +4155,106 @@
         "chamado-de-abraao",
         "alianca-com-abraao",
         "sodoma-e-gomorra",
-        "sacrificio-de-isaque"
+        "nascimento-de-isaque",
+        "sacrificio-de-isaque",
+        "isaque-e-rebeca"
       ],
       "referencias": [
         "biblia-ara:Gênesis 12–25"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "sara",
+      "nome": "Sara",
+      "datas": "Esposa de Abraão (Gênesis 11–23)",
+      "resumo": "Esposa de Abraão, estéril durante muitos anos. Ri ao ouvir que teria um filho na velhice, mas Deus cumpre a promessa e ela dá à luz Isaque aos noventa anos. Hebreus e Pedro a lembram pela fé.",
+      "eventos": [
+        "chamado-de-abraao",
+        "nascimento-de-isaque"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 17",
+        "biblia-ara:Gênesis 18",
+        "biblia-ara:Gênesis 21",
+        "biblia-ara:Hebreus 11"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "isaque",
+      "nome": "Isaque",
+      "datas": "Patriarca, filho da promessa (Gênesis 21–35)",
+      "resumo": "Filho da promessa, nascido de Abraão e Sara na velhice. É levado ao monte Moriá, onde Deus provê um cordeiro em seu lugar. Casa-se com Rebeca e é pai de Esaú e Jacó.",
+      "eventos": [
+        "nascimento-de-isaque",
+        "sacrificio-de-isaque",
+        "isaque-e-rebeca",
+        "isaque-e-jaco"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 21",
+        "biblia-ara:Gênesis 22",
+        "biblia-ara:Gênesis 24",
+        "biblia-ara:Gênesis 26"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "rebeca",
+      "nome": "Rebeca",
+      "datas": "Esposa de Isaque (Gênesis 24–27)",
+      "resumo": "Parenta de Abraão, aceita deixar sua terra para ser esposa de Isaque. Mãe dos gêmeos Esaú e Jacó, recebe de Deus a palavra de que o mais velho serviria ao mais moço.",
+      "imagem": {
+        "arquivo": "Jacob_and_Rebekah.jpg",
+        "credito": "Providence Lithograph Company. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "isaque-e-rebeca",
+        "isaque-e-jaco"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 24",
+        "biblia-ara:Gênesis 25",
+        "biblia-ara:Gênesis 27"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jaco",
+      "nome": "Jacó (Israel)",
+      "datas": "Patriarca (Gênesis 25–50)",
+      "resumo": "Filho de Isaque e Rebeca, obtém o direito de primogenitura e a bênção de Isaque. Em Betel vê a escada que chega ao céu e, depois de lutar com Deus em Peniel, recebe o nome Israel. Seus doze filhos dão origem às doze tribos.",
+      "eventos": [
+        "isaque-e-rebeca",
+        "isaque-e-jaco",
+        "jose-no-egito"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 28",
+        "biblia-ara:Gênesis 32",
+        "biblia-ara:Gênesis 35",
+        "biblia-ara:Gênesis 49"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jose",
+      "nome": "José",
+      "datas": "Filho de Jacó, governador do Egito (Gênesis 37–50)",
+      "resumo": "Filho de Jacó, vendido pelos irmãos ao Egito. Depois da prisão, interpreta os sonhos do faraó e se torna governador, preservando a vida da família na fome. Ao fim, diz aos irmãos que Deus tornou em bem o mal que eles haviam intentado.",
+      "imagem": {
+        "arquivo": "Peter_von_Cornelius_002.jpg",
+        "credito": "Peter von Cornelius. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "jose-no-egito",
+        "escravidao-no-egito"
+      ],
+      "referencias": [
+        "biblia-ara:Gênesis 37",
+        "biblia-ara:Gênesis 41",
+        "biblia-ara:Gênesis 50"
       ],
       "revisao": "nao_revisado"
     },
@@ -3569,12 +4271,190 @@
         "chamado-de-moises",
         "pragas-e-pascoa",
         "exodo",
+        "cantico-de-miria",
         "lei-no-sinai",
         "tabernaculo",
+        "arao-sumo-sacerdote",
         "quarenta-anos-no-deserto"
       ],
       "referencias": [
         "biblia-ara:Êxodo 3"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "arao",
+      "nome": "Arão",
+      "datas": "Irmão de Moisés, primeiro sumo sacerdote (Êxodo a Números)",
+      "resumo": "Irmão mais velho de Moisés e seu porta-voz diante do faraó. Fraqueja no episódio do bezerro de ouro, mas é consagrado por Deus como primeiro sumo sacerdote de Israel. Sua vara floresce como sinal da escolha divina.",
+      "eventos": [
+        "chamado-de-moises",
+        "pragas-e-pascoa",
+        "arao-sumo-sacerdote",
+        "quarenta-anos-no-deserto"
+      ],
+      "referencias": [
+        "biblia-ara:Êxodo 4",
+        "biblia-ara:Êxodo 32",
+        "biblia-ara:Levítico 8",
+        "biblia-ara:Números 17"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "miria",
+      "nome": "Miriã",
+      "datas": "Profetisa, irmã de Moisés e Arão (Êxodo e Números)",
+      "resumo": "Irmã de Moisés e Arão, chamada profetisa. Após a travessia do mar, conduz as mulheres no cântico de vitória. Miqueias a coloca, com os irmãos, entre os que Deus enviou adiante do povo.",
+      "eventos": [
+        "exodo",
+        "cantico-de-miria",
+        "quarenta-anos-no-deserto"
+      ],
+      "referencias": [
+        "biblia-ara:Êxodo 15",
+        "biblia-ara:Números 12",
+        "biblia-ara:Miqueias 6"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "josue",
+      "nome": "Josué",
+      "datas": "Sucessor de Moisés (Números a Josué)",
+      "resumo": "Servo de Moisés e um dos dois espias fiéis. Escolhido por Deus como sucessor de Moisés, conduz Israel na travessia do Jordão e na conquista de Canaã, e reparte a terra entre as tribos. Eu e a minha casa serviremos ao Senhor.",
+      "imagem": {
+        "arquivo": "Prise_de_Jéricho.jpg",
+        "credito": "Jean Fouquet. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "quarenta-anos-no-deserto",
+        "raabe-e-jerico",
+        "conquista-de-canaa"
+      ],
+      "referencias": [
+        "biblia-ara:Números 14",
+        "biblia-ara:Josué 1",
+        "biblia-ara:Josué 24"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "raabe",
+      "nome": "Raabe",
+      "datas": "Moradora de Jericó (Josué 2–6)",
+      "resumo": "Moradora de Jericó que esconde os espias de Israel e confessa sua fé no Senhor. É poupada com a família na queda da cidade, é lembrada em Hebreus e Tiago e aparece na genealogia de Jesus.",
+      "eventos": [
+        "raabe-e-jerico"
+      ],
+      "referencias": [
+        "biblia-ara:Josué 2",
+        "biblia-ara:Josué 6",
+        "biblia-ara:Hebreus 11",
+        "biblia-ara:Mateus 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "debora",
+      "nome": "Débora",
+      "datas": "Profetisa e juíza (Juízes 4–5)",
+      "resumo": "Profetisa e única mulher entre os juízes de Israel. Convoca Baraque para enfrentar Sísera e o exército de Canaã, e celebra a vitória no cântico de Débora.",
+      "eventos": [
+        "juizes",
+        "debora"
+      ],
+      "referencias": [
+        "biblia-ara:Juízes 4",
+        "biblia-ara:Juízes 5"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "gideao",
+      "nome": "Gideão",
+      "datas": "Juiz de Israel (Juízes 6–8)",
+      "resumo": "Chamado por Deus para livrar Israel dos midianitas, pede sinais com a lã orvalhada. Com trezentos homens alcança a vitória e recusa ser rei: o Senhor vos dominará.",
+      "eventos": [
+        "juizes",
+        "gideao"
+      ],
+      "referencias": [
+        "biblia-ara:Juízes 6",
+        "biblia-ara:Juízes 7",
+        "biblia-ara:Juízes 8"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "sansao",
+      "nome": "Sansão",
+      "datas": "Juiz de Israel (Juízes 13–16)",
+      "resumo": "Nazireu consagrado desde o nascimento, recebe força sobrenatural do Espírito do Senhor contra os filisteus. Traído por Dalila, perde a força e a visão, mas na morte derruba o templo de Dagom.",
+      "eventos": [
+        "juizes",
+        "sansao"
+      ],
+      "referencias": [
+        "biblia-ara:Juízes 13",
+        "biblia-ara:Juízes 16",
+        "biblia-ara:Hebreus 11"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "rute",
+      "nome": "Rute",
+      "datas": "Moabita, bisavó de Davi (Rute 1–4)",
+      "resumo": "Moabita leal à sogra Noemi, adota o povo e o Deus de Israel. Casa-se com Boaz em Belém e se torna bisavó do rei Davi e ancestral de Jesus.",
+      "eventos": [
+        "rute"
+      ],
+      "referencias": [
+        "biblia-ara:Rute 1",
+        "biblia-ara:Rute 4",
+        "biblia-ara:Mateus 1"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "samuel",
+      "nome": "Samuel",
+      "datas": "Último juiz e profeta (1 Samuel 1–25)",
+      "resumo": "Filho de Ana, consagrado ao Senhor desde menino e chamado por Deus em Siló. Último dos juízes, unge Saul e depois Davi como reis de Israel.",
+      "imagem": {
+        "arquivo": "Samuel_reproving_Saul.jpg",
+        "credito": "John Singleton Copley. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "samuel",
+        "saul",
+        "davi-e-golias"
+      ],
+      "referencias": [
+        "biblia-ara:1 Samuel 3",
+        "biblia-ara:1 Samuel 10",
+        "biblia-ara:1 Samuel 16"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "saul",
+      "nome": "Saul",
+      "datas": "Primeiro rei de Israel (1 Samuel 9–31)",
+      "resumo": "Da tribo de Benjamim, ungido por Samuel como primeiro rei. Desobedece ao Senhor e é rejeitado; persegue Davi e morre em batalha contra os filisteus no monte Gilboa.",
+      "imagem": {
+        "arquivo": "Saul_Throws_Spear_at_David_by_George_Tinworth.png",
+        "credito": "George Tinworth. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "saul",
+        "davi-e-golias"
+      ],
+      "referencias": [
+        "biblia-ara:1 Samuel 10",
+        "biblia-ara:1 Samuel 15",
+        "biblia-ara:1 Samuel 31"
       ],
       "revisao": "nao_revisado"
     },
@@ -3589,10 +4469,229 @@
       },
       "eventos": [
         "saul",
+        "davi-e-golias",
         "reinado-de-davi"
       ],
       "referencias": [
-        "biblia-ara:2 Samuel 7"
+        "biblia-ara:1 Samuel 16",
+        "biblia-ara:1 Samuel 17",
+        "biblia-ara:2 Samuel 7",
+        "biblia-ara:Salmos 23"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "salomao",
+      "nome": "Salomão",
+      "datas": "Rei de Israel, c. 970–931 a.C. (1 Reis 1–11)",
+      "resumo": "Filho de Davi, pede a Deus sabedoria para governar e a recebe com riquezas e glória. Constrói o templo de Jerusalém. No fim da vida, desvia o coração para outros deuses, e o reino se divide após sua morte.",
+      "imagem": {
+        "arquivo": "Francois_Vatable,_reconstructie_van_de_tempel_van_Salomo_(detail).jpg",
+        "credito": "François Vatable. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "sabedoria-de-salomao",
+        "templo-de-salomao",
+        "reino-dividido"
+      ],
+      "referencias": [
+        "biblia-ara:1 Reis 3",
+        "biblia-ara:1 Reis 8",
+        "biblia-ara:1 Reis 11"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "elias",
+      "nome": "Elias",
+      "datas": "Profeta em Israel, séc. IX a.C. (1 Reis 17 – 2 Reis 2)",
+      "resumo": "Profeta que enfrenta a idolatria de Acabe e Jezabel. Anuncia a seca, vence os profetas de Baal no Carmelo e é levado ao céu num redemoinho.",
+      "imagem": {
+        "arquivo": "Dieric_Bouts_-_Prophet_Elijah_in_the_Desert_-_WGA03015.jpg",
+        "credito": "Dirck Bouts. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "elias-no-carmelo",
+        "eliseu"
+      ],
+      "referencias": [
+        "biblia-ara:1 Reis 17",
+        "biblia-ara:1 Reis 18",
+        "biblia-ara:1 Reis 21",
+        "biblia-ara:2 Reis 2"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "eliseu",
+      "nome": "Eliseu",
+      "datas": "Profeta em Israel, séc. IX a.C. (1 Reis 19 – 2 Reis 13)",
+      "resumo": "Chamado por Elias enquanto lavrava a terra, recebe porção dobrada do seu espírito. Realiza muitos milagres, entre eles a cura do sírio Naamã e a ressurreição do filho da sunamita.",
+      "eventos": [
+        "eliseu"
+      ],
+      "referencias": [
+        "biblia-ara:1 Reis 19",
+        "biblia-ara:2 Reis 2",
+        "biblia-ara:2 Reis 4",
+        "biblia-ara:2 Reis 5"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jo",
+      "nome": "Jó",
+      "datas": "Homem íntegro da terra de Uz (livro de Jó)",
+      "resumo": "Homem íntegro e temente a Deus que perde tudo e permanece fiel no sofrimento. Debate com os amigos, ouve a voz de Deus e é restaurado. Tiago o lembra como exemplo de paciência.",
+      "eventos": [
+        "jo"
+      ],
+      "referencias": [
+        "biblia-ara:Jó 1",
+        "biblia-ara:Jó 42",
+        "biblia-ara:Tiago 5"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "isaias",
+      "nome": "Isaías",
+      "datas": "Profeta em Judá, séc. VIII a.C. (livro de Isaías)",
+      "resumo": "Chamado ao ver a glória do Senhor no templo, profetiza juízo sobre Judá e as nações e promessas messiânicas: o Emanuel, o Servo sofredor e os novos céus e nova terra.",
+      "eventos": [
+        "chamado-de-isaias",
+        "queda-de-samaria"
+      ],
+      "referencias": [
+        "biblia-ara:Isaías 6",
+        "biblia-ara:Isaías 7",
+        "biblia-ara:Isaías 53"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jeremias",
+      "nome": "Jeremias",
+      "datas": "Profeta em Judá, c. 627–580 a.C. (livro de Jeremias)",
+      "resumo": "Chamado ainda jovem, adverte Judá durante quarenta anos sobre a queda de Jerusalém. Conhecido como profeta chorão, é perseguido e preso, e anuncia a nova aliança.",
+      "eventos": [
+        "chamado-de-jeremias",
+        "reforma-de-josias",
+        "exilio-babilonico"
+      ],
+      "referencias": [
+        "biblia-ara:Jeremias 1",
+        "biblia-ara:Jeremias 9",
+        "biblia-ara:Jeremias 31"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "ezequiel",
+      "nome": "Ezequiel",
+      "datas": "Sacerdote e profeta no exílio (livro de Ezequiel)",
+      "resumo": "Sacerdote levado ao exílio, recebe junto ao rio Quebar visões da glória de Deus. Anuncia a queda de Jerusalém e, depois, a restauração, como na visão do vale de ossos secos.",
+      "imagem": {
+        "arquivo": "Ezekiel.jpg",
+        "credito": "Michelangelo. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "ezequiel",
+        "exilio-babilonico"
+      ],
+      "referencias": [
+        "biblia-ara:Ezequiel 1",
+        "biblia-ara:Ezequiel 37"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "daniel",
+      "nome": "Daniel",
+      "datas": "Profeta na Babilônia, séc. VI a.C. (livro de Daniel)",
+      "resumo": "Levado jovem para a Babilônia, permanece fiel a Deus na corte. Interpreta os sonhos de Nabucodonosor e a escrita na parede, e é livrado da cova dos leões.",
+      "imagem": {
+        "arquivo": "Daniel's_Answer_to_the_King,_by_Briton_Riviere,_GMIII_MCAG_1937_123-001.jpg",
+        "credito": "Briton Rivière. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "daniel-na-babilonia",
+        "queda-da-babilonia",
+        "daniel-na-cova-dos-leoes"
+      ],
+      "referencias": [
+        "biblia-ara:Daniel 1",
+        "biblia-ara:Daniel 2",
+        "biblia-ara:Daniel 5",
+        "biblia-ara:Daniel 6"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "jonas",
+      "nome": "Jonas",
+      "datas": "Profeta em Israel, séc. VIII a.C. (livro de Jonas)",
+      "resumo": "Foge da missão de pregar em Nínive e é engolido por um grande peixe. Depois prega, a cidade se arrepende, e Deus lhe ensina sua compaixão. Jesus cita o sinal de Jonas.",
+      "eventos": [
+        "jonas-em-ninive"
+      ],
+      "referencias": [
+        "biblia-ara:Jonas 1",
+        "biblia-ara:Jonas 4",
+        "biblia-ara:Mateus 12"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "ester",
+      "nome": "Ester",
+      "datas": "Rainha da Pérsia, séc. V a.C. (livro de Ester)",
+      "resumo": "Judia órfã criada por Mardoqueu, torna-se rainha do rei Assuero (Xerxes). Arrisca a vida ao procurar o rei e livra o povo judeu do plano de extermínio de Hamã, origem da festa de Purim.",
+      "imagem": {
+        "arquivo": "Edwin_Long_-_Queen_Esther_-_Google_Art_Project.jpg",
+        "credito": "Edwin Long. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "ester"
+      ],
+      "referencias": [
+        "biblia-ara:Ester 2",
+        "biblia-ara:Ester 4",
+        "biblia-ara:Ester 9"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "esdras",
+      "nome": "Esdras",
+      "datas": "Sacerdote e escriba, séc. V a.C. (Esdras 7–10; Neemias 8)",
+      "resumo": "Sacerdote e escriba versado na Lei, volta da Babilônia a Jerusalém para ensinar a Lei ao povo. Conduz a restauração espiritual e lê publicamente o livro da Lei.",
+      "eventos": [
+        "esdras-volta-a-jerusalem",
+        "esdras-e-neemias"
+      ],
+      "referencias": [
+        "biblia-ara:Esdras 7",
+        "biblia-ara:Neemias 8"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "neemias",
+      "nome": "Neemias",
+      "datas": "Governador de Judá, séc. V a.C. (livro de Neemias)",
+      "resumo": "Copeiro do rei Artaxerxes, chora pela ruína de Jerusalém e obtém licença para reconstruí-la. Como governador, reergue os muros apesar da oposição e promove reformas no povo.",
+      "imagem": {
+        "arquivo": "Prophet_nehemiah.jpg",
+        "credito": "Ícone russo. Domínio público, via Wikimedia Commons."
+      },
+      "eventos": [
+        "esdras-e-neemias"
+      ],
+      "referencias": [
+        "biblia-ara:Neemias 1",
+        "biblia-ara:Neemias 2",
+        "biblia-ara:Neemias 6"
       ],
       "revisao": "nao_revisado"
     },
