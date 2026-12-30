@@ -161,6 +161,8 @@
   function aplicarFiltro() {
     document.querySelectorAll('.filtro').forEach((b) => b.setAttribute('aria-pressed', String(filtro.has(b.dataset.tipo))));
     document.body.classList.toggle('filtrando', filtro.size > 0);
+    const fn = document.getElementById('filtros-n');
+    if (fn) fn.textContent = filtro.size ? String(filtro.size) : '';
     document.querySelectorAll('.raia').forEach((raia) => {
       let algum = false;
       raia.querySelectorAll('.no').forEach((no) => {
@@ -223,6 +225,7 @@
       const a = el('a');
       a.href = '#' + per.id;
       a.dataset.periodo = per.id;
+      a.title = 'Período ' + per.numero + ': ' + per.titulo;
       a.append(el('span', 'nav-num', per.numero), el('span', 'nav-nome', per.curto));
       a.addEventListener('click', (e) => { e.preventDefault(); irPara(per.id); });
       li.append(a);
@@ -300,16 +303,16 @@
         b.style.setProperty('--cor', tipo.cor);
         b.setAttribute('aria-pressed', 'false');
         const q = qtdRevisados(ev);
-        b.setAttribute('aria-label', ev.titulo + ', ' + ev.data + '. ' + tipo.nome + '. ' + q + ' de 5 itens revisados.');
         const topo = el('span', 'caixa-topo');
         topo.append(icone(icones[ev.icone], 24), el('span', 'caixa-data', ev.data));
         const selo = el('span', 'selo-caixa' + (q === 5 ? ' ok' : q > 0 ? ' parcial' : ''), q === 5 ? '✓' : q + '/5');
         selo.title = q === 5 ? 'Revisado' : q + ' de 5 itens revisados';
+        selo.setAttribute('aria-hidden', 'true');
         b.append(selo, topo, el('span', 'caixa-titulo', ev.titulo));
         const rodape = el('span', 'caixa-pe');
         rodape.append(el('span', 'caixa-tipo', tipo.nome));
         if (ev.ascensaoIgrejaRomana) rodape.append(el('span', 'etq-asc', 'IR'));
-        b.append(rodape);
+        b.append(rodape, el('span', 'sr', '. ' + q + ' de 5 itens revisados.'));
         b.addEventListener('click', () => selecionar(ev.id, true));
         no.append(b);
         fluxo.append(no);
@@ -613,10 +616,17 @@
     if (pos < 0 || pos >= vis.length) return;
     selecionar(vis[pos], false, true);
     const caixa = document.querySelector('.caixa[data-id="' + CSS.escape(vis[pos]) + '"]');
-    if (caixa && !celular.matches) {
+    if (caixa) {
       const r = caixa.getBoundingClientRect();
       const nav = document.querySelector('.periodos').offsetHeight;
-      if (r.top < nav || r.bottom > window.innerHeight - 80) window.scrollTo({ top: r.top + window.scrollY - nav - 60, behavior: 'smooth' });
+      if (celular.matches) {
+        // No celular a gaveta cobre a parte de baixo: a caixa fica logo abaixo da barra de períodos.
+        const painel = document.getElementById('painel');
+        const livre = window.innerHeight - painel.getBoundingClientRect().height;
+        if (r.top < nav + 4 || r.bottom > Math.max(livre, nav + r.height + 8)) window.scrollTo({ top: r.top + window.scrollY - nav - 8, behavior: 'smooth' });
+      } else if (r.top < nav || r.bottom > window.innerHeight - 80) {
+        window.scrollTo({ top: r.top + window.scrollY - nav - 60, behavior: 'smooth' });
+      }
     }
   }
 
@@ -685,6 +695,67 @@
     });
   }
 
+  /* ---------- Busca ---------- */
+  const semAcento = (t) => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  let baseBusca = null;
+  function montarBaseBusca() {
+    baseBusca = [];
+    dados.periodos.forEach((per) => per.eventos.forEach((ev) => baseBusca.push({
+      tipo: 'Evento', titulo: ev.titulo, sub: ev.data + ' · Período ' + per.numero, nome: semAcento(ev.titulo + ' ' + ev.data),
+      texto: semAcento(ev.resumo + ' ' + (ev.mundo || []).join(' ')), abrir: () => { filtro.clear(); aplicarFiltro(); selecionar(ev.id, true); }
+    })));
+    (dados.personagens || []).forEach((pp) => baseBusca.push({
+      tipo: 'Personagem', titulo: pp.nome, sub: pp.datas, nome: semAcento(pp.nome), texto: semAcento(pp.resumo), abrir: () => abrirPersonagens(pp.id)
+    }));
+    (dados.glossario || []).forEach((g) => baseBusca.push({
+      tipo: 'Glossário', titulo: g.termo, sub: g.definicao.slice(0, 90) + (g.definicao.length > 90 ? '…' : ''), nome: semAcento(g.termo), texto: semAcento(g.definicao),
+      abrir: () => { const d = document.getElementById('dlg-glossario'); d.showModal(); const dt = [...d.querySelectorAll('dt')].find((x) => x.textContent === g.termo); if (dt) { dt.scrollIntoView({ block: 'center' }); dt.classList.add('destaque'); } }
+    }));
+  }
+  function buscar(q) {
+    const ul = document.getElementById('busca-res');
+    const n = document.getElementById('busca-n');
+    ul.textContent = '';
+    const termos = semAcento(q).trim().split(/\s+/).filter(Boolean);
+    if (!termos.length) { n.textContent = ''; return; }
+    const achados = baseBusca.map((it) => {
+      let pts = 0;
+      for (const t of termos) {
+        if (it.nome.includes(t)) pts += 3;
+        else if (it.texto.includes(t)) pts += 1;
+        else return null;
+      }
+      return [pts, it];
+    }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 40);
+    n.textContent = achados.length ? achados.length + (achados.length === 40 ? '+' : '') + ' resultado' + (achados.length > 1 ? 's' : '') : 'Nada encontrado.';
+    achados.forEach(([, it]) => {
+      const li = el('li');
+      const b = el('button', 'busca-item');
+      b.type = 'button';
+      const txt = el('span', 'busca-txt');
+      txt.append(el('b', null, it.titulo), el('small', null, it.sub));
+      b.append(el('span', 'busca-tipo', it.tipo), txt);
+      b.addEventListener('click', () => { document.getElementById('dlg-buscar').close(); it.abrir(); });
+      li.append(b);
+      ul.append(li);
+    });
+  }
+  function abrirBusca() {
+    fecharMenu();
+    if (!baseBusca) montarBaseBusca();
+    const d = document.getElementById('dlg-buscar');
+    d.showModal();
+    const inp = document.getElementById('busca');
+    inp.select();
+    inp.focus();
+  }
+  function fecharMenu() {
+    const m = document.getElementById('menu-acoes');
+    if (!m) return;
+    m.setAttribute('aria-expanded', 'false');
+    document.getElementById('periodos-acoes').classList.remove('aberto');
+  }
+
   /* ---------- Seleção ---------- */
   function selecionar(id, rolar, manterFoco) {
     const achado = indice.get(id);
@@ -737,9 +808,32 @@
     ajustarRodape();
     window.addEventListener('resize', ajustarRodape);
     document.getElementById('imprimir').addEventListener('click', () => window.print());
-    document.getElementById('ir-revisao').addEventListener('click', () => { document.getElementById('revisao').open = true; });
-    document.getElementById('abrir-personagens').addEventListener('click', () => abrirPersonagens(null));
-    document.getElementById('abrir-glossario').addEventListener('click', () => document.getElementById('dlg-glossario').showModal());
+    document.getElementById('ir-revisao').addEventListener('click', () => { fecharMenu(); document.getElementById('revisao').open = true; });
+    document.getElementById('abrir-personagens').addEventListener('click', () => { fecharMenu(); abrirPersonagens(null); });
+    document.getElementById('abrir-glossario').addEventListener('click', () => { fecharMenu(); document.getElementById('dlg-glossario').showModal(); });
+    document.getElementById('abrir-sobre').addEventListener('click', () => { fecharMenu(); document.getElementById('dlg-sobre').showModal(); });
+    document.getElementById('abrir-buscar').addEventListener('click', abrirBusca);
+    document.getElementById('abrir-buscar-m').addEventListener('click', abrirBusca);
+    document.getElementById('busca').addEventListener('input', (e) => buscar(e.target.value));
+    document.getElementById('busca').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { const p = document.querySelector('.busca-item'); if (p) p.click(); }
+    });
+    const menu = document.getElementById('menu-acoes');
+    menu.addEventListener('click', () => {
+      const ab = menu.getAttribute('aria-expanded') !== 'true';
+      menu.setAttribute('aria-expanded', String(ab));
+      document.getElementById('periodos-acoes').classList.toggle('aberto', ab);
+    });
+    document.addEventListener('click', (e) => { if (!e.target.closest('#menu-acoes, #periodos-acoes')) fecharMenu(); });
+    const bf = document.getElementById('abrir-filtros');
+    bf.addEventListener('click', () => {
+      const ab = bf.getAttribute('aria-expanded') !== 'true';
+      bf.setAttribute('aria-expanded', String(ab));
+      document.getElementById('legenda-caixa').classList.toggle('aberta', ab);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && !e.target.closest('input, textarea') && !document.querySelector('dialog[open]')) { e.preventDefault(); abrirBusca(); }
+    });
     document.querySelectorAll('dialog').forEach((d) => {
       d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
       d.querySelector('.dlg-fechar').addEventListener('click', () => d.close());
@@ -765,6 +859,9 @@
     montarNav();
     montarRevisao();
     montarImpressao();
+    const dataAtual = dados.atualizado.split('-').reverse().join('/');
+    document.getElementById('rod-atual').textContent = 'Atualizado em ' + dataAtual;
+    document.getElementById('sobre-atual').textContent = 'Última atualização: ' + dataAtual + '. ' + ordem.length + ' eventos, ' + (dados.personagens || []).length + ' personagens e ' + (dados.glossario || []).length + ' termos no glossário.';
     ajustarRodape();
     const inicial = decodeURIComponent(location.hash.slice(1));
     selecionar(indice.has(inicial) ? inicial : ordem[0], false);
