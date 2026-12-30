@@ -47,7 +47,7 @@
   const revisado = (ev) => ITENS.every(([k]) => ev.revisao[k] === 'revisado');
   const qtdRevisados = (ev) => ITENS.filter(([k]) => ev.revisao[k] === 'revisado').length;
   const temFonte = (ev) => ev.referencias.some((r) => !r.startsWith('calendario-judaico'));
-  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc', 'Números': 'nm', 'Juízes': 'jz', '1 Samuel': '1sm', 'Isaías': 'is', 'Jeremias': 'jr', 'Ezequiel': 'ez', 'Daniel': 'dn', 'Ester': 'et', 'Malaquias': 'ml', 'João': 'jo', 'Atos': 'at', 'Levítico': 'lv', 'Rute': 'rt', 'Jó': 'job', 'Jonas': 'jn', 'Hebreus': 'hb', 'Miqueias': 'mq', 'Provérbios': 'pv', 'Salmos': 'sl', 'Romanos': 'rm', 'Tiago': 'tg', 'Marcos': 'mc', 'Gálatas': 'gl', '1 Coríntios': '1co', 'Apocalipse': 'ap', 'Filipenses': 'fp', 'Colossenses': 'cl', '1 Timóteo': '1tm', '2 Timóteo': '2tm', '1 Pedro': '1pe' };
+  const LIVROS = { 'Gênesis': 'gn', 'Êxodo': 'ex', 'Josué': 'js', '2 Samuel': '2sm', '1 Reis': '1rs', '2 Reis': '2rs', 'Esdras': 'ed', 'Neemias': 'ne', 'Mateus': 'mt', 'Lucas': 'lc', 'Números': 'nm', 'Juízes': 'jz', '1 Samuel': '1sm', 'Isaías': 'is', 'Jeremias': 'jr', 'Ezequiel': 'ez', 'Daniel': 'dn', 'Ester': 'et', 'Malaquias': 'ml', 'João': 'jo', 'Atos': 'at', 'Levítico': 'lv', 'Rute': 'rt', 'Jó': 'job', 'Jonas': 'jn', 'Hebreus': 'hb', 'Miqueias': 'mq', 'Provérbios': 'pv', 'Salmos': 'sl', 'Romanos': 'rm', 'Tiago': 'tg', 'Marcos': 'mc', 'Gálatas': 'gl', '1 Coríntios': '1co', 'Apocalipse': 'ap', 'Filipenses': 'fp', 'Colossenses': 'cl', '1 Timóteo': '1tm', '2 Timóteo': '2tm', '1 Pedro': '1pe', 'Tito': 'tt' };
   const linkBiblia = (trecho) => {
     const m = /^(\d? ?[^\d]+?) (\d+)/.exec(trecho.split(';')[0].trim());
     return m && LIVROS[m[1]] ? 'https://www.bibliaonline.com.br/ara/' + LIVROS[m[1]] + '/' + m[2] : '';
@@ -100,7 +100,7 @@
     let m = /\(c?\.? ?(\d+) a\.C\.\)/.exec(data);
     if (m) return -Number(m[1]);
     m = /AM (\d+)/.exec(data);
-    if (m) return Number(m[1]) - 3762;
+    if (m) return Number(m[1]) - 4115;
     m = /Séc\. ([IVXL]+)/.exec(data);
     if (m) { const s = deRomano(m[1]); return aC ? -(s * 100 - 50) : s * 100 - 50; }
     m = /(\d+)/.exec(data);
@@ -439,7 +439,8 @@
       pp.referencias.forEach((r) => ol.append(itemReferencia(r)));
       if (!pp.referencias.length) ol.append(el('li', null, 'Fonte a localizar.'));
       if (pp.imagem) ol.append(el('li', 'credito', 'Imagem: ' + pp.imagem.credito));
-      corpo.append(evs, ol, el('span', 'status', ROTULO[pp.revisao] || 'Não revisado'));
+      if (evs.children.length > 1) corpo.append(evs);
+      corpo.append(ol, el('span', 'status', ROTULO[pp.revisao] || 'Não revisado'));
       art.append(corpo);
       lista.append(art);
     });
@@ -523,7 +524,7 @@
     const ul = el('ul');
     ev.mundo.forEach((m) => ul.append(el('li', null, m)));
     sMundo.append(ul);
-    const semData = ev.mundo.every((m) => /^Sem correspondência/.test(m));
+    const semData = ev.mundo.every((m) => /^(Sem correspondência|Data incerta)/.test(m));
     if (!semData && !(ev.referenciasMundo || []).length) sMundo.append(el('p', 'p-notas', 'Fonte destes eventos do mundo: a localizar.'));
     p.append(sMundo);
 

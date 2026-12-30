@@ -1,6 +1,6 @@
 {
   "versao": 7,
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-30",
   "tipos": {
     "biblia": {
       "nome": "Bíblia",
@@ -81,7 +81,7 @@
       "url": "https://ipjardimguanabara.org/origens-historicas-do-presbiterianismo/"
     },
     "cpaj-norte-americano": {
-      "texto": "CENTRO PRESBITERIANO DE PÓS-GRADUAÇÃO ANDREW JUMPER. O presbiterianismo norte-americano. São Paulo: Mackenzie, [s.d.]. Acesso em: 19 dez. 2026.",
+      "texto": "CENTRO PRESBITERIANO DE PÓS-GRADUAÇÃO ANDREW JUMPER. O presbiterianismo norte-americano. São Paulo: Mackenzie, [s.d.]. A página não informa o autor. Acesso em: 30 dez. 2026.",
       "url": "https://cpaj.mackenzie.br/recursos/historia-de-igreja/artigo?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=24323&cHash=b975e600e180bcc28e74acf2c4c2d42c"
     },
     "gerber-twopathways": {
@@ -89,7 +89,7 @@
       "url": "https://www.twopathways.org/p/a-brief-history-of-presbyterianism"
     },
     "wpa-72": {
-      "texto": "ARRIANO. Anábase de Alexandre, II.16–24.",
+      "texto": "ARRIANO. The campaigns of Alexander. Tradução de Aubrey de Sélincourt. Harmondsworth: Penguin Books, 1976. ISBN 978-0-14-044253-3. Livro II, 16–24.",
       "url": "",
       "impresso": true
     },
@@ -201,6 +201,406 @@
     "ipb-sobre-pagina": {
       "texto": "IGREJA PRESBITERIANA DO BRASIL. Sobre a IPB. Disponível em: https://www.ipb.org.br/sobre-a-ipb. Acesso em: 19 dez. 2026.",
       "url": "https://www.ipb.org.br/sobre-a-ipb"
+    },
+    "whe-ur": {
+      "texto": "MARK, Joshua J. Ur: The Great Biblical City Abandoned by the Gods. World History Encyclopedia, 20 jan. 2026. Disponível em: https://www.worldhistory.org/ur/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/ur/"
+    },
+    "whe-shulgi-of-ur": {
+      "texto": "MARK, Joshua J. Shulgi of Ur: Greatest King of the Ur III Period. World History Encyclopedia, 28 abr. 2026. Disponível em: https://www.worldhistory.org/Shulgi_of_Ur/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Shulgi_of_Ur/"
+    },
+    "whe-code-of-ur-nammu": {
+      "texto": "MARK, Joshua J. Code of Ur-Nammu: The Oldest Law Code in the World. World History Encyclopedia, 22 abr. 2026. Disponível em: https://www.worldhistory.org/Code_of_Ur-Nammu/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Code_of_Ur-Nammu/"
+    },
+    "whe-senusret-iii": {
+      "texto": "MARK, Joshua J. Senusret III: Greatest Egyptian Monarch of the Middle Kingdom. World History Encyclopedia, 26 jul. 2017. Disponível em: https://www.worldhistory.org/Senusret_III/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Senusret_III/"
+    },
+    "whe-sea-peoples": {
+      "texto": "MARK, Joshua J. Sea Peoples. World History Encyclopedia, 2 set. 2009. Disponível em: https://www.worldhistory.org/Sea_Peoples/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Sea_Peoples/"
+    },
+    "whe-amarna-letters": {
+      "texto": "SCOVILLE, Priscila. Amarna Letters. World History Encyclopedia, 6 nov. 2015. Disponível em: https://www.worldhistory.org/Amarna_Letters/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Amarna_Letters/"
+    },
+    "whe-middle-kingdom-of-egypt": {
+      "texto": "MARK, Joshua J. Middle Kingdom of Egypt: Ancient Egypt's Classical Age. World History Encyclopedia, 23 jun. 2026. Disponível em: https://www.worldhistory.org/Middle_Kingdom_of_Egypt/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Middle_Kingdom_of_Egypt/"
+    },
+    "whe-bronze-age-collapse": {
+      "texto": "MARK, Joshua J. Bronze Age Collapse: The Decline and Fall of Mediterranean Civilization. World History Encyclopedia, 25 ago. 2026. Disponível em: https://www.worldhistory.org/Bronze_Age_Collapse/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Bronze_Age_Collapse/"
+    },
+    "whe-tiglath-pileser-i": {
+      "texto": "MARK, Joshua J. Tiglath Pileser I. World History Encyclopedia, 24 jun. 2014. Disponível em: https://www.worldhistory.org/Tiglath_Pileser_I/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Tiglath_Pileser_I/"
+    },
+    "whe-zhou-dynasty": {
+      "texto": "MARK, Joshua J. Zhou Dynasty. World History Encyclopedia, 1 jul. 2020. Disponível em: https://www.worldhistory.org/Zhou_Dynasty/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Zhou_Dynasty/"
+    },
+    "whe-hittite": {
+      "texto": "MARK, Joshua J. The Hittites. World History Encyclopedia, 1 maio 2018. Disponível em: https://www.worldhistory.org/hittite/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/hittite/"
+    },
+    "whe-philistines": {
+      "texto": "DENOVA, Rebecca. Philistines. World History Encyclopedia, 28 jan. 2022. Disponível em: https://www.worldhistory.org/Philistines/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Philistines/"
+    },
+    "whe-neo-assyrian-empire": {
+      "texto": "MARK, Joshua J. Neo-Assyrian Empire. World History Encyclopedia, 30 jun. 2014. Disponível em: https://www.worldhistory.org/Neo-Assyrian_Empire/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Neo-Assyrian_Empire/"
+    },
+    "whe-ur-nammu": {
+      "texto": "MARK, Joshua J. Ur-Nammu: Founder of the Sumerian Renaissance. World History Encyclopedia, 21 abr. 2026. Disponível em: https://www.worldhistory.org/Ur-Nammu/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Ur-Nammu/"
+    },
+    "whe-alphabet": {
+      "texto": "CRABBEN, Jan van der. Alphabet. World History Encyclopedia, 28 abr. 2011. Disponível em: https://www.worldhistory.org/alphabet/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/alphabet/"
+    },
+    "whe-kadesh": {
+      "texto": "MARK, Joshua J. Kadesh. World History Encyclopedia, 2 set. 2009. Disponível em: https://www.worldhistory.org/Kadesh/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Kadesh/"
+    },
+    "whe-thales-of-miletus": {
+      "texto": "MARK, Joshua J. Thales of Miletus. World History Encyclopedia, 2 set. 2009. Disponível em: https://www.worldhistory.org/Thales_of_Miletus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Thales_of_Miletus/"
+    },
+    "whe-romulus-and-remus": {
+      "texto": "GARCIA, Brittany. Romulus and Remus. World History Encyclopedia, 18 abr. 2018. Disponível em: https://www.worldhistory.org/Romulus_and_Remus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Romulus_and_Remus/"
+    },
+    "whe-sargon-ii": {
+      "texto": "MARK, Joshua J. Sargon II. World History Encyclopedia, 3 jul. 2014. Disponível em: https://www.worldhistory.org/Sargon_II/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Sargon_II/"
+    },
+    "whe-nebuchadnezzar-ii": {
+      "texto": "MARK, Joshua J. Nebuchadnezzar II. World History Encyclopedia, 7 nov. 2018. Disponível em: https://www.worldhistory.org/Nebuchadnezzar_II/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Nebuchadnezzar_II/"
+    },
+    "whe-olympic-games": {
+      "texto": "CARTWRIGHT, Mark. Ancient Olympic Games. World History Encyclopedia, 13 mar. 2018. Disponível em: https://www.worldhistory.org/Olympic_Games/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Olympic_Games/"
+    },
+    "whe-nineveh": {
+      "texto": "MARK, Joshua J. Nineveh: The Great Cultural Center That Became the \"City of Sin\". World History Encyclopedia, 26 fev. 2026. Disponível em: https://www.worldhistory.org/nineveh/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/nineveh/"
+    },
+    "whe-aeschylus": {
+      "texto": "CARTWRIGHT, Mark. Aeschylus. World History Encyclopedia, 10 dez. 2015. Disponível em: https://www.worldhistory.org/Aeschylus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Aeschylus/"
+    },
+    "whe-cyrus-the-great": {
+      "texto": "NIJSSEN, Daan. Cyrus the Great. World History Encyclopedia, 21 fev. 2018. Disponível em: https://www.worldhistory.org/Cyrus_the_Great/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Cyrus_the_Great/"
+    },
+    "whe-roman-republic": {
+      "texto": "WASSON, Donald L. Roman Republic. World History Encyclopedia, 7 abr. 2016. Disponível em: https://www.worldhistory.org/Roman_Republic/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Roman_Republic/"
+    },
+    "whe-peloponnesian-war": {
+      "texto": "CARTWRIGHT, Mark. Peloponnesian War. World History Encyclopedia, 2 maio 2018. Disponível em: https://www.worldhistory.org/Peloponnesian_War/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Peloponnesian_War/"
+    },
+    "whe-pericles": {
+      "texto": "MARK, Joshua J. Pericles. World History Encyclopedia, 28 mar. 2018. Disponível em: https://www.worldhistory.org/pericles/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/pericles/"
+    },
+    "whe-herodotus": {
+      "texto": "MARK, Joshua J. Herodotus. World History Encyclopedia, 19 out. 2022. Disponível em: https://www.worldhistory.org/herodotus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/herodotus/"
+    },
+    "whe-battle-of-salamis": {
+      "texto": "CARTWRIGHT, Mark. Battle of Salamis. World History Encyclopedia, 5 maio 2013. Disponível em: https://www.worldhistory.org/Battle_of_Salamis/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Battle_of_Salamis/"
+    },
+    "whe-library-of-alexandria": {
+      "texto": "MARK, Joshua J. Library of Alexandria. World History Encyclopedia, 25 jul. 2023. Disponível em: https://www.worldhistory.org/Library_of_Alexandria/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Library_of_Alexandria/"
+    },
+    "whe-third-intermediate-period-of-egypt": {
+      "texto": "MARK, Joshua J. Third Intermediate Period of Egypt: Era of Foreign Invasion. World History Encyclopedia, 25 jun. 2026. Disponível em: https://www.worldhistory.org/Third_Intermediate_Period_of_Egypt/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Third_Intermediate_Period_of_Egypt/"
+    },
+    "whe-julius-caesar": {
+      "texto": "MARK, Joshua J. Julius Caesar. World History Encyclopedia, 28 abr. 2011. Disponível em: https://www.worldhistory.org/Julius_Caesar/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Julius_Caesar/"
+    },
+    "whe-battle-of-pydna": {
+      "texto": "WASSON, Donald L. Battle of Pydna. World History Encyclopedia, 19 fev. 2015. Disponível em: https://www.worldhistory.org/Battle_of_Pydna/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Battle_of_Pydna/"
+    },
+    "whe-aristotle": {
+      "texto": "MARK, Joshua J. Aristotle. World History Encyclopedia, 22 maio 2019. Disponível em: https://www.worldhistory.org/aristotle/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/aristotle/"
+    },
+    "whe-pontius-pilate": {
+      "texto": "DENOVA, Rebecca. Pontius Pilate. World History Encyclopedia, 25 out. 2022. Disponível em: https://www.worldhistory.org/Pontius_Pilate/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Pontius_Pilate/"
+    },
+    "whe-tiberius": {
+      "texto": "MARK, Harrison W. Tiberius: The Reclusive Roman Emperor. World History Encyclopedia, 5 mar. 2026. Disponível em: https://www.worldhistory.org/Tiberius/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Tiberius/"
+    },
+    "whe-augustus": {
+      "texto": "MARK, Joshua J. Augustus. World History Encyclopedia, 4 maio 2018. Disponível em: https://www.worldhistory.org/augustus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/augustus/"
+    },
+    "whe-sejanus": {
+      "texto": "PRESCIUTTINI, Giacomo. Sejanus. World History Encyclopedia, 20 abr. 2017. Disponível em: https://www.worldhistory.org/sejanus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/sejanus/"
+    },
+    "whe-herod-the-great": {
+      "texto": "CARTWRIGHT, Mark. Herod the Great. World History Encyclopedia, 12 set. 2016. Disponível em: https://www.worldhistory.org/Herod_the_Great/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Herod_the_Great/"
+    },
+    "whe-han-dynasty": {
+      "texto": "MARK, Joshua J. Han Dynasty. World History Encyclopedia, 3 jul. 2020. Disponível em: https://www.worldhistory.org/Han_Dynasty/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Han_Dynasty/"
+    },
+    "whe-claudius": {
+      "texto": "MARK, Harrison W. Claudius: The Unlikely Roman Emperor. World History Encyclopedia, 2 mar. 2026. Disponível em: https://www.worldhistory.org/claudius/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/claudius/"
+    },
+    "whe-colosseum": {
+      "texto": "CARTWRIGHT, Mark. Colosseum: Rome's Great Flavian Amphitheatre. World History Encyclopedia, 29 maio 2018. Disponível em: https://www.worldhistory.org/Colosseum/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Colosseum/"
+    },
+    "whe-roman-britain": {
+      "texto": "WASSON, Donald L. Roman Britain. World History Encyclopedia, 30 jan. 2017. Disponível em: https://www.worldhistory.org/Roman_Britain/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Roman_Britain/"
+    },
+    "whe-crisis-of-the-third-century": {
+      "texto": "MARK, Joshua J. The Crisis of the Third Century: A Pivotal Era of Ancient Rome. World History Encyclopedia, 30 jan. 2026. Disponível em: https://www.worldhistory.org/Crisis_of_the_Third_Century/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Crisis_of_the_Third_Century/"
+    },
+    "whe-masada": {
+      "texto": "DENOVA, Rebecca. Masada. World History Encyclopedia, 7 nov. 2019. Disponível em: https://www.worldhistory.org/Masada/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Masada/"
+    },
+    "whe-suleiman-the-magnificent": {
+      "texto": "OXFORD UNIVERSITY PRESS. Suleiman the Magnificent. World History Encyclopedia, 27 fev. 2023. Disponível em: https://www.worldhistory.org/Suleiman_the_Magnificent/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Suleiman_the_Magnificent/"
+    },
+    "whe-kingdom-of-nabatea": {
+      "texto": "MARK, Joshua J. Kingdom of Nabatea. World History Encyclopedia, 5 mar. 2018. Disponível em: https://www.worldhistory.org/Kingdom_of_Nabatea/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Kingdom_of_Nabatea/"
+    },
+    "whe-domitian": {
+      "texto": "WASSON, Donald L. Domitian. World History Encyclopedia, 25 abr. 2013. Disponível em: https://www.worldhistory.org/domitian/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/domitian/"
+    },
+    "whe-constantine-i": {
+      "texto": "WASSON, Donald L. Constantine I. World History Encyclopedia, 19 abr. 2013. Disponível em: https://www.worldhistory.org/Constantine_I/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Constantine_I/"
+    },
+    "whe-constantinople": {
+      "texto": "WASSON, Donald L. Constantinople. World History Encyclopedia, 9 abr. 2013. Disponível em: https://www.worldhistory.org/Constantinople/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Constantinople/"
+    },
+    "whe-diocletian": {
+      "texto": "WASSON, Donald L. Diocletian. World History Encyclopedia, 2 fev. 2014. Disponível em: https://www.worldhistory.org/Diocletian/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Diocletian/"
+    },
+    "whe-vandals": {
+      "texto": "MARK, Joshua J. Vandals. World History Encyclopedia, 25 nov. 2014. Disponível em: https://www.worldhistory.org/Vandals/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Vandals/"
+    },
+    "whe-attila-the-hun": {
+      "texto": "MARK, Joshua J. Attila the Hun. World History Encyclopedia, 19 mar. 2018. Disponível em: https://www.worldhistory.org/Attila_the_Hun/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Attila_the_Hun/"
+    },
+    "whe-western-roman-empire": {
+      "texto": "MARK, Joshua J. Western Roman Empire. World History Encyclopedia, 27 set. 2019. Disponível em: https://www.worldhistory.org/Western_Roman_Empire/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Western_Roman_Empire/"
+    },
+    "whe-abbasid-dynasty": {
+      "texto": "KHAN, Syed Muhammad. Abbasid Dynasty. World History Encyclopedia, 25 mar. 2020. Disponível em: https://www.worldhistory.org/Abbasid_Dynasty/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+    },
+    "whe-norman-conquest-of-england": {
+      "texto": "CARTWRIGHT, Mark. Norman Conquest of England. World History Encyclopedia, 24 jan. 2019. Disponível em: https://www.worldhistory.org/Norman_Conquest_of_England/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Norman_Conquest_of_England/"
+    },
+    "whe-prophet-muhammad": {
+      "texto": "KHAN, Syed Muhammad. Prophet Muhammad. World History Encyclopedia, 2 dez. 2019. Disponível em: https://www.worldhistory.org/Prophet_Muhammad/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Prophet_Muhammad/"
+    },
+    "whe-song-dynasty": {
+      "texto": "CARTWRIGHT, Mark. Song Dynasty. World History Encyclopedia, 26 set. 2017. Disponível em: https://www.worldhistory.org/Song_Dynasty/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Song_Dynasty/"
+    },
+    "whe-hundred-years-war": {
+      "texto": "CARTWRIGHT, Mark. Hundred Years' War. World History Encyclopedia, 17 mar. 2020. Disponível em: https://www.worldhistory.org/Hundred_Years'_War/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Hundred_Years'_War/"
+    },
+    "whe-peasants-revolt": {
+      "texto": "CARTWRIGHT, Mark. Peasants' Revolt: Wat Tyler's Rebellion in 1381. World History Encyclopedia, 23 jan. 2020. Disponível em: https://www.worldhistory.org/Peasants'_Revolt/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Peasants'_Revolt/"
+    },
+    "whe-battle-of-agincourt": {
+      "texto": "CARTWRIGHT, Mark. Battle of Agincourt. World History Encyclopedia, 2 mar. 2020. Disponível em: https://www.worldhistory.org/Battle_of_Agincourt/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Battle_of_Agincourt/"
+    },
+    "whe-corinth": {
+      "texto": "CARTWRIGHT, Mark. Corinth. World History Encyclopedia, 2 set. 2009. Disponível em: https://www.worldhistory.org/corinth/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/corinth/"
+    },
+    "whe-wars-of-the-roses": {
+      "texto": "CARTWRIGHT, Mark. Wars of the Roses. World History Encyclopedia, 24 fev. 2020. Disponível em: https://www.worldhistory.org/Wars_of_the_Roses/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Wars_of_the_Roses/"
+    },
+    "whe-ferdinand-magellan": {
+      "texto": "CARTWRIGHT, Mark. Ferdinand Magellan. World History Encyclopedia, 16 jun. 2021. Disponível em: https://www.worldhistory.org/Ferdinand_Magellan/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Ferdinand_Magellan/"
+    },
+    "whe-black-death": {
+      "texto": "CARTWRIGHT, Mark. Black Death. World History Encyclopedia, 5 abr. 2023. Disponível em: https://www.worldhistory.org/Black_Death/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Black_Death/"
+    },
+    "whe-dante-alighieri": {
+      "texto": "CARTWRIGHT, Mark. Dante Alighieri. World History Encyclopedia, 12 out. 2020. Disponível em: https://www.worldhistory.org/Dante_Alighieri/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Dante_Alighieri/"
+    },
+    "whe-hernan-cortes": {
+      "texto": "CARTWRIGHT, Mark. Hernán Cortés. World History Encyclopedia, 30 jun. 2022. Disponível em: https://www.worldhistory.org/Hernan_Cortes/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Hernan_Cortes/"
+    },
+    "whe-portuguese-empire": {
+      "texto": "CARTWRIGHT, Mark. Portuguese Empire. World History Encyclopedia, 19 jul. 2021. Disponível em: https://www.worldhistory.org/Portuguese_Empire/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Portuguese_Empire/"
+    },
+    "whe-ramesses-ii": {
+      "texto": "MARK, Joshua J. Ramesses II. World History Encyclopedia, 2 set. 2009. Disponível em: https://www.worldhistory.org/Ramesses_II/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Ramesses_II/"
+    },
+    "whe-new-kingdom-of-egypt": {
+      "texto": "MARK, Joshua J. New Kingdom of Egypt: The Age of Empire. World History Encyclopedia, 4 jun. 2026. Disponível em: https://www.worldhistory.org/New_Kingdom_of_Egypt/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/New_Kingdom_of_Egypt/"
+    },
+    "whe-elizabeth-i-of-england": {
+      "texto": "CARTWRIGHT, Mark. Elizabeth I of England. World History Encyclopedia, 26 maio 2020. Disponível em: https://www.worldhistory.org/Elizabeth_I_of_England/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Elizabeth_I_of_England/"
+    },
+    "whe-sir-thomas-more": {
+      "texto": "CARTWRIGHT, Mark. Sir Thomas More. World History Encyclopedia, 23 abr. 2020. Disponível em: https://www.worldhistory.org/Sir_Thomas_More/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Sir_Thomas_More/"
+    },
+    "whe-thirty-years-war": {
+      "texto": "MARK, Joshua J. Thirty Years' War. World History Encyclopedia, 11 ago. 2022. Disponível em: https://www.worldhistory.org/Thirty_Years'_War/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Thirty_Years'_War/"
+    },
+    "whe-french-revolution": {
+      "texto": "MARK, Harrison W. French Revolution. World History Encyclopedia, 12 jan. 2023. Disponível em: https://www.worldhistory.org/French_Revolution/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/French_Revolution/"
+    },
+    "whe-english-civil-wars": {
+      "texto": "CARTWRIGHT, Mark. English Civil Wars. World History Encyclopedia, 18 fev. 2022. Disponível em: https://www.worldhistory.org/English_Civil_Wars/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/English_Civil_Wars/"
+    },
+    "whe-peace-of-westphalia": {
+      "texto": "GIBSON, Elliott. Peace of Westphalia. World History Encyclopedia, 17 jan. 2025. Disponível em: https://www.worldhistory.org/Peace_of_Westphalia/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Peace_of_Westphalia/"
+    },
+    "whe-queen-victoria": {
+      "texto": "CARTWRIGHT, Mark. Queen Victoria. World History Encyclopedia, 31 jan. 2023. Disponível em: https://www.worldhistory.org/Queen_Victoria/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Queen_Victoria/"
+    },
+    "whe-moabite-stone-mesha-stele": {
+      "texto": "BROWN, William. Moabite Stone [Mesha Stele]. World History Encyclopedia, 11 fev. 2019. Disponível em: https://www.worldhistory.org/Moabite_Stone_[Mesha_Stele]/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Moabite_Stone_[Mesha_Stele]/"
+    },
+    "whe-charlemagne": {
+      "texto": "MARK, Joshua J. Charlemagne. World History Encyclopedia, 25 mar. 2019. Disponível em: https://www.worldhistory.org/Charlemagne/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Charlemagne/"
+    },
+    "whe-first-crusade": {
+      "texto": "CARTWRIGHT, Mark. First Crusade. World History Encyclopedia, 9 jul. 2018. Disponível em: https://www.worldhistory.org/First_Crusade/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/First_Crusade/"
+    },
+    "whe-desiderius-erasmus": {
+      "texto": "CARTWRIGHT, Mark. Desiderius Erasmus. World History Encyclopedia, 28 out. 2020. Disponível em: https://www.worldhistory.org/Desiderius_Erasmus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Desiderius_Erasmus/"
+    },
+    "whe-american-civil-war": {
+      "texto": "MARK, Joshua J. American Civil War: The Birthpangs of the United States. World History Encyclopedia, 12 jan. 2026. Disponível em: https://www.worldhistory.org/American_Civil_War/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/American_Civil_War/"
+    },
+    "whe-jan-hus": {
+      "texto": "MARK, Joshua J. Jan Hus. World History Encyclopedia, 16 nov. 2021. Disponível em: https://www.worldhistory.org/Jan_Hus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Jan_Hus/"
+    },
+    "whe-philip-melanchthon": {
+      "texto": "MARK, Joshua J. Philip Melanchthon. World History Encyclopedia, 21 dez. 2021. Disponível em: https://www.worldhistory.org/Philip_Melanchthon/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Philip_Melanchthon/"
+    },
+    "whe-huldrych-zwingli": {
+      "texto": "MARK, Joshua J. Huldrych Zwingli. World History Encyclopedia, 13 jan. 2022. Disponível em: https://www.worldhistory.org/Huldrych_Zwingli/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Huldrych_Zwingli/"
+    },
+    "whe-johannes-gutenberg": {
+      "texto": "MARK, Joshua J. Johannes Gutenberg. World History Encyclopedia, 25 jul. 2022. Disponível em: https://www.worldhistory.org/Johannes_Gutenberg/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Johannes_Gutenberg/"
+    },
+    "whe-nero": {
+      "texto": "MARK, Harrison W. Nero: The Artist Emperor. World History Encyclopedia, 3 mar. 2026. Disponível em: https://www.worldhistory.org/Nero/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Nero/"
+    },
+    "whe-william-tyndale": {
+      "texto": "MARK, Joshua J. William Tyndale. World History Encyclopedia, 2 abr. 2022. Disponível em: https://www.worldhistory.org/William_Tyndale/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/William_Tyndale/"
+    },
+    "whe-tacitus": {
+      "texto": "WASSON, Donald L. Tacitus. World History Encyclopedia, 2 jun. 2020. Disponível em: https://www.worldhistory.org/tacitus/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/tacitus/"
+    },
+    "whe-portuguese-brazil": {
+      "texto": "CARTWRIGHT, Mark. Portuguese Brazil. World History Encyclopedia, 8 jul. 2021. Disponível em: https://www.worldhistory.org/Portuguese_Brazil/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Portuguese_Brazil/"
+    },
+    "whe-spanish-armada": {
+      "texto": "CARTWRIGHT, Mark. Spanish Armada. World History Encyclopedia, 28 maio 2020. Disponível em: https://www.worldhistory.org/Spanish_Armada/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Spanish_Armada/"
+    },
+    "whe-john-calvin": {
+      "texto": "MARK, Joshua J. John Calvin. World History Encyclopedia, 16 mar. 2022. Disponível em: https://www.worldhistory.org/John_Calvin/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/John_Calvin/"
+    },
+    "whe-martin-luther": {
+      "texto": "MARK, Joshua J. Martin Luther. World History Encyclopedia, 30 nov. 2021. Disponível em: https://www.worldhistory.org/Martin_Luther/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/Martin_Luther/"
+    },
+    "catholic-teodosio": {
+      "texto": "FORTESCUE, Adrian. Theodosius I. In: THE CATHOLIC ENCYCLOPEDIA. New York: Robert Appleton Company, 1912. v. 14. Disponível em: https://www.newadvent.org/cathen/14577d.htm. Acesso em: 30 dez. 2026.",
+      "url": "https://www.newadvent.org/cathen/14577d.htm"
+    },
+    "catholic-policarpo": {
+      "texto": "BACCHUS, Francis Joseph. St. Polycarp. In: THE CATHOLIC ENCYCLOPEDIA. New York: Robert Appleton Company, 1911. v. 12. Disponível em: https://www.newadvent.org/cathen/12219b.htm. Acesso em: 30 dez. 2026.",
+      "url": "https://www.newadvent.org/cathen/12219b.htm"
+    },
+    "catholic-irineu": {
+      "texto": "PONCELET, Albert. St. Irenaeus. In: THE CATHOLIC ENCYCLOPEDIA. New York: Robert Appleton Company, 1910. v. 8. Disponível em: https://www.newadvent.org/cathen/08130b.htm. Acesso em: 30 dez. 2026.",
+      "url": "https://www.newadvent.org/cathen/08130b.htm"
+    },
+    "catholic-atanasio": {
+      "texto": "CLIFFORD, Cornelius. St. Athanasius. In: THE CATHOLIC ENCYCLOPEDIA. New York: Robert Appleton Company, 1907. v. 2. Disponível em: https://www.newadvent.org/cathen/02035a.htm. Acesso em: 30 dez. 2026.",
+      "url": "https://www.newadvent.org/cathen/02035a.htm"
+    },
+    "catholic-jeronimo": {
+      "texto": "SALTET, Louis. St. Jerome. In: THE CATHOLIC ENCYCLOPEDIA. New York: Robert Appleton Company, 1910. v. 8. Disponível em: https://www.newadvent.org/cathen/08341a.htm. Acesso em: 30 dez. 2026.",
+      "url": "https://www.newadvent.org/cathen/08341a.htm"
+    },
+    "ligonier-westminster": {
+      "texto": "COSBY, Brian. Who were the Westminster divines? Ligonier Ministries, 3 jun. 2024. Disponível em: https://learn.ligonier.org/articles/who-were-westminster-divines. Acesso em: 30 dez. 2026.",
+      "url": "https://learn.ligonier.org/articles/who-were-westminster-divines"
+    },
+    "whe-john-knox": {
+      "texto": "MARK, Joshua J. John Knox. World History Encyclopedia, 31 mar. 2022. Disponível em: https://www.worldhistory.org/John_Knox/. Acesso em: 30 dez. 2026.",
+      "url": "https://www.worldhistory.org/John_Knox/"
     }
   },
   "periodos": [
@@ -212,7 +612,7 @@
       "eventos": [
         {
           "id": "criacao",
-          "data": "AM 1 (3761 a.C.)",
+          "data": "AM 1 (c. 4114 a.C.)",
           "titulo": "Criação",
           "icone": "sun",
           "tipo": "biblia",
@@ -237,11 +637,15 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Cronologia revista em 30/12: anos AM pelas genealogias de Gênesis 5 e 11, convertidos para a.C. a partir do Êxodo em c. 1446 a.C. (1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40).",
+          "imagem": {
+            "arquivo": "Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+            "credito": "Michelangelo. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "queda",
-          "data": "AM 1 (tradição judaica)",
+          "data": "AM 1 (logo após a criação)",
           "titulo": "Queda",
           "icone": "tree",
           "tipo": "biblia",
@@ -287,7 +691,7 @@
             "arquivo": "Cain_leadeth_abel_to_death_tissot.jpg",
             "credito": "James Tissot. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "O primeiro homicídio mostra o avanço do pecado na família humana.",
+          "resumo": "Abel oferece a Deus as primícias do rebanho, e sua oferta é aceita; a de Caim, não. Irado, Caim mata o irmão no campo, no primeiro homicídio, e é condenado a ser fugitivo na terra.",
           "mundo": [
             "Sem correspondência datável na história secular."
           ],
@@ -336,7 +740,7 @@
         },
         {
           "id": "diluvio",
-          "data": "AM 1656 (c. 2105 a.C.)",
+          "data": "AM 1656 (c. 2458 a.C.)",
           "titulo": "Dilúvio",
           "icone": "wave",
           "tipo": "biblia",
@@ -349,7 +753,7 @@
             "arquivo": "Le_déluge_-_musée_de_beaux_arts_de_Nantes_20091017.jpg",
             "credito": "Léon Comerre. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Deus julga a corrupção da terra e preserva Noé e sua família na arca.",
+          "resumo": "Vendo que a maldade humana se multiplicara, Deus decide julgar a terra com um dilúvio. Noé, homem justo, constrói a arca e é preservado com a família e os animais; as águas cobrem a terra e depois baixam.",
           "mundo": [
             "Sem correspondência datável na história secular."
           ],
@@ -365,11 +769,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Cronologia revista em 30/12: anos AM pelas genealogias de Gênesis 5 e 11, convertidos para a.C. a partir do Êxodo em c. 1446 a.C. (1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40)."
         },
         {
           "id": "alianca-com-noe",
-          "data": "AM 1657 (c. 2104 a.C.)",
+          "data": "AM 1657 (c. 2457 a.C.)",
           "titulo": "Aliança com Noé",
           "icone": "ark",
           "tipo": "biblia",
@@ -402,7 +806,7 @@
         },
         {
           "id": "torre-de-babel",
-          "data": "AM 1996 (c. 1765 a.C.)",
+          "data": "AM 1996 (c. 2118 a.C.)",
           "titulo": "Torre de Babel",
           "icone": "tower",
           "tipo": "biblia",
@@ -417,12 +821,14 @@
           },
           "resumo": "A tentativa humana de se engrandecer termina com a confusão das línguas e a dispersão dos povos.",
           "mundo": [
-            "Surgimento das primeiras cidades na Mesopotâmia (aproximação a validar)."
+            "Terceira Dinastia de Ur, na Suméria (c. 2112–2004 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 11"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-ur-nammu"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -431,11 +837,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "AM 1996 segue a tradição judaica que liga Babel à morte de Pelegue (Gênesis 10:25). Cronologia revista em 30/12: anos AM pelas genealogias de Gênesis 5 e 11, convertidos para a.C. a partir do Êxodo em c. 1446 a.C. (1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40)."
         },
         {
           "id": "chamado-de-abraao",
-          "data": "c. 2000 a.C.",
+          "data": "c. 2091 a.C.",
           "titulo": "Chamado de Abraão",
           "icone": "star",
           "tipo": "biblia",
@@ -444,15 +850,18 @@
             "lat": 30.96,
             "lon": 46.1
           },
-          "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Na cronologia judaica o chamado cai em AM 2023 (c. 1738 a.C.); a partir daqui o site usa as datas convencionais.",
+          "resumo": "Deus chama Abraão de Ur e promete fazer dele uma grande nação, em quem as famílias da terra seriam abençoadas. Pela contagem das genealogias de Gênesis, o chamado cai em AM 2023; a partir daqui o site usa as datas antes de Cristo.",
           "mundo": [
-            "Ur, na Mesopotâmia, em seu auge (c. 2100–2000 a.C.).",
-            "Médio Império no Egito (c. 2050–1650 a.C.)."
+            "Ur, na Mesopotâmia, em seu auge sob a Terceira Dinastia (c. 2112–2004 a.C.).",
+            "Primeiro Período Intermediário no Egito, antes da reunificação do Médio Império (c. 2040 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 12"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-ur",
+            "whe-middle-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -461,11 +870,15 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Cronologia revista em 30/12: anos AM pelas genealogias de Gênesis 5 e 11, convertidos para a.C. a partir do Êxodo em c. 1446 a.C. (1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40).",
+          "imagem": {
+            "arquivo": "Peter_Paul_Rubens_016.jpg",
+            "credito": "Peter Paul Rubens. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "alianca-com-abraao",
-          "data": "c. 2000 a.C.",
+          "data": "c. 2085 a.C.",
           "titulo": "Aliança com Abraão",
           "icone": "star",
           "tipo": "biblia",
@@ -476,12 +889,14 @@
           },
           "resumo": "Deus firma aliança com Abraão, promete-lhe descendência e terra, e Abraão crê no Senhor.",
           "mundo": [
-            "Médio Império no Egito."
+            "Ur-Nammu, rei de Ur, promulga um dos códigos de leis mais antigos que se conhecem (c. 2100 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 15"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-code-of-ur-nammu"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -490,11 +905,15 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "A_Deep_Sleep_Fell_Upon_Abram_and_a_Horror_Seized_Him_(5752557).jpg",
+            "credito": "Gerard Hoet. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "sodoma-e-gomorra",
-          "data": "c. 2000 a.C.",
+          "data": "c. 2067 a.C.",
           "titulo": "Sodoma e Gomorra",
           "icone": "flame",
           "tipo": "biblia",
@@ -509,12 +928,14 @@
           },
           "resumo": "Deus destrói as cidades da planície por causa de sua maldade e livra Ló.",
           "mundo": [
-            "Cidades-estado na Mesopotâmia e em Canaã."
+            "Shulgi reina em Ur (c. 2094–2047 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 19"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-shulgi-of-ur"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -527,7 +948,7 @@
         },
         {
           "id": "nascimento-de-isaque",
-          "data": "c. 1975 a.C.",
+          "data": "c. 2066 a.C.",
           "titulo": "Nascimento de Isaque",
           "icone": "star",
           "tipo": "biblia",
@@ -538,13 +959,15 @@
           },
           "resumo": "Conforme a promessa, Sara, estéril e já idosa, dá à luz Isaque quando Abraão tinha cem anos. O nome lembra o riso de Sara diante da promessa.",
           "mundo": [
-            "Médio Império no Egito (c. 2050–1650 a.C.)."
+            "Mentuhotep II reunifica o Egito e inicia o Médio Império (c. 2040 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 18",
             "biblia-ara:Gênesis 21"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-middle-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -557,7 +980,7 @@
         },
         {
           "id": "sacrificio-de-isaque",
-          "data": "c. 1950 a.C.",
+          "data": "c. 2050 a.C.",
           "titulo": "Sacrifício de Isaque",
           "icone": "tent",
           "tipo": "biblia",
@@ -568,12 +991,14 @@
           },
           "resumo": "Abraão é provado ao oferecer Isaque, e Deus provê um cordeiro em seu lugar.",
           "mundo": [
-            "Médio Império no Egito."
+            "Médio Império no Egito (c. 2040–1782 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 22"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-middle-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -582,11 +1007,15 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Rembrandt_-_Sacrifice_of_Isaac_-_WGA19096.jpg",
+            "credito": "Rembrandt. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "isaque-e-rebeca",
-          "data": "c. 1935 a.C.",
+          "data": "c. 2026 a.C.",
           "titulo": "Isaque e Rebeca",
           "icone": "tent",
           "tipo": "biblia",
@@ -597,13 +1026,15 @@
           },
           "resumo": "O servo de Abraão encontra Rebeca entre os parentes do patriarca, e ela se torna esposa de Isaque. Depois de vinte anos, nascem os gêmeos Esaú e Jacó, e Deus anuncia que o mais velho servirá ao mais moço.",
           "mundo": [
-            "Mercadores de Assur comerciam com a Anatólia a partir da colônia de Kanesh (séc. XX–XVIII a.C.)."
+            "Queda de Ur diante dos elamitas (c. 2004 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 24",
             "biblia-ara:Gênesis 25"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-ur"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -616,7 +1047,7 @@
         },
         {
           "id": "isaque-e-jaco",
-          "data": "Séc. XX–XIX a.C.",
+          "data": "c. 1910 a.C.",
           "titulo": "Jacó, chamado Israel",
           "icone": "tent",
           "tipo": "biblia",
@@ -631,7 +1062,7 @@
           },
           "resumo": "A promessa passa a Isaque e a Jacó, que recebe o nome de Israel e é pai das doze tribos.",
           "mundo": [
-            "Expansão do comércio entre Mesopotâmia e Egito."
+            "Mercadores de Assur comerciam com a Anatólia a partir da colônia de Kanesh (séc. XX–XVIII a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 32"
@@ -680,7 +1111,7 @@
         },
         {
           "id": "jose-no-egito",
-          "data": "Séc. XIX a.C.",
+          "data": "c. 1898–1876 a.C.",
           "titulo": "José no Egito",
           "icone": "pyr",
           "tipo": "biblia",
@@ -695,12 +1126,14 @@
           },
           "resumo": "Vendido pelos irmãos, José chega a governador do Egito e acolhe a família de Jacó na fome.",
           "mundo": [
-            "Código de Hamurabi na Babilônia (c. 1754 a.C.)."
+            "Sesóstris III reina no Egito, no Médio Império (c. 1878–1839 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Gênesis 37–50"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-senusret-iii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -709,7 +1142,7 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Cronologia revista em 30/12: anos AM pelas genealogias de Gênesis 5 e 11, convertidos para a.C. a partir do Êxodo em c. 1446 a.C. (1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40)."
         },
         {
           "id": "escravidao-no-egito",
@@ -729,7 +1162,9 @@
           "referencias": [
             "biblia-ara:Êxodo 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -757,12 +1192,14 @@
           },
           "resumo": "Deus se revela a Moisés na sarça ardente e o envia para libertar Israel.",
           "mundo": [
-            "Novo Império egípcio."
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Êxodo 3"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -790,12 +1227,14 @@
           },
           "resumo": "Deus envia as pragas sobre o Egito e institui a Páscoa na noite da libertação.",
           "mundo": [
-            "Novo Império egípcio."
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Êxodo 12"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -830,7 +1269,10 @@
             "biblia-ara:Êxodo 14",
             "biblia-ara:1 Reis 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt",
+            "whe-ramesses-ii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -860,7 +1302,9 @@
             "biblia-ara:Êxodo 15",
             "biblia-ara:Miqueias 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -869,7 +1313,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Tissot_The_Songs_of_Joy.jpg",
+            "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+          }
         }
       ]
     },
@@ -894,14 +1342,17 @@
             "arquivo": "Decalogue_parchment_by_Jekuthiel_Sofer_1768.jpg",
             "credito": "Jekuthiel Sofer. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Deus entrega a Lei e firma aliança com Israel no monte Sinai.",
+          "resumo": "Três meses depois da saída do Egito, Israel acampa diante do monte Sinai. Deus desce sobre o monte, proclama os Dez Mandamentos e firma aliança com o povo, que promete obedecer.",
           "mundo": [
-            "Novo Império egípcio."
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
           ],
           "referencias": [
-            "biblia-ara:Êxodo 19–20"
+            "biblia-ara:Êxodo 19–20",
+            "biblia-ara:Êxodo 24"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -923,14 +1374,16 @@
             "lat": 28.54,
             "lon": 33.97
           },
-          "resumo": "O tabernáculo é erguido e a glória do Senhor enche a tenda.",
+          "resumo": "No primeiro dia do segundo ano após a saída do Egito, o tabernáculo é levantado conforme o modelo mostrado a Moisés. A nuvem cobre a tenda, a glória do Senhor a enche e passa a guiar o povo nas jornadas.",
           "mundo": [
-            "Novo Império egípcio."
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Êxodo 40"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -960,7 +1413,9 @@
             "biblia-ara:Êxodo 28",
             "biblia-ara:Levítico 8"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -988,12 +1443,14 @@
           },
           "resumo": "Por causa da incredulidade, Israel peregrina quarenta anos no deserto.",
           "mundo": [
-            "Novo Império egípcio."
+            "Novo Império egípcio (c. 1550–1070 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Números 14"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-new-kingdom-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1024,7 +1481,9 @@
             "biblia-ara:Josué 6",
             "biblia-ara:Hebreus 11"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-amarna-letters"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1057,7 +1516,9 @@
           "referencias": [
             "biblia-ara:Josué 1–24"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-amarna-letters"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1086,7 +1547,9 @@
           "referencias": [
             "biblia-ara:Juízes 2"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-bronze-age-collapse"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1095,7 +1558,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Samson_meurt_en_faisant_mourir_ses_ennemis_(5753424).jpg",
+            "credito": "Gerard Hoet. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "debora",
@@ -1110,13 +1577,15 @@
           },
           "resumo": "Débora, profetisa, julga Israel debaixo de uma palmeira na região de Efraim, a única mulher entre os juízes. Ela convoca Baraque contra Sísera, comandante do rei de Canaã, e o Senhor dá a vitória junto ao ribeiro de Quisom.",
           "mundo": [
-            "Tratado de paz entre Ramsés II e os hititas, após a batalha de Kadesh (c. 1259 a.C.)."
+            "Tratado de paz entre o Egito de Ramsés II e os hititas, depois da batalha de Kadesh (séc. XIII a.C.)."
           ],
           "referencias": [
             "biblia-ara:Juízes 4",
             "biblia-ara:Juízes 5"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-kadesh"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1146,7 +1615,9 @@
             "biblia-ara:Juízes 6",
             "biblia-ara:Juízes 7"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-sea-peoples"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1170,14 +1641,16 @@
           },
           "resumo": "Nos dias dos juízes, a moabita Rute não abandona a sogra Noemi e adota o povo e o Deus de Israel. Em Belém, Boaz a resgata e se casa com ela. Rute se torna bisavó do rei Davi e está na genealogia de Jesus.",
           "mundo": [
-            "Fim do Império Hitita na Anatólia (c. 1180 a.C.)."
+            "Fim do Império Hitita na Anatólia (c. 1200 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Rute 1",
             "biblia-ara:Rute 4",
             "biblia-ara:Mateus 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-hittite"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1201,14 +1674,16 @@
           },
           "resumo": "Nazireu desde o ventre, Sansão recebe do Espírito do Senhor força extraordinária e enfrenta os filisteus. Traído por Dalila, é capturado e cegado; na morte, derruba o templo de Dagom em Gaza. Julgou Israel vinte anos.",
           "mundo": [
-            "Tiglate-Pileser I leva a Assíria até o Mediterrâneo (reinou c. 1114–1076 a.C.)."
+            "Tiglate-Pileser I leva a Assíria até o Mediterrâneo (reinou c. 1115–1076 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Juízes 13",
             "biblia-ara:Juízes 15",
             "biblia-ara:Juízes 16"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-tiglath-pileser-i"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1241,7 +1716,9 @@
           "referencias": [
             "biblia-ara:1 Samuel 3"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-philistines"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1267,14 +1744,18 @@
             "arquivo": "Saul_Throws_Spear_at_David_by_George_Tinworth.png",
             "credito": "George Tinworth. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Israel pede um rei, e Saul é ungido como o primeiro.",
+          "resumo": "Israel pede um rei como as outras nações. Samuel unge Saul, da tribo de Benjamim, que vence os amonitas; depois, por desobedecer ao Senhor, ele é rejeitado como rei.",
           "mundo": [
             "Fenícios difundem o alfabeto pelo Mediterrâneo."
           ],
           "referencias": [
-            "biblia-ara:1 Samuel 10"
+            "biblia-ara:1 Samuel 8",
+            "biblia-ara:1 Samuel 10",
+            "biblia-ara:1 Samuel 15"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-alphabet"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1304,7 +1785,9 @@
             "biblia-ara:1 Samuel 16",
             "biblia-ara:1 Samuel 17"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-zhou-dynasty"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1313,7 +1796,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Osmar_Schindler_David_und_Goliath.jpg",
+            "credito": "Osmar Schindler. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "reinado-de-davi",
@@ -1337,7 +1824,9 @@
           "referencias": [
             "biblia-ara:2 Samuel 5–7"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-alphabet"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1361,14 +1850,16 @@
           },
           "resumo": "No início do reinado, Salomão pede a Deus um coração compreensivo para julgar o povo e recebe sabedoria, riquezas e glória. Sua fama atrai a rainha de Sabá, e a ele são atribuídos muitos provérbios.",
           "mundo": [
-            "Sesonque I funda a 22ª dinastia no Egito (c. 945 a.C.)."
+            "Sesonque I funda a 22ª dinastia no Egito (c. 943 a.C.)."
           ],
           "referencias": [
             "biblia-ara:1 Reis 3",
             "biblia-ara:1 Reis 10",
             "biblia-ara:Provérbios 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-third-intermediate-period-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1394,14 +1885,16 @@
             "arquivo": "Francois_Vatable,_reconstructie_van_de_tempel_van_Salomo_(detail).jpg",
             "credito": "François Vatable. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Salomão constrói o templo em Jerusalém como lugar de culto a Deus.",
+          "resumo": "No quarto ano de seu reinado, 480 anos depois da saída do Egito, Salomão começa a construir o templo em Jerusalém. Na dedicação, a glória do Senhor enche a casa, e Salomão ora pelo povo.",
           "mundo": [
-            "Dinastia Zhou na China."
+            "Dinastia Zhou na China (desde c. 1046 a.C.)."
           ],
           "referencias": [
             "biblia-ara:1 Reis 6–8"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-zhou-dynasty"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1423,14 +1916,16 @@
             "lat": 32.21,
             "lon": 35.28
           },
-          "resumo": "Após Salomão, o reino se divide em Israel, ao norte, e Judá, ao sul.",
+          "resumo": "Após a morte de Salomão, Roboão recusa aliviar os tributos, e dez tribos seguem Jeroboão. O reino se divide em Israel, ao norte, e Judá, ao sul, com capital em Jerusalém.",
           "mundo": [
-            "O faraó Sheshonq I invade a região (c. 925 a.C.)."
+            "O faraó Sesonque I, o Sisaque da Bíblia (1 Reis 14:25), faz campanhas militares em Canaã."
           ],
           "referencias": [
             "biblia-ara:1 Reis 12"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-third-intermediate-period-of-egypt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1439,7 +1934,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Jean-Honoré_Fragonard_-_Jeroboam_Offering_Sacrifice_for_the_Idol_-_WGA08049_(cropped).jpg",
+            "credito": "Jean-Honoré Fragonard. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "elias-no-carmelo",
@@ -1463,7 +1962,9 @@
           "referencias": [
             "biblia-ara:1 Reis 18"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-neo-assyrian-empire"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1495,7 +1996,9 @@
             "biblia-ara:2 Reis 4",
             "biblia-ara:2 Reis 5"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-moabite-stone-mesha-stele"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1557,7 +2060,10 @@
           "referencias": [
             "biblia-ara:Isaías 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-romulus-and-remus",
+            "whe-olympic-games"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1579,14 +2085,16 @@
             "lat": 32.28,
             "lon": 35.2
           },
-          "resumo": "A Assíria conquista o reino do norte e deporta sua população.",
+          "resumo": "Depois de três anos de cerco, a Assíria toma Samaria e deporta os israelitas. O texto bíblico explica a queda como juízo pela idolatria do reino do norte.",
           "mundo": [
             "Sargão II reina na Assíria."
           ],
           "referencias": [
             "biblia-ara:2 Reis 17"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-sargon-ii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1617,7 +2125,9 @@
             "biblia-ara:Jeremias 31",
             "biblia-ara:Jeremias 38"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nebuchadnezzar-ii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1650,7 +2160,9 @@
           "referencias": [
             "biblia-ara:2 Reis 22–23"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nineveh"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1681,7 +2193,10 @@
             "biblia-ara:2 Reis 25",
             "biblia-ara:Jeremias 25"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nebuchadnezzar-ii",
+            "whe-thales-of-miletus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1690,7 +2205,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Tissot_The_Flight_of_the_Prisoners.jpg",
+            "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+          }
         }
       ]
     },
@@ -1722,7 +2241,9 @@
           "referencias": [
             "biblia-ara:Daniel 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nebuchadnezzar-ii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1755,7 +2276,9 @@
           "referencias": [
             "biblia-ara:Ezequiel 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nebuchadnezzar-ii"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1784,7 +2307,9 @@
           "referencias": [
             "biblia-ara:Daniel 5"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-cyrus-the-great"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1814,7 +2339,9 @@
             "biblia-ara:Daniel 2",
             "biblia-ara:Daniel 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-cyrus-the-great"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1823,7 +2350,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions'_Den_-_Google_Art_Project.jpg",
+            "credito": "Peter Paul Rubens. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "decreto-de-ciro",
@@ -1843,7 +2374,9 @@
           "referencias": [
             "biblia-ara:Esdras 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-cyrus-the-great"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1865,14 +2398,16 @@
             "lat": 31.778,
             "lon": 35.235
           },
-          "resumo": "O templo é reconstruído e dedicado em Jerusalém.",
+          "resumo": "Incentivados pelos profetas Ageu e Zacarias, os judeus que voltaram do exílio terminam a reconstrução do templo no sexto ano do rei Dario e o dedicam com alegria.",
           "mundo": [
             "Início da República Romana (509 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Esdras 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-roman-republic"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1885,7 +2420,7 @@
         },
         {
           "id": "ester",
-          "data": "c. 480 a.C.",
+          "data": "c. 474 a.C.",
           "titulo": "Ester na Pérsia",
           "icone": "crown",
           "tipo": "biblia",
@@ -1898,14 +2433,18 @@
             "arquivo": "Edwin_Long_-_Queen_Esther_-_Google_Art_Project.jpg",
             "credito": "Edwin Long. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "A rainha Ester intercede junto ao rei Xerxes e livra os judeus da destruição.",
+          "resumo": "No 12º ano do rei Assuero (Xerxes), Hamã consegue um decreto para exterminar os judeus. A rainha Ester arrisca a vida ao procurar o rei e livra seu povo; a vitória dá origem à festa de Purim.",
           "mundo": [
             "Guerras Médicas: Batalha de Salamina (480 a.C.)."
           ],
           "referencias": [
-            "biblia-ara:Ester 4"
+            "biblia-ara:Ester 3",
+            "biblia-ara:Ester 4",
+            "biblia-ara:Ester 9"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-battle-of-salamis"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1936,7 +2475,9 @@
             "biblia-ara:Esdras 9",
             "biblia-ara:Esdras 10"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-aeschylus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -1972,7 +2513,10 @@
             "biblia-ara:Neemias 6",
             "biblia-ara:Neemias 8"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-pericles",
+            "whe-herodotus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2001,7 +2545,9 @@
           "referencias": [
             "biblia-ara:Malaquias 3"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-peloponnesian-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2036,7 +2582,9 @@
             "wpa-75",
             "biblia-ara:Daniel 8"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-aristotle"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2071,7 +2619,9 @@
             "wps-4",
             "wps-10"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-library-of-alexandria"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2095,13 +2645,15 @@
           },
           "resumo": "Contra a repressão de Antíoco IV à fé judaica, os Macabeus se revoltam; em 164 a.C. tomam Jerusalém e purificam o templo, origem da Festa da Dedicação citada em João 10.22.",
           "mundo": [
-            "Roma derrota Cartago (146 a.C.)."
+            "Roma vence a Macedônia na batalha de Pidna (168 a.C.)."
           ],
           "referencias": [
             "biblia-ara:Daniel 11",
             "biblia-ara:João 10"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-battle-of-pydna"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2136,7 +2688,9 @@
             "wpc-2",
             "wpc-5"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-julius-caesar"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2174,7 +2728,9 @@
             "biblia-ara:Lucas 1",
             "biblia-ara:Mateus 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-augustus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2183,7 +2739,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Annunciation_from_13th_century_Armenian_Gospel.jpg",
+            "credito": "Toros Roslin, evangeliário armênio do séc. XIII. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "nascimento-de-jesus",
@@ -2207,7 +2767,9 @@
           "referencias": [
             "biblia-ara:Mateus 2; Lucas 2"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-augustus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2238,7 +2800,9 @@
             "biblia-ara:Mateus 3",
             "biblia-ara:João 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-pontius-pilate"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2247,7 +2811,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "El_bautismo_de_Jesús,_por_José_Ferraz_de_Almeida_Júnior.jpg",
+            "credito": "Almeida Júnior. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "chamado-dos-doze",
@@ -2269,7 +2837,9 @@
             "biblia-ara:Mateus 9",
             "biblia-ara:Lucas 6"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-herod-the-great"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2300,7 +2870,9 @@
             "biblia-ara:João 11",
             "biblia-ara:João 12"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-sejanus"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2309,7 +2881,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project_(cropped).jpg",
+            "credito": "Eduard von Gebhardt. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "ultima-ceia",
@@ -2331,7 +2907,9 @@
             "biblia-ara:Lucas 22",
             "biblia-ara:João 13"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-pontius-pilate"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2340,7 +2918,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+            "credito": "Leonardo da Vinci. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "crucificacao",
@@ -2362,7 +2944,9 @@
             "biblia-ara:Lucas 23",
             "biblia-ara:João 19"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-tiberius"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2397,7 +2981,9 @@
             "biblia-ara:João 20",
             "biblia-ara:1 Coríntios 15"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-han-dynasty"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2406,7 +2992,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Rafael_-_ressureicaocristo01.jpg",
+            "credito": "Rafael. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "cruz-e-pentecostes",
@@ -2427,7 +3017,9 @@
             "ipb-linha-do-tempo",
             "biblia-ara:Atos 2"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-tiberius"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2436,7 +3028,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Vienna_Karlskirche_frescos4b.jpg",
+            "credito": "Johann Michael Rottmayr. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "martirio-de-estevao",
@@ -2486,7 +3082,9 @@
           "referencias": [
             "biblia-ara:Atos 8"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-pontius-pilate"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2516,7 +3114,9 @@
             "biblia-ara:Atos 9",
             "biblia-ara:Gálatas 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-kingdom-of-nabatea"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2525,7 +3125,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "La_conversion_de_Saint_Paul_Giordano_Nancy_3018.jpg",
+            "credito": "Luca Giordano. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "martirio-de-tiago",
@@ -2545,7 +3149,10 @@
           "referencias": [
             "biblia-ara:Atos 12"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-claudius",
+            "whe-roman-britain"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2640,7 +3247,9 @@
             "biblia-ara:Atos 16",
             "biblia-ara:Atos 18"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-corinth"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2666,14 +3275,18 @@
             "arquivo": "Robert,_Hubert_-_Incendie_à_Rome_-.jpg",
             "credito": "Hubert Robert. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Após o incêndio de Roma, Nero culpa e persegue os cristãos.",
+          "resumo": "Em 64, um grande incêndio destrói boa parte de Roma. Para afastar as suspeitas, Nero culpa os cristãos, que são presos e executados com crueldade, segundo o historiador Tácito.",
           "mundo": [
-            "Grande incêndio de Roma (64)."
+            "Nero inicia a construção da Domus Aurea, seu palácio em Roma (64)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-nero",
+            "whe-tacitus"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-nero"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2699,14 +3312,18 @@
             "arquivo": "(Venice)_La_distruzione_del_tempio_di_Gerusalemme_-Francesco_Hayez_-_gallerie_Accademia_Venice.jpg",
             "credito": "Francesco Hayez. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Tito destrói Jerusalém e o templo.",
+          "resumo": "Durante a revolta judaica contra Roma, o general Tito cerca Jerusalém e, em 70, destrói a cidade e o templo, como Jesus havia anunciado. O culto sacrificial do templo chega ao fim.",
           "mundo": [
             "Início da construção do Coliseu (c. 72)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-masada",
+            "biblia-ara:Mateus 24"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-colosseum"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2735,7 +3352,9 @@
           "referencias": [
             "biblia-ara:Apocalipse 1"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-domitian"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2744,7 +3363,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Johannes_op_Patmos_Saint_John_on_Patmos_Berlin,_Staatlichen_Museen_zu_Berlin,_Gemaldegalerie_HR.jpg",
+            "credito": "Hieronymus Bosch. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "perseguicao-de-decio",
@@ -2764,7 +3387,9 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-crisis-of-the-third-century"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2790,14 +3415,17 @@
             "arquivo": "The_Christian_Martyrs'_Last_Prayer_GA&C.jpg",
             "credito": "Jean-Léon Gérôme. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Diocleciano promove a perseguição mais dura contra a igreja.",
+          "resumo": "Em 303, Diocleciano manda destruir as igrejas e os textos cristãos e passa a perseguir os que não sacrificam aos deuses. É a perseguição mais dura e longa sofrida pela igreja no Império Romano.",
           "mundo": [
             "Tetrarquia: o Império governado por quatro imperadores."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-diocletian"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-diocletian"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -2813,8 +3441,8 @@
     {
       "id": "periodo-5",
       "numero": 5,
-      "curto": "Igreja Romana à Reforma",
-      "titulo": "Da ascensão da Igreja Romana (Constantino a Gregório Magno, 312–590) até a Reforma",
+      "curto": "Constantino à Reforma",
+      "titulo": "De Constantino à Reforma (312–1517)",
       "eventos": [
         {
           "id": "conversao-de-constantino",
@@ -2838,7 +3466,9 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-constantine-i"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -2860,14 +3490,17 @@
             "lat": 45.46,
             "lon": 9.19
           },
-          "resumo": "Constantino e Licínio concedem liberdade de culto aos cristãos.",
+          "resumo": "Em 313, os imperadores Constantino e Licínio concordam em conceder liberdade de culto aos cristãos e devolver os bens confiscados. Termina a era das perseguições imperiais.",
           "mundo": [
-            "O Império Romano é governado por mais de um imperador."
+            "Constantino governa o Ocidente e Licínio o Oriente, até a vitória de Constantino em 324."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-constantine-i"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-constantine-i"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -2876,7 +3509,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "Constantine_Chiaramonti_Inv1749.jpg",
+            "credito": "Busto de Constantino, Museus Vaticanos (foto de Marie-Lan Nguyen). Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "concilio-de-niceia",
@@ -2900,7 +3537,9 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-constantinople"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -2913,7 +3552,7 @@
         },
         {
           "id": "fe-oficial-do-imperio",
-          "data": "381",
+          "data": "380",
           "titulo": "Fé oficial do Império",
           "icone": "crown",
           "tipo": "igreja-antiga",
@@ -2922,14 +3561,17 @@
             "lat": 40.64,
             "lon": 22.94
           },
-          "resumo": "O cristianismo torna-se religião oficial e o Concílio de Constantinopla confirma Niceia.",
+          "resumo": "Pelo Edito de Tessalônica (380), o imperador Teodósio I torna o cristianismo niceno a religião oficial do Império. No ano seguinte, o Concílio de Constantinopla confirma o Credo de Niceia.",
           "mundo": [
             "Divisão definitiva do Império Romano (395)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "catholic-teodosio"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-western-roman-empire"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -2938,7 +3580,7 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Data corrigida em 30/12 de 381 para 380 (Edito de Tessalônica); a linha do tempo da IPB indica 381, ano do Concílio de Constantinopla."
         },
         {
           "id": "conversao-de-agostinho",
@@ -2963,7 +3605,10 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "catholic-teodosio",
+            "catholic-jeronimo"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -2988,14 +3633,17 @@
             "arquivo": "Herrera_mozo_San_León_magno_Lienzo._Óvalo._164_x_105_cm._Museo_del_Prado.png",
             "credito": "Francisco Herrera, o Moço. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Leão I torna-se bispo de Roma e defende a primazia romana.",
+          "resumo": "Leão I torna-se bispo de Roma em 440 e defende a primazia do bispo romano. Em 452, vai ao encontro de Átila e consegue a retirada dos hunos da Itália.",
           "mundo": [
             "Os vândalos tomam Cartago (439)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-attila-the-hun"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-vandals"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -3029,7 +3677,10 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-attila-the-hun",
+            "whe-western-roman-empire"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -3062,7 +3713,9 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-prophet-muhammad"
+          ],
           "ascensaoIgrejaRomana": true,
           "revisao": {
             "data": "nao_revisado",
@@ -3088,14 +3741,17 @@
             "arquivo": "Charlemagne_denier_Mayence_812_814.jpg",
             "credito": "Moeda de Carlos Magno. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "O papa coroa Carlos Magno imperador do Ocidente.",
+          "resumo": "No Natal de 800, em Roma, o papa Leão III coroa Carlos Magno, rei dos francos, imperador. A aliança entre o papado e o império marca a Europa medieval.",
           "mundo": [
             "Califado abássida, com Bagdá como centro."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-charlemagne"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-abbasid-dynasty"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3124,7 +3780,9 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-norman-conquest-of-england"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3150,14 +3808,17 @@
             "arquivo": "1099jerusalem.jpg",
             "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "O papa Urbano II convoca a primeira cruzada.",
+          "resumo": "No Concílio de Clermont, em 1095, o papa Urbano II convoca os cristãos a socorrer o Império Bizantino e a tomar Jerusalém. Os cruzados conquistam a cidade em 1099.",
           "mundo": [
             "Dinastia Song na China."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-first-crusade"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-song-dynasty"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3187,7 +3848,10 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-dante-alighieri",
+            "whe-hundred-years-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3220,7 +3884,10 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-peasants-revolt",
+            "whe-black-death"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3253,7 +3920,10 @@
           "referencias": [
             "ipb-linha-do-tempo"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-empire",
+            "whe-battle-of-agincourt"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3278,14 +3948,17 @@
             "arquivo": "Jan_Hus_2.jpg",
             "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "João Hus é condenado no Concílio de Constança e queimado.",
+          "resumo": "O reformador tcheco João Hus vai ao Concílio de Constança com salvo-conduto do imperador, mas é preso, condenado como herege e queimado em 6 de julho de 1415. Sua morte dá origem ao movimento hussita.",
           "mundo": [
             "Portugal conquista Ceuta (1415)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-jan-hus"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-empire"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3298,7 +3971,7 @@
         },
         {
           "id": "primeira-biblia-impressa",
-          "data": "1456",
+          "data": "c. 1455",
           "titulo": "Primeira Bíblia impressa",
           "icone": "press",
           "tipo": "igreja-antiga",
@@ -3307,14 +3980,17 @@
             "lat": 50.0,
             "lon": 8.27
           },
-          "resumo": "A Bíblia de Gutenberg é o primeiro grande livro impresso com tipos móveis.",
+          "resumo": "A Bíblia de Gutenberg, impressa em Mainz por volta de 1455, é o primeiro grande livro impresso com tipos móveis no Ocidente.",
           "mundo": [
             "Guerra das Rosas na Inglaterra (1455–1487)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-johannes-gutenberg"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-wars-of-the-roses"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3323,7 +3999,7 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Data corrigida em 30/12 de 1456 para c. 1455."
         },
         {
           "id": "novo-testamento-de-erasmo",
@@ -3340,15 +4016,19 @@
             "arquivo": "Holbein-erasmus.jpg",
             "credito": "Hans Holbein, o Jovem. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Erasmo publica o Novo Testamento em grego e latim.",
+          "resumo": "Em 1516, Erasmo de Roterdã publica em Basileia o Novo Testamento em grego, com nova tradução latina. A obra serve de base para as traduções de Lutero e Tyndale.",
           "mundo": [
             "Chegada dos portugueses ao Brasil (1500).",
             "Utopia, de Thomas More (1516)."
           ],
           "referencias": [
-            "ipb-linha-do-tempo"
+            "ipb-linha-do-tempo",
+            "whe-desiderius-erasmus"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-empire",
+            "whe-sir-thomas-more"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3424,7 +4104,9 @@
           "referencias": [
             "wp-3"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-hernan-cortes"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3450,14 +4132,17 @@
             "arquivo": "Lutherbibel.jpg",
             "credito": "Torsten Schleese (foto). Domínio público, via Wikimedia Commons."
           },
-          "resumo": "Lutero publica sua tradução do Novo Testamento para o alemão.",
+          "resumo": "Escondido no castelo de Wartburg, Lutero traduz o Novo Testamento do grego para o alemão. Publicada em setembro de 1522, a tradução leva as Escrituras ao povo em sua própria língua.",
           "mundo": [
             "Termina a primeira volta ao mundo, de Fernão de Magalhães e Elcano (1522)."
           ],
           "referencias": [
-            "ihu-nt-lutero"
+            "ihu-nt-lutero",
+            "whe-martin-luther"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-ferdinand-magellan"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3490,7 +4175,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-suleiman-the-magnificent"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3519,7 +4206,9 @@
           "referencias": [
             "wp-71"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-brazil"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3549,7 +4238,9 @@
             "ipjg-historia",
             "ipjg-origens"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-brazil"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3558,7 +4249,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "CalvinInstitutio.jpg",
+            "credito": "Folha de rosto da edição de 1559. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "calvino-em-genebra",
@@ -3616,7 +4311,9 @@
             "whe-trento",
             "whe-contrarreforma"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-brazil"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3645,7 +4342,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-portuguese-brazil"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3654,7 +4353,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "LA_FRANCE_ANTARCTIQVE_autrement_LE_RIO_IANEIRO_Tirée_des_Voyages_que_Villegagnon,_et_Jean_de_Leri_ont_faits_au_BRESIL_Les_Années_1557._et_1558.png",
+            "credito": "Mapa antigo da França Antártica. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "confissao-da-guanabara",
@@ -3674,7 +4377,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-elizabeth-i-of-england"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3730,13 +4435,14 @@
             "arquivo": "Portrait_of_John_Knox_(4671577).jpg",
             "credito": "William Holl, o Jovem. Domínio público, via Wikimedia Commons."
           },
-          "resumo": "O Parlamento escocês adota a Reforma; em dezembro reúne-se a primeira assembleia da Igreja da Escócia, que publica o Primeiro Livro de Disciplina sob John Knox.",
+          "resumo": "O Parlamento escocês adota a Reforma; em dezembro reúne-se a primeira assembleia da Igreja da Escócia, e Knox e outros ministros redigem o Primeiro Livro de Disciplina sob John Knox.",
           "mundo": [
             "Mem de Sá ataca a França Antártica (1560)."
           ],
           "referencias": [
             "ipjg-origens",
-            "gerber-twopathways"
+            "gerber-twopathways",
+            "whe-john-knox"
           ],
           "referenciasMundo": [],
           "ascensaoIgrejaRomana": false,
@@ -3808,7 +4514,9 @@
             "ipjg-historia",
             "ipjg-origens"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-spanish-armada"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3842,7 +4550,9 @@
             "ipjg-historia",
             "ipjg-origens"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-thirty-years-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -3872,7 +4582,7 @@
             "ipjg-historia"
           ],
           "referenciasMundo": [
-            "wp-109"
+            "whe-thirty-years-war"
           ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -3886,7 +4596,7 @@
         },
         {
           "id": "confissao-de-westminster",
-          "data": "1643–1649",
+          "data": "1643 (Assembleia); 1646 (Confissão)",
           "titulo": "Assembleia de Westminster",
           "icone": "scroll",
           "tipo": "presbiterianismo",
@@ -3895,7 +4605,7 @@
             "lat": 51.5,
             "lon": -0.13
           },
-          "resumo": "A Assembleia de Westminster, reunida em Londres, produz a Confissão de Fé e os Catecismos que a IPB adota como padrões doutrinários.",
+          "resumo": "Convocada pelo Parlamento inglês, a Assembleia de Westminster reúne-se em Londres a partir de 1643. Conclui a Confissão de Fé em 1646 e os Catecismos em 1647, padrões doutrinários adotados pela IPB.",
           "mundo": [
             "Guerra Civil Inglesa (1642–1651).",
             "Paz de Vestfália (1648)."
@@ -3903,10 +4613,12 @@
           "referencias": [
             "matos-historia-ipb",
             "ipjg-historia",
-            "ipjg-origens"
+            "ipjg-origens",
+            "ligonier-westminster"
           ],
           "referenciasMundo": [
-            "wp-109"
+            "whe-english-civil-wars",
+            "whe-peace-of-westphalia"
           ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
@@ -3916,7 +4628,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "Datas revistas em 30/12: a Assembleia funcionou de 1643 a 1653; a Confissão ficou pronta em 1646.",
+          "imagem": {
+            "arquivo": "Assertion_of_Liberty_of_Conscience_by_the_Independents_of_the_Westminster_Assembly_of_Divines,_1644.jpg",
+            "credito": "John Rogers Herbert. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "presbiterio-de-filadelfia",
@@ -4000,7 +4716,9 @@
             "ipjg-origens",
             "gerber-twopathways"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-french-revolution"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -4030,7 +4748,9 @@
             "cpaj-norte-americano",
             "ipjg-origens"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-queen-victoria"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -4094,7 +4814,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-american-civil-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -4124,7 +4846,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-american-civil-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -4153,7 +4877,9 @@
           "referencias": [
             "ipjg-historia"
           ],
-          "referenciasMundo": [],
+          "referenciasMundo": [
+            "whe-american-civil-war"
+          ],
           "ascensaoIgrejaRomana": false,
           "revisao": {
             "data": "nao_revisado",
@@ -4220,6 +4946,10 @@
             "icone": "nao_revisado",
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
+          },
+          "imagem": {
+            "arquivo": "AshbelGSimonton.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
           }
         },
         {
@@ -4292,7 +5022,7 @@
             "lat": -22.91,
             "lon": -43.17
           },
-          "resumo": "A igreja brasileira se organiza em sínodo próprio.",
+          "resumo": "Em setembro de 1888, é organizado o Sínodo da Igreja Presbiteriana do Brasil, que se torna autônoma das igrejas-mães norte-americanas. Tinha três presbitérios, doze pastores nacionais e 59 igrejas; o primeiro moderador foi o Rev. Blackford.",
           "mundo": [
             "Abolição da escravatura no Brasil (1888)."
           ],
@@ -4351,7 +5081,7 @@
             "lat": -22.91,
             "lon": -43.17
           },
-          "resumo": "É instalada a Assembleia Geral da Igreja Presbiteriana do Brasil.",
+          "resumo": "Depois da divisão do Sínodo em Norte e Sul (1907), é instalada em 1910, na Igreja do Rio, a Assembleia Geral da IPB, com o Rev. Álvaro Reis como primeiro moderador. A igreja tinha então cerca de 10 mil membros comungantes.",
           "mundo": [
             "Revolta da Chibata no Rio de Janeiro (1910)."
           ],
@@ -4397,7 +5127,11 @@
             "mundo": "nao_revisado",
             "referencias": "nao_revisado"
           },
-          "notasRevisao": ""
+          "notasRevisao": "",
+          "imagem": {
+            "arquivo": "J.G.Machen.jpg",
+            "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+          }
         },
         {
           "id": "alianca-presbiteriana-sp",
@@ -4410,7 +5144,7 @@
             "lat": -23.55,
             "lon": -46.63
           },
-          "resumo": "São Paulo recebe a 18ª Assembleia da Aliança Presbiteriana Mundial.",
+          "resumo": "Durante as comemorações do centenário do presbiterianismo no Brasil, a 18ª Assembleia da Aliança Presbiteriana Mundial reúne-se em São Paulo, de 27 de julho a 6 de agosto de 1959.",
           "mundo": [
             "Revolução Cubana (1959)."
           ],
@@ -4470,7 +5204,9 @@
             "lon": -47.9
           },
           "resumo": "Segundo a própria IPB, em 2022 a igreja tinha cerca de 703 mil membros e 4.915 pastores, em 6.360 igrejas, congregações e pontos de pregação.",
-          "mundo": [],
+          "mundo": [
+            "O Brasil celebra o bicentenário da Independência (2022)."
+          ],
           "referencias": [
             "ipb-sobre"
           ],
@@ -4588,7 +5324,11 @@
       "referencias": [
         "biblia-ara:Gênesis 12–25"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Guercino_Abramo_ripudia_Agar_(cropped_2).jpg",
+        "credito": "Guercino. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "sara",
@@ -4605,7 +5345,11 @@
         "biblia-ara:Gênesis 21",
         "biblia-ara:Hebreus 11"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "James_Jacques_Joseph_Tissot_-_Abram's_Counsel_to_Sarai_-_Google_Art_Project_(cropped).jpg",
+        "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "isaque",
@@ -4624,7 +5368,11 @@
         "biblia-ara:Gênesis 24",
         "biblia-ara:Gênesis 26"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Isaac_Blessing_Jacob_MET_DP145918_(cropped_2).jpg",
+        "credito": "Gerbrand van den Eeckhout. Domínio público (CC0), via Wikimedia Commons."
+      }
     },
     {
       "id": "rebeca",
@@ -4662,7 +5410,11 @@
         "biblia-ara:Gênesis 35",
         "biblia-ara:Gênesis 49"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Jan_Victors_-_Jacob_Seeking_the_Forgiveness_of_Esau_-_79.330_-_Indianapolis_Museum_of_Art_(cropped).jpg",
+        "credito": "Jan Victors. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "jose",
@@ -4725,7 +5477,11 @@
         "biblia-ara:Levítico 8",
         "biblia-ara:Números 17"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Aaron_in_Dura_Europos_synagogue.jpg",
+        "credito": "Sinagoga de Dura Europos, autor desconhecido. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "miria",
@@ -4742,7 +5498,11 @@
         "biblia-ara:Números 12",
         "biblia-ara:Miqueias 6"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Miriam_(Dalziels'_Bible_Gallery)_MET_DP835720.jpg",
+        "credito": "Irmãos Dalziel, segundo Edward Poynter. Domínio público (CC0), via Wikimedia Commons."
+      }
     },
     {
       "id": "josue",
@@ -4779,7 +5539,11 @@
         "biblia-ara:Hebreus 11",
         "biblia-ara:Mateus 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Tissot_The_Harlot_of_Jericho_and_the_Two_Spies.jpg",
+        "credito": "James Tissot. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "debora",
@@ -4794,7 +5558,11 @@
         "biblia-ara:Juízes 4",
         "biblia-ara:Juízes 5"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Johanna_Unger_–_Debora.jpg",
+        "credito": "Johanna Unger. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "gideao",
@@ -4810,7 +5578,11 @@
         "biblia-ara:Juízes 7",
         "biblia-ara:Juízes 8"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Maerten_van_Heemskerck_-_Gédéon_et_le_miracle_de_la_Toison,_MBA_1747_(b)_(cropped).jpg",
+        "credito": "Maarten van Heemskerck. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "sansao",
@@ -4826,7 +5598,11 @@
         "biblia-ara:Juízes 16",
         "biblia-ara:Hebreus 11"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Lucas_Cranach_d.Ä._-_Simson_bezwingt_den_Löwen.jpg",
+        "credito": "Lucas Cranach, o Velho. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "rute",
@@ -4841,7 +5617,11 @@
         "biblia-ara:Rute 4",
         "biblia-ara:Mateus 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Hayez_A_woman_as_Ruth.jpg",
+        "credito": "Francesco Hayez. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "samuel",
@@ -4977,7 +5757,11 @@
         "biblia-ara:Jó 42",
         "biblia-ara:Tiago 5"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Léon_Bonnat_-_Job.jpg",
+        "credito": "Léon Bonnat. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "isaias",
@@ -4993,7 +5777,11 @@
         "biblia-ara:Isaías 7",
         "biblia-ara:Isaías 53"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Jesaja_(Michelangelo).jpg",
+        "credito": "Michelangelo. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "jeremias",
@@ -5010,7 +5798,11 @@
         "biblia-ara:Jeremias 9",
         "biblia-ara:Jeremias 31"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "SA_160-Jeremia_op_de_puinhopen_van_Jeruzalem.jpg",
+        "credito": "Horace Vernet. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "ezequiel",
@@ -5066,7 +5858,11 @@
         "biblia-ara:Jonas 4",
         "biblia-ara:Mateus 12"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Dore_jonah.jpg",
+        "credito": "Gustave Doré. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "ester",
@@ -5100,7 +5896,11 @@
         "biblia-ara:Esdras 7",
         "biblia-ara:Neemias 8"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Ezra_Reads_the_Law_l.jpg",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "neemias",
@@ -5184,7 +5984,11 @@
         "biblia-ara:Mateus 2",
         "biblia-ara:Mateus 13"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Guido_Reni_-_St_Joseph_with_the_Infant_Jesus_-_WGA19304.jpg",
+        "credito": "Guido Reni. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "joao-batista",
@@ -5201,7 +6005,11 @@
         "biblia-ara:João 1",
         "biblia-ara:Mateus 14"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Saint_John_the_Baptist_in_the_Wilderness_LACMA_47.8.29.jpg",
+        "credito": "José Leonardo. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "pedro",
@@ -5247,7 +6055,11 @@
         "biblia-ara:João 21",
         "biblia-ara:Apocalipse 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Rubens_apostel_johannes_grt.jpg",
+        "credito": "Peter Paul Rubens. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "tiago",
@@ -5263,7 +6075,11 @@
         "biblia-ara:Marcos 9",
         "biblia-ara:Atos 12"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg",
+        "credito": "Peter Paul Rubens. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "andre",
@@ -5278,7 +6094,11 @@
         "biblia-ara:João 1",
         "biblia-ara:Marcos 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Rubens_apostel_andreas_grt.jpg",
+        "credito": "Peter Paul Rubens. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "mateus",
@@ -5293,7 +6113,11 @@
         "biblia-ara:Lucas 5",
         "biblia-ara:Lucas 6"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Codexaureus_17.jpg",
+        "credito": "Codex Aureus de Lorsch. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "tome",
@@ -5326,7 +6150,11 @@
         "biblia-ara:Mateus 27",
         "biblia-ara:Atos 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Almeida_Júnior_-_Remorso_de_Judas,_1880.jpg",
+        "credito": "Almeida Júnior. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "maria-madalena",
@@ -5342,7 +6170,11 @@
         "biblia-ara:João 19",
         "biblia-ara:João 20"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "TINTORETTO_-_Magdalena_penitente_(Musei_Capitolini,_Roma,_1598-1602)_-_copia.jpg",
+        "credito": "Domenico Tintoretto. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "marta-e-maria",
@@ -5357,7 +6189,11 @@
         "biblia-ara:João 11",
         "biblia-ara:João 12"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project_(cropped2).jpg",
+        "credito": "Johannes Vermeer. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "lazaro",
@@ -5371,7 +6207,11 @@
         "biblia-ara:João 11",
         "biblia-ara:João 12"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Eduard_von_Gebhardt_-_The_Raising_of_Lazarus_-_Google_Art_Project_(cropped).jpg",
+        "credito": "Eduard von Gebhardt. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "pilatos",
@@ -5388,7 +6228,11 @@
         "biblia-ara:João 18",
         "biblia-ara:João 19"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Ecce_homo_by_Antonio_Ciseri_(1).jpg",
+        "credito": "Antonio Ciseri. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "estevao",
@@ -5402,7 +6246,11 @@
         "biblia-ara:Atos 6",
         "biblia-ara:Atos 7"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Saint_Stephen_(Carlo_Crivelli).jpg",
+        "credito": "Carlo Crivelli. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "filipe",
@@ -5417,7 +6265,11 @@
         "biblia-ara:Atos 8",
         "biblia-ara:Atos 21"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Filippodiacono.jpg",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "paulo",
@@ -5460,7 +6312,11 @@
         "biblia-ara:Atos 11",
         "biblia-ara:Atos 15"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Galería_Uffizi,_Florencia,_Italia,_2022_09_18,_DD_42_(1)_(cropped).jpg",
+        "credito": "Sandro Botticelli. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "lucas",
@@ -5476,7 +6332,11 @@
         "biblia-ara:Colossenses 4",
         "biblia-ara:2 Timóteo 4"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Codexaureus_23.jpg",
+        "credito": "Codex Aureus de Lorsch. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "marcos",
@@ -5493,7 +6353,11 @@
         "biblia-ara:2 Timóteo 4",
         "biblia-ara:1 Pedro 5"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Codexaureus_21.jpg",
+        "credito": "Codex Aureus de Lorsch. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "timoteo",
@@ -5508,7 +6372,11 @@
         "biblia-ara:1 Timóteo 4",
         "biblia-ara:2 Timóteo 1"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Saint_Timothy.jpg",
+        "credito": "Autor desconhecido. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "priscila-e-aquila",
@@ -5523,7 +6391,41 @@
         "biblia-ara:Romanos 16",
         "biblia-ara:1 Coríntios 16"
       ],
-      "revisao": "nao_revisado"
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla_(crop).jpg",
+        "credito": "Jan van de Venne. Domínio público (CC0), via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "policarpo",
+      "nome": "Policarpo de Esmirna",
+      "datas": "Bispo e mártir, m. c. 155",
+      "resumo": "Bispo de Esmirna, na Ásia Menor, que segundo a tradição antiga foi discípulo do apóstolo João. Já idoso, recusa-se a negar a Cristo e morre como mártir por volta de 155–156.",
+      "eventos": [],
+      "referencias": [
+        "catholic-policarpo"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Polycarp_of_Smyrna2.jpg",
+        "credito": "Ícone ortodoxo. Domínio público (CC0), via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "irineu",
+      "nome": "Irineu de Lião",
+      "datas": "Bispo, séc. II",
+      "resumo": "Ouviu Policarpo na juventude e tornou-se bispo de Lião, na Gália. Em sua obra Contra as Heresias, defende a fé apostólica contra os gnósticos.",
+      "eventos": [],
+      "referencias": [
+        "catholic-irineu"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Saint_irenee_saint_irenee.jpg",
+        "credito": "Lucien Bégule. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "constantino",
@@ -5539,6 +6441,40 @@
         "ipb-linha-do-tempo"
       ],
       "revisao": "nao_revisado"
+    },
+    {
+      "id": "atanasio",
+      "nome": "Atanásio de Alexandria",
+      "datas": "Bispo, m. 373",
+      "resumo": "Participa do Concílio de Niceia ainda jovem e, como bispo de Alexandria, defende a plena divindade de Cristo contra o arianismo, o que lhe custa vários exílios.",
+      "eventos": [
+        "concilio-de-niceia"
+      ],
+      "referencias": [
+        "catholic-atanasio"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Fethiye_Camii,_parekklesion,_diakonikon,_mosaics,_Istanbul,_Turkey_-_South_wall,_St._Athanasius,_detail_of_upper_half_-_MSBZ004_BF_T_F_027_B_-_Dumbarton_Oaks.jpg",
+        "credito": "Mosaico bizantino, Istambul. Domínio público (CC0), via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "jeronimo",
+      "nome": "Jerônimo",
+      "datas": "Tradutor da Bíblia, m. 420",
+      "resumo": "Secretário do papa Dâmaso, traduz as Escrituras para o latim, em grande parte em Belém. Sua tradução, a Vulgata, torna-se a Bíblia padrão da igreja ocidental.",
+      "eventos": [
+        "conversao-de-agostinho"
+      ],
+      "referencias": [
+        "catholic-jeronimo"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "MatthiasStom-SaintJerome-Nantes.jpg",
+        "credito": "Matthias Stom. Domínio público, via Wikimedia Commons."
+      }
     },
     {
       "id": "agostinho",
@@ -5630,6 +6566,56 @@
       "revisao": "nao_revisado"
     },
     {
+      "id": "zuinglio",
+      "nome": "Ulrico Zuínglio",
+      "datas": "Reformador, m. 1531",
+      "resumo": "Pregador na catedral de Zurique a partir de 1519, lidera a Reforma na cidade. Diverge de Lutero sobre a Ceia no Colóquio de Marburgo e morre em 1531, na batalha de Kappel. É tido como o iniciador da tradição reformada.",
+      "eventos": [],
+      "referencias": [
+        "whe-huldrych-zwingli",
+        "ipjg-origens"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Ulrich-Zwingli-1.jpg",
+        "credito": "Hans Asper. Domínio público, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "melanchthon",
+      "nome": "Filipe Melanchthon",
+      "datas": "Reformador, m. 1560",
+      "resumo": "Professor em Wittenberg e principal colaborador de Lutero. Escreve os Loci Communes, primeira teologia sistemática luterana, e redige a Confissão de Augsburgo (1530).",
+      "eventos": [
+        "confissao-de-augsburgo"
+      ],
+      "referencias": [
+        "whe-philip-melanchthon"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Portrait_of_Philipp_Melanchthon_(1497–1560),_by_Lucas_Cranach_the_Elder_-_Gemäldegalerie_Alte_Meister,_Kassel.jpg",
+        "credito": "Oficina de Lucas Cranach, o Velho. Domínio público, via Wikimedia Commons."
+      }
+    },
+    {
+      "id": "tyndale",
+      "nome": "William Tyndale",
+      "datas": "Tradutor da Bíblia, m. 1536",
+      "resumo": "Traduz o Novo Testamento do grego para o inglês, impresso em Worms em 1526. Perseguido, é condenado como herege, estrangulado e queimado em 1536.",
+      "eventos": [
+        "novo-testamento-de-erasmo"
+      ],
+      "referencias": [
+        "whe-william-tyndale"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Beza's_Icones,_contemporary_portraits_of_reformers_of_religion_and_letters_-_William_Tindale_on_Page_58.jpg",
+        "credito": "Icones, de Teodoro de Beza. Domínio público, via Wikimedia Commons."
+      }
+    },
+    {
       "id": "calvino",
       "nome": "João Calvino",
       "datas": "1509–1564",
@@ -5650,6 +6636,23 @@
       "revisao": "nao_revisado"
     },
     {
+      "id": "beza",
+      "nome": "Teodoro de Beza",
+      "datas": "Teólogo, 1519–1605",
+      "resumo": "Teólogo e erudito francês que, após a morte de Calvino, assume a liderança da igreja de Genebra e preserva o legado calvinista, incluindo a defesa da Bíblia de Genebra.",
+      "eventos": [
+        "calvino-em-genebra"
+      ],
+      "referencias": [
+        "whe-john-calvin"
+      ],
+      "revisao": "nao_revisado",
+      "imagem": {
+        "arquivo": "Théodore_de_Bèze_1577_Genève.jpg",
+        "credito": "Autor anônimo. Domínio público (CC0), via Wikimedia Commons."
+      }
+    },
+    {
       "id": "knox",
       "nome": "John Knox",
       "datas": "c. 1514–1572",
@@ -5659,7 +6662,8 @@
         "credito": "William Holl, o Jovem. Domínio público, via Wikimedia Commons."
       },
       "eventos": [
-        "reforma-na-escocia"
+        "reforma-na-escocia",
+        "academia-de-genebra"
       ],
       "referencias": [
         "ipjg-origens"
@@ -5689,6 +6693,33 @@
       "revisao": "nao_revisado"
     },
     {
+      "id": "blackford",
+      "nome": "Alexander L. Blackford",
+      "datas": "Missionário presbiteriano no Brasil",
+      "resumo": "Cunhado e colaborador de Simonton. Em 1865 organiza as igrejas de São Paulo e de Brotas e, em 1888, é o primeiro moderador do Sínodo da Igreja Presbiteriana do Brasil.",
+      "eventos": [
+        "primeiro-presbiterio",
+        "sinodo-do-brasil"
+      ],
+      "referencias": [
+        "ipjg-historia"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
+      "id": "chamberlain",
+      "nome": "George W. Chamberlain",
+      "datas": "Missionário presbiteriano no Brasil",
+      "resumo": "Grande evangelista e pastor da Igreja Presbiteriana de São Paulo. Com a esposa, funda a Escola Americana, que dará origem ao Mackenzie College.",
+      "eventos": [
+        "escola-americana"
+      ],
+      "referencias": [
+        "ipjg-historia"
+      ],
+      "revisao": "nao_revisado"
+    },
+    {
       "id": "conceicao",
       "nome": "José Manoel da Conceição",
       "datas": "1822–1873",
@@ -5700,14 +6731,48 @@
         "ipjg-historia"
       ],
       "revisao": "nao_revisado"
+    },
+    {
+      "id": "alvaro-reis",
+      "nome": "Álvaro Reis",
+      "datas": "Pastor presbiteriano, m. 1925",
+      "resumo": "Pastor presbiteriano eleito em 1910 primeiro moderador da Assembleia Geral da Igreja Presbiteriana do Brasil.",
+      "eventos": [
+        "assembleia-geral-ipb"
+      ],
+      "referencias": [
+        "ipjg-historia"
+      ],
+      "revisao": "nao_revisado"
     }
   ],
   "glossario": [
     {
-      "termo": "Anno Mundi (AM)",
-      "definicao": "\"Ano do mundo\": contagem de anos a partir da criação, usada no calendário judaico. O site usa essa contagem antes de Abraão.",
+      "termo": "Aliança",
+      "definicao": "Compromisso solene que Deus estabelece com seu povo, com promessas e obrigações, como as alianças com Noé, Abraão e Israel no Sinai, e a nova aliança anunciada por Jeremias e selada por Cristo.",
       "referencias": [
-        "mjl-anos"
+        "biblia-ara:Gênesis 15",
+        "biblia-ara:Jeremias 31",
+        "biblia-ara:Lucas 22"
+      ]
+    },
+    {
+      "termo": "Anno Mundi (AM)",
+      "definicao": "\"Ano do mundo\": contagem de anos a partir da criação. O site usa essa contagem antes de Abraão, somando as idades das genealogias de Gênesis 5 e 11, e converte para a.C. a partir do Êxodo (c. 1446 a.C., 1 Reis 6:1) e dos 430 anos no Egito (Êxodo 12:40). Por isso a criação fica em c. 4114 a.C. O calendário judaico tradicional situa a criação em 3761 a.C., porque conta de outro modo a estada no Egito e o período persa.",
+      "referencias": [
+        "mjl-anos",
+        "biblia-ara:Gênesis 5",
+        "biblia-ara:Gênesis 11",
+        "biblia-ara:Êxodo 12",
+        "biblia-ara:1 Reis 6"
+      ]
+    },
+    {
+      "termo": "Apóstolo",
+      "definicao": "\"Enviado\". Nome dado aos doze escolhidos por Jesus para estar com ele e pregar, e também a Paulo, chamado apóstolo dos gentios.",
+      "referencias": [
+        "biblia-ara:Lucas 6",
+        "biblia-ara:Romanos 11"
       ]
     },
     {
@@ -5758,6 +6823,23 @@
       ]
     },
     {
+      "termo": "Diácono",
+      "definicao": "\"Servidor\". Ofício da igreja voltado ao serviço aos necessitados, cuja origem se vê na escolha dos sete em Atos 6. Na IPB, os diáconos cuidam da assistência da igreja.",
+      "referencias": [
+        "biblia-ara:Atos 6",
+        "biblia-ara:1 Timóteo 3",
+        "ipb-constituicao"
+      ]
+    },
+    {
+      "termo": "Exílio",
+      "definicao": "Período em que o povo de Judá viveu deportado na Babilônia, da destruição de Jerusalém (586 a.C.) ao decreto de Ciro (538 a.C.).",
+      "referencias": [
+        "biblia-ara:2 Reis 25",
+        "biblia-ara:Esdras 1"
+      ]
+    },
+    {
       "termo": "Huguenotes",
       "definicao": "Nome dado aos reformados (calvinistas) franceses. Foram massacrados na Noite de São Bartolomeu (1572), e as guerras religiosas na França só terminaram com o Edito de Nantes (1598).",
       "referencias": [
@@ -5773,10 +6855,26 @@
       ]
     },
     {
+      "termo": "Juízes",
+      "definicao": "Líderes levantados por Deus para livrar Israel dos opressores e governá-lo entre a conquista de Canaã e a monarquia, como Débora, Gideão, Sansão e Samuel.",
+      "referencias": [
+        "biblia-ara:Juízes 2",
+        "biblia-ara:1 Samuel 7"
+      ]
+    },
+    {
       "termo": "Lolardos",
       "definicao": "Seguidores de John Wyclif na Inglaterra, que o ajudaram a traduzir a Bíblia para o inglês e espalharam suas ideias.",
       "referencias": [
         "whe-wycliffe"
+      ]
+    },
+    {
+      "termo": "Nazireu",
+      "definicao": "Pessoa consagrada a Deus por voto: não bebia vinho, não cortava o cabelo e não tocava em mortos. Sansão foi nazireu desde o nascimento.",
+      "referencias": [
+        "biblia-ara:Números 6",
+        "biblia-ara:Juízes 13"
       ]
     },
     {
@@ -5787,9 +6885,35 @@
       ]
     },
     {
+      "termo": "Páscoa",
+      "definicao": "Festa que celebra a libertação de Israel do Egito, quando o Senhor passou sobre as casas marcadas com o sangue do cordeiro. Jesus instituiu a Ceia na noite da Páscoa, e Paulo chama Cristo de nosso Cordeiro pascal.",
+      "referencias": [
+        "biblia-ara:Êxodo 12",
+        "biblia-ara:Lucas 22",
+        "biblia-ara:1 Coríntios 5"
+      ]
+    },
+    {
+      "termo": "Pentecostes",
+      "definicao": "Festa judaica celebrada cinquenta dias depois da Páscoa, ligada à colheita. No Pentecostes depois da ressurreição de Jesus, o Espírito Santo desceu sobre os discípulos.",
+      "referencias": [
+        "biblia-ara:Levítico 23",
+        "biblia-ara:Atos 2"
+      ]
+    },
+    {
       "termo": "Presbitério",
       "definicao": "No governo presbiteriano, o concílio formado por pastores e presbíteros de uma região, que supervisiona as igrejas locais.",
       "referencias": [
+        "ipb-constituicao"
+      ]
+    },
+    {
+      "termo": "Presbítero",
+      "definicao": "\"Ancião\". Líder que governa a igreja local. No presbiterianismo, os presbíteros regentes e o pastor formam o Conselho da igreja.",
+      "referencias": [
+        "biblia-ara:Atos 14",
+        "biblia-ara:Tito 1",
         "ipb-constituicao"
       ]
     },
@@ -5818,10 +6942,28 @@
       ]
     },
     {
+      "termo": "Sinédrio",
+      "definicao": "Supremo tribunal judaico em Jerusalém, presidido pelo sumo sacerdote. Julgou Jesus, os apóstolos e Estêvão.",
+      "referencias": [
+        "biblia-ara:Mateus 26",
+        "biblia-ara:Atos 5",
+        "biblia-ara:Atos 6"
+      ]
+    },
+    {
       "termo": "Sínodo",
       "definicao": "Concílio de ministros e presbíteros que representam os presbitérios de uma região. Na IPB, acima dos sínodos está o Supremo Concílio.",
       "referencias": [
         "ipb-constituicao"
+      ]
+    },
+    {
+      "termo": "Tabernáculo",
+      "definicao": "Tenda de culto que Israel construiu no deserto segundo o modelo dado a Moisés, onde Deus manifestava sua presença; precursora do templo.",
+      "referencias": [
+        "biblia-ara:Êxodo 25",
+        "biblia-ara:Êxodo 40",
+        "biblia-ara:Hebreus 9"
       ]
     }
   ]
